@@ -3,8 +3,10 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[utf8]{inputenc}
-\input{glyphtounicode}
-\pdfgentounicode=1
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{bm}
 \usepackage{graphicx}
@@ -30,18 +32,17 @@
 \date{\today}
 
 \begin{abstract}
-Could a body orbiting near one mouth of a traversable wormhole make the mass
-seen near the other mouth rise and fall?  We show that to first order in the
-source mass, the vacuum Einstein equations on a Schwarzschild background hold
-the mass monopole around the far mouth fixed for any motion of the source, while the higher multipoles do
-respond.  The periodic monopole signal proposed for searches around Sgr~A*
-is therefore absent.  Beyond first order, the Bondi mass of an isolated far mouth can
-decrease through radiation but cannot increase, even with an evolving throat;
-for two mouths in one universe, the same conclusion follows in the limit of
-large separation, assuming the geometry has a regular limit.  The
-electromagnetic counterpart is exact: the charge seen through a closed surface
-changes only if current crosses it.  The local results require neither a
-compact interior nor an asymptotic end.
+Could a star orbiting one mouth of a wormhole make the mass seen near the other
+rise and fall? We show that the periodic mass change proposed for searches
+around Sgr~A* does not occur. The predicted signal comes from treating static
+solutions with different masses as successive states of the same orbiting
+system. In the Maxwell analogue, charge measured around a mouth changes only
+when current crosses the measuring surface. Similarly, in gravity, source
+motion cannot change the observed Schwarzschild mass at first order.
+Furthermore, the Bondi mass of a vacuum observer end cannot increase even
+beyond first order, though gravitational radiation can reduce it. The same
+observer-side dynamics can be reproduced with both mouths in one exterior
+at sufficiently large separation.
 \end{abstract}
 
 \maketitle
@@ -50,29 +51,24 @@ compact interior nor an asymptotic end.
 \label{sec:introduction}
 
 Seen from far away, the mouth of a traversable wormhole looks like any other
-compact mass.  One way to tell it apart would be to detect influence from the
-other side: fields reach through the throat, so matter moving near the far
-mouth should leave some imprint on orbits near ours.  Dai and Stojkovic (DS)
-proposed a concrete version of this idea
-\cite{DaiStojkovic2019Observing}.  In their model, two Schwarzschild exteriors
+compact mass. Matter near the far mouth could perturb stellar orbits near ours,
+allowing us to distinguish the wormhole from an ordinary compact mass.
+Dai and Stojkovic (DS)
+proposed a concrete version of this idea~\cite{DaiStojkovic2019Observing}.  
+In their model, two Schwarzschild exteriors
 are joined at a throat of radius $R$, and a mass $\mu$ is placed at radius $A$ in
-one of them.  Solving the static problem gives a mass shift $b=\mu R/A$ seen
+one of them.  Their static calculation gives a mass shift $b=\mu R/A$ seen
 from the other exterior.  Letting $A$ follow an eccentric orbit then makes
 this mass rise and fall, producing a periodic $1/r^2$ acceleration of nearby
-stars.  Simonetti et al.\ \cite{SimonettiEtAl2021SensitiveSearches} and
-Moiseev and Sazhina \cite{MoiseevSazhina2025ObservationalSearch} have used
-this signal to design searches around Sgr~A*.
+stars. Proposed searches around Sgr~A* use this signal
+\cite{SimonettiEtAl2021SensitiveSearches,MoiseevSazhina2025ObservationalSearch}.
 
-The monopole is special, however.  In electrostatics, the charge seen through
-a closed surface can change only if charge crosses that surface, whether or
-not the surface encloses a compact region.  Fields of higher multipoles pass
-through a wormhole throat freely, but the monopole flux through each mouth is
-fixed.  The DS calculation solves a static problem at each source position and
-then lets the position vary, so the question is whether this sequence of
-static solutions is an allowed evolution.  In this note we show that, for the
-monopole, it is not.
+The proposed signal requires the inferred mass to change as the source moves.
+In the Maxwell analogue, charge conservation rules out such a response unless
+current crosses the measuring surface. Einstein's equations likewise fix the
+observer-side mass monopole at first order about Schwarzschild. Beyond first order, the
+observer-end Bondi mass cannot increase. Each result requires different assumptions:
 
-We make only a few assumptions:
 \begin{itemize}
 \item The measuring surface around the observer's mouth lies in vacuum, so
   no matter crosses it.  This is the situation DS consider: the source stays
@@ -80,15 +76,26 @@ We make only a few assumptions:
 \item For the first-order result, the background near the observer is
   Schwarzschild, as in the DS model, and the source mass is small,
   $\mu/M\ll1$.
-\item For the result beyond first order, the observer's end is
+\item For the result beyond first order, the observer's end is assumed
   asymptotically flat and vacuum near future null infinity, so that its Bondi
-  mass is defined.  When both mouths open into one universe, we assume in
-  addition that the geometry has a regular limit as their separation grows.
+  mass is well defined. For one-ended wormholes, the result applies in the
+  large-separation limit described in Sec.~\ref{sec:nonlinear}.
 \end{itemize}
 
+The DS prescription gives a family of source-position-dependent static
+monopoles. It is natural to impose the same asymptotic normalization at both
+ends: equal potentials in the Maxwell calculation and equal clock rates in
+gravity. But maintaining that choice as the source moves produces a
+time-varying monopole, violating charge conservation in Maxwell theory and
+the vacuum Einstein equations at first order in gravity. The proposed
+cross-throat mass monopole induction effect is therefore not present.
+Time-varying higher multipoles, however, are allowed.
+
 Sections~\ref{sec:maxwell}--\ref{sec:nonlinear} treat the charge, the
-first-order mass and the Bondi mass in turn, and the Appendix estimates the
-quadrupolar field that does reach the observer.
+first-order mass and the Bondi mass in turn. We also estimate the allowed
+quadrupolar influence on the observer through the wormhole.
+
+We use $G=c=1$ and $r_g=2M$, where $M$ is the background Schwarzschild mass.
 
 \subsubsection*{Relation to earlier work}
 
@@ -96,19 +103,44 @@ For a spherically symmetric configuration, Krasnikov pointed out that
 Birkhoff's theorem already excludes the DS signal
 \cite{Krasnikov2020CommentObserving}.  Our first-order result extends this to
 nonspherical source motion, and the Bondi argument extends it beyond first
-order.  The choice of monopole sector behind the DS signal also appears in
-Copson's potential for a charge near a black hole, which Linet corrected in
-the same way (Sec.~\ref{sec:maxwell}).
-
-We use $G=c=1$ and $r_g=2M$, where $M$ is the background Schwarzschild mass.
+order. The need to fix the charge sector also appears in Linet's correction
+to Copson's black-hole electrostatic potential
+\cite{Copson1928,Linet1976} (Sec.~\ref{sec:maxwell}).
 
 \section{Conservation of electric monopole charge}
 \label{sec:maxwell}
 
-In the DS electrostatic model, two flat exteriors are joined at $r=R$,
-with charge $q$ at $r_1=A$ in one exterior.  Let $c_1,c_2$ be the
-asymptotic potentials.  Matching the potential and its normal derivative
-gives the field in the other exterior,
+Here we show that there is no cross-throat monopole induction in the Maxwell case. 
+The electric monopole is the electric flux through
+a closed surface $S$ surrounding the observer's mouth.  In terms of the
+electromagnetic field strength $F$ and its Hodge dual $\star F$, the measured
+charge is
+\begin{equation}
+ Q[S]=\frac{1}{4\pi}\int_S\star F.
+ \label{eq:maxwell-charge}
+\end{equation}
+A family of such surfaces sweeps out a timelike worldtube $\mathcal T$
+with boundary $S_{t_2}-S_{t_1}$.  Maxwell's equation is
+$d\star F=4\pi\star j$, where $j$ is the electric current one-form.
+Integrating over the worldtube and applying Stokes' theorem gives
+\begin{equation}
+ Q[S_{t_2}]-Q[S_{t_1}]=\int_{\mathcal T}\star j.
+ \label{eq:maxwell-balance}
+\end{equation}
+Without current across $\mathcal T$, source motion cannot change $Q[S]$.
+The proof uses the worldtube, not an enclosed spatial volume, and requires
+neither a compact interior nor an asymptotic end.  It remains exact on an
+evolving metric; electromagnetic radiation carries energy, not charge.
+Frolov and Novikov established this flux balance
+for wormholes \cite{FrolovNovikov1990PhysicalEffects}, and Krasnikov solved the fixed-flux problem for a point charge
+\cite{Krasnikov2008ElectrostaticInteraction}.
+
+Charge conservation fixes the monopole, but higher multipoles can respond
+to source motion. Consider
+the static family in the DS geometry: two flat exteriors joined at $r=R$,
+with charge $q$ at $r_1=A$ in one exterior. We allow the asymptotic potentials
+$c_1,c_2$ at the two ends to depend on $A$.
+Matching the potential and its normal derivative gives
 \begin{equation}
  V_2=c_2+\sum_{\ell\ge0}\frac{B_\ell}{r_2^{\ell+1}}
  P_\ell(\cos\theta_2),\qquad
@@ -118,37 +150,29 @@ gives the field in the other exterior,
  \label{eq:ds-multipoles}
 \end{equation}
 Here $P_\ell$ is a Legendre polynomial and the observer-side charge is
-$Q_2=B_0$.  The source position fixes the higher multipoles but not the
-monopole, since $c_1-c_2$ is independent boundary data.
-DS set $c_1=c_2$, obtaining $Q_2=qR/(2A)$
-\cite{DaiStojkovic2019Observing}.
+$Q_2=B_0$.  In the quasistatic description, holding $Q_2$ fixed requires
+$c_1-c_2$ to adjust as $A$ changes, while the higher multipoles respond.
+Figure~\ref{fig:fixed-sector-field} shows the case $Q_2=0$: the
+observer-side field is nonzero but contains only higher multipoles.
 
-Let $F$ be the electromagnetic field strength, $j$ the electric current
-one-form, and $\star$ the Hodge dual.  On a closed measuring surface $S$,
-define
-\begin{equation}
- Q[S]=\frac{1}{4\pi}\int_S\star F.
- \label{eq:maxwell-charge}
-\end{equation}
-A family of such surfaces sweeps out a timelike worldtube $\mathcal T$
-with boundary $S_{t_2}-S_{t_1}$.  Integrating $d\star F=4\pi\star j$
-and applying Stokes' theorem gives
-\begin{equation}
- Q[S_{t_2}]-Q[S_{t_1}]=\int_{\mathcal T}\star j.
- \label{eq:maxwell-balance}
-\end{equation}
-Without current across $\mathcal T$, the charge is constant.
-This is exact even on an evolving metric and requires neither a compact
-interior nor an asymptotic end.  Electromagnetic radiation carries
-energy, not charge.  Frolov and Novikov established this flux balance
-for wormholes, and Krasnikov solved the fixed-flux problem for a point charge
-\cite{FrolovNovikov1990PhysicalEffects,Krasnikov2008ElectrostaticInteraction}.
-The same local balance applies to a one-ended handle, where the counterpart
-of $c_1=c_2$ is a single-valued potential.  Conserving the flux instead
-gives the static field a circulation around a loop through the throat and
-back through the exterior, about $q/A$ when the mouths' separation $D$
-through the exterior is much larger than $A$
-(Fig.~\ref{fig:fixed-sector-field}) \cite{FrolovNovikov1990PhysicalEffects}.
+DS instead set $c_1=c_2$, obtaining $Q_2=qR/(2A)$
+\cite{DaiStojkovic2019Observing}.
+Imposing this condition anew at each $A$ selects different charges, not
+successive states of a no-current evolution.  The DS relation $Q_1+Q_2=q$,
+where $Q_1$ and $Q_2$ are the source-side and observer-side charges, respectively, 
+conserves only the sum, whereas Eq.~\eqref{eq:maxwell-balance}
+conserves each charge separately when
+neither measuring worldtube is crossed.
+
+For a one-ended handle, the freedom corresponding to the cross-end potential difference
+is circulation of $\mathbf E$
+around a loop through the throat and back through the exterior
+\cite{FrolovNovikov1990PhysicalEffects}.
+Requiring a single-valued static potential sets this circulation to zero,
+just as requiring $c_1=c_2$ for all $A$ fixes the two-ended potential difference, breaking compatibility with
+time evolution as $A$ changes.
+Preserving zero initial flux instead gives a time-varying circulation magnitude of about $|q|/A$
+when the mouths' exterior separation $D$ is much larger than $A$.
 
 \begin{figure}[!htbp]
   \centering
@@ -158,101 +182,126 @@ through the exterior is much larger than $A$
   in the two exterior charts.  Field lines cross the throat but return through
   another angular band, giving zero net flux.  The
   observer-side field is nonzero and contains only $\ell\ge1$ terms.
-  For a one-ended handle with widely separated mouths, the panels show the
-  neighborhoods of the two mouths.  The directed loop enters the throat in
-  the source chart, leaves at the same point in the observer chart, and
-  returns through the shared exterior (dotted); the field has circulation
-  $q/A$ around it.}
+  For a widely separated one-ended handle, the arrowed path through the throat
+  and the dotted return through the exterior form a loop.
+  The plotting code was prepared with AI assistance; the author verified the figure.}
   \label{fig:fixed-sector-field}
 \end{figure}
 
-Imposing $c_1=c_2$ anew as $A$ changes selects different charges, not
-successive states of a no-current evolution.  The DS relation $Q_1+Q_2=q$, with $Q_1$ the
-source-side flux, conserves only the sum, whereas
-Eq.~\eqref{eq:maxwell-balance} conserves each charge separately when
-neither measuring worldtube is crossed.
-
-The monopole sector is fixed by the history of the system, not by
-conditions imposed at infinity; the black hole is the classic example.
-Copson's potential for a static point charge $q$ at radius $A$ outside a
+Selecting a source-free monopole field to preserve the prescribed charge is
+familiar from black-hole electrostatics.  Copson's potential for a static
+point charge $q$ at radius $A$ outside a
 Schwarzschild black hole \cite{Copson1928} leaves the hole with the charge
 $-qM/A$.  Linet removed it with the source-free monopole that keeps the hole
 neutral \cite{Linet1976}, and Smith and Will computed the self-force in this
-sector \cite{SmithWill1980}.  With two ends the same problem takes the form
-$c_1=c_2$: requiring $V=0$ at both ends fixes the voltage between them, and
-with it a far-end charge that follows the source.
+sector \cite{SmithWill1980}.
 In Eq.~\eqref{eq:ds-multipoles}, the source-free term
-$\tfrac{R}{2}(c_1-c_2)$ plays the role of Linet's monopole:
-Eq.~\eqref{eq:maxwell-balance} holds $Q_2$ fixed, and $c_1-c_2$ adjusts as
-the source moves.  A self-force calculation for a spherical thin-shell
-wormhole makes this choice, so its wormhole charge changes with the source
-position, which no evolution without current allows \cite{RubinDeCelis2013}; with
-Linet's correction, its far-field force becomes the Smith--Will value for a
-black hole of the same mass at leading order.  Boisseau and Linet noticed the
-free monopole coefficient but left it undetermined
-\cite{BoisseauLinet2013Electrostatics}.  In the cylindrical model the far-end
-flux does not depend on the source position, so the static family can
-describe an evolution \cite{RubinDeCelisSimeone2020}.
+$\tfrac{R}{2}(c_1-c_2)$ plays the role of Linet's monopole.
 
-Fixed monopole flux does not eliminate the transmitted field:
-Fig.~\ref{fig:fixed-sector-field} shows a nonzero observer-side field
-with $B_0=0$.
+For the Ellis wormhole, Beskin et al.\ fix the source-free monopole by
+preserving an initially zero observer-end flux during quasistatic source
+motion \cite[Secs.~4,6]{BeskinEtAl2011ElectricMagnetic}.  Boisseau and Linet
+explicitly identify the same zero-flux sector
+\cite{BoisseauLinet2013Electrostatics}.  Equation~\eqref{eq:maxwell-balance}
+gives this constraint without a quasistatic approximation.
 
+Like DS, Rub\'{\i}n de Celis et al.\ impose equal
+asymptotic potentials.  They propose distinguishing a wormhole from a neutral
+black hole by its attractive far-field self-force
+\cite[Eq.~(3.19)]{RubinDeCelis2013}. Setting the observer-end
+flux to zero adds a source-free monopole. With outward force defined as
+positive, the leading self-force becomes
+\[
+ -\frac{q^2R}{2A^3}\left(1-\frac{2M}{R}\right)
+ +\frac{q^2R}{2A^3}=\frac{q^2M}{A^3},
+ \qquad A\gg R,
+\]
+the same leading repulsive self-force as a neutral black hole of mass $M$.
+The far-field force's sign therefore does not determine whether a throat is
+present and does not allow distinguishing a wormhole from a black hole in 
+their setup.  Interestingly, equal asymptotic potentials need not always 
+conflict with charge conservation:
+in the asymptotically flat cylindrical wormhole, the observer-end flux is
+independent of source position
+\cite{RubinDeCelisSimeone2020}.
+
+\FloatBarrier
 \section{Constancy of the first-order mass monopole}
 \label{sec:gravity}
 
-In the DS construction the Schwarzschild exteriors have
+At first order about Schwarzschild, the observer-side mass monopole is constant
+even for nonspherical source motion: higher multipoles do not enter its vacuum
+equations.
+
+Take the observer-side background to be Schwarzschild,
 $d\bar s^2=-f\,dt^2+f^{-1}dr^2+r^2d\Omega^2$, with
-$f=1-r_g/r$, and are joined at $R>r_g$.
-In their revised preprint, the observer-side static perturbation is
-\cite{DaiStojkovic2019ObservingV3}
+$f=1-r_g/r$.
+The vacuum $\ell=0$ sector contains only a mass shift and a coordinate
+change \cite{MartelPoisson2005SchwarzschildPerturbations}.
+Removing the coordinate part, write the candidate mass perturbation as
 \begin{equation}
- h^{\mathrm{obs}}_{tt}=\frac{2b}{r_2},\qquad
- h^{\mathrm{obs}}_{rr}=\frac{2br_2}{(r_2-r_g)^2},\qquad
- b=\frac{\mu R}{A}.
+ h_{tt}=\frac{2b(t)}{r},\qquad
+ h_{rr}=\frac{2b(t)r}{(r-r_g)^2}.
  \label{eq:ds-observer-mode}
 \end{equation}
-Both components give
-$h^{\mathrm{obs}}_{\alpha\beta}=b\,\partial_M\bar g_{\alpha\beta}$:
-$b$ is a mass shift, with far-field acceleration $-b/r_2^2$.
-At first order about Schwarzschild the harmonic sectors decouple, and every
-vacuum $\ell=0$ perturbation is a constant mass shift plus a coordinate
-change \cite{MartelPoisson2005SchwarzschildPerturbations}, whatever the
-source's motion.
+These components are $h_{\alpha\beta}=b(t)\,\partial_M\bar g_{\alpha\beta}$,
+with far-field acceleration shift $-b/r^2$.
 
 \begin{samepage}
-Promoting $A$ to $A(t)$ makes this perturbation the linearization of
-the metric above with $f$ replaced by
-$F(t,r_2)=1-2[M+b(t)]/r_2$.  The linearized mixed Einstein component is
+Replacing $f$ by $F(t,r)=1-2[M+b(t)]/r$ gives the linearized mixed
+Einstein component
 \begin{equation}
- \delta G^r{}_t=\frac{2\dot b}{r_2^2}
- =-\frac{2\mu R\dot A}{A^2r_2^2}.
+ \delta G^r{}_t=\frac{2\dot b}{r^2}.
  \label{eq:momentum-constraint}
 \end{equation}
-Vacuum therefore requires $\dot b=0$: the proposed monopole modulation
-vanishes.  The constant mass shift is fixed by the initial data, not by
-the instantaneous orbital radius.
-In spherical symmetry, Krasnikov identified this obstruction using
-Birkhoff's theorem \cite{Krasnikov2020CommentObserving}.
-\end{samepage}
-
-A time-dependent gauge term cannot supply an observable mass change.
+Vacuum therefore requires $\dot b=0$.  The constant mass shift is fixed
+by the initial data, not by the instantaneous source position.
 The argument is local to the observer's vacuum region; it assumes
 neither vacuum at the throat nor any asymptotic structure.
-Higher multipoles remain possible.  Using Sgr~A*/S2 length scales, the
-static stiff-shell calculation in Appendix~\ref{app:quadrupole} gives a
-quadrupolar acceleration scale of order
-$10^{-8}$ times the proposed monopole scale.  Repeated passages could
-exceed this estimate if they resonantly excite a weakly damped quadrupolar
-mode \cite{CardosoFranzinPani2016Ringdown}.
+\end{samepage}
+
+In the DS construction, two Schwarzschild exteriors are joined at $R>r_g$.
+Their revised preprint gives the observer-side perturbation
+\eqref{eq:ds-observer-mode} with $b=\mu R/A$
+\cite{DaiStojkovic2019ObservingV3}.
+Letting $A$ follow an orbit gives $\dot b=-\mu R\dot A/A^2$, inconsistent
+with the vacuum condition whenever $\dot A\ne0$.
+
+DS allow mass shifts but fix equal clock rates at the two infinities;
+their static matching then determines $b(A)$
+\cite[Eqs.~(30)--(35)]{DaiStojkovic2019ObservingV3}.
+Source motion may, however, change the relative clock rates between the ends
+while the mass monopole remains fixed, paralleling the source-dependent
+potential difference in the Maxwell analogue. A weak-field one-ended
+wormhole provides an explicit example of
+nonzero circulation of gravitational acceleration
+\cite[Sec.~V.3]{FrolovKrtousZelnikov2023RingWormholes}.
+
+Higher multipoles can still perturb a star's orbit through the throat.
+At first order about Schwarzschild, the dipole contains only a locally
+pure-gauge displacement and a constant angular-momentum shift, so the leading
+time-dependent physical vacuum perturbation is quadrupolar
+\cite{MartelPoisson2005SchwarzschildPerturbations,Thorne1980Multipole}.
+
+The quasistatic quadrupolar acceleration falls as $r^{-4}$, compared with
+$r^{-2}$ for the proposed DS field. Taking comparable field strengths at the
+mouth scale $R$, the quadrupolar effect is therefore suppressed by order
+$(R/r)^2$ at the observer. Using the approximate DS mouth scale
+$R\sim0.1\,\mathrm{AU}$ and the star S2's
+semimajor-axis distance $r\sim10^3\,\mathrm{AU}$
+\cite[Sec.~V]{DaiStojkovic2019ObservingV3}, the quadrupolar effect is
+roughly eight orders of magnitude smaller. Resonant excitation of long-lived
+wormhole modes \cite{CardosoFranzinPani2016Ringdown} lies outside this
+quasistatic estimate.
 
 \section{Nonincrease of the observer-end mass}
 \label{sec:nonlinear}
 
-For a two-ended asymptotically flat wormhole, let $E_B(u)$ be the observer
-end's Bondi energy: the asymptotic mass monopole in a fixed Bondi frame.
-With regular Bondi asymptotics and vacuum near that end's future null
-infinity, the standard exact balance law is
+Beyond first order, gravitational radiation can carry energy away, but the
+Bondi balance law still prohibits an increase in observer-end mass.
+
+For a two-ended wormhole, assume regular Bondi asymptotics and vacuum near
+the observer end's future null infinity. Its Bondi energy $E_B(u)$ obeys
 \cite{BondiVanderBurgMetzner1962Gravitational,Sachs1962Asymptotic,
 WaldZoupas2000Conserved}
 \begin{equation}
@@ -262,126 +311,64 @@ WaldZoupas2000Conserved}
  \qquad u_2>u_1.
  \label{eq:bondi-integrated}
 \end{equation}
-Here $N_{AB}=\partial_u C_{AB}$ is the Bondi news, with
-$g_{AB}=r^2q_{AB}+rC_{AB}+O(1)$, $q^{AB}C_{AB}=0$, and angular indices
-raised with the inverse $q^{AB}$ of the unit-sphere metric $q_{AB}$.
-Thus $E_B$ cannot rise even if
-the source and throat evolve nonlinearly; no energy condition on the
-supporting matter is needed.  The DS mass $E_B=M+\mu R/A(u)$ rises as the
-source approaches the throat and fails this test.  Source motion may still
-modulate the rate of radiative loss.
+Here $u$ is Bondi retarded time and $N_{AB}$ the news tensor. The law remains
+valid during nonlinear evolution of the source and throat and requires no
+energy condition on the supporting matter. DS's prescribed Schwarzschild
+mass shift extends throughout the observer exterior, giving
+$E_B=M+\mu R/A(u)$
+\cite[Eqs.~(32)--(35)]{DaiStojkovic2019ObservingV3}.
+The proposed periodic mass variation therefore violates the balance law.
+Source motion may still modulate radiative mass loss.
 
-When both mouths share one asymptotic region, its Bondi energy belongs
-to the whole system, not to either mouth.  Increasing the exterior
-separation suppresses the influence between the mouths through ordinary
-space while retaining their connection through the throat.
-
-Suppose a family with exterior
-mouth separation $D$ and a fixed source--throat experiment converges
-smoothly on every compact spacetime region containing the source, throat,
-and corresponding fixed-radius observer-side cuts to a two-ended
-spacetime with the above asymptotics.  Let $E_H^{(D)}(u,r)$ be the quasilocal
-Hawking energy of such a cut.  Smooth convergence at fixed $r$, followed by
-$r\to\infty$ along asymptotically round outgoing cuts, gives the Bondi
-energy of the limiting observer end \cite{MarsSoria2015HawkingEnergy}:
-\begin{equation}
- \lim_{r\to\infty}\lim_{D\to\infty}E_H^{(D)}(u,r)
- =E_B^{\mathrm{lim}}(u).
- \label{eq:one-ended-limit}
-\end{equation}
-The limiting observer-end mass is therefore nonincreasing; the argument
-gives no finite-separation or finite-radius bound.
+When both mouths share one exterior, the Bondi energy belongs to the whole
+system. To use the two-ended result, start with initial data whose two ends
+are vacuum near infinity and have future-timelike ADM energy--momentum.
+A gluing theorem
+\cite[Theorem~1 and Corollary~1.1]{ChruscielCorvinoIsenberg2011NBody}
+connects their distant parts through a common vacuum exterior while
+preserving the data near the mouths and throat. Choose the preserved region
+to contain all data influencing a fixed observer region and time interval,
+including through either mouth. Assuming well-posed causal evolution,
+causal uniqueness gives the same observer-side geometry at sufficiently
+large exterior separation \cite{Sbierski2015CauchyDevelopment}.
+The preserved region can grow without bound as the separation increases.
+The two-ended Bondi law therefore excludes the proposed periodic mass signal
+in this limit.
 
 \section{Conclusion}
 \label{sec:conclusion}
 
-The charge seen through a closed surface around a mouth changes only when
-current crosses it.  On a Schwarzschild background, the first-order mass
-monopole is constant in the vacuum region around the observer's mouth,
-whatever the motion of the source.  Beyond first order, the Bondi mass of an
-observer end that is vacuum near future null infinity can decrease through
-radiation but cannot increase; for mouths sharing one exterior, the same
-holds in a regular limit of large separation.
+Matter moving near one mouth of a wormhole can affect stellar orbits near the
+other. In vacuum, however, the mass inferred near that mouth remains fixed at
+first order about Schwarzschild. The DS interpretation of a family of static
+solutions with different monopoles as successive states of one orbiting system
+is incompatible with the vacuum Einstein equations.
+The constraint in the Maxwell case is exact:
+charge measured around a mouth changes only when current crosses the
+measuring surface.  Beyond first order, the observer-end Bondi mass can
+decrease through radiation but cannot increase when the end is vacuum near
+future null infinity. The proposed periodic mass signal is also absent in a
+large-separation limit of wormholes with both mouths in one exterior.
 
-The DS signal arises from reading a family of static solutions, each in its
-own monopole sector, as an evolution.  As in Linet's correction of Copson's
-potential, the homogeneous monopole places the solution in the sector fixed
-by the charge actually present.  For a thin-shell wormhole this sector
-changes the far-field self-force to the black-hole value at leading order.
+Higher multipoles do reach the observer through the throat. At S2's semimajor-axis distance,
+our quasistatic estimate gives a quadrupolar acceleration roughly eight orders
+of magnitude below the proposed DS signal, taking comparable field strengths
+at the mouth scale. Source motion may also modulate
+radiative mass loss and, when both mouths share one exterior, directly influence
+the observer through ordinary space.
 
-Higher multipoles do reach the observer through the throat.  For Sgr~A*, the
-static stiff-shell estimate of the quadrupole is of order $10^{-8}$ of the
-proposed signal.  Repeated passages could exceed this estimate if they
-resonantly excite a weakly damped quadrupolar mode, and source motion may
-modulate radiative mass loss.  A bound at finite mouth separation remains
-open.
-
+\noindent\begin{minipage}{\textwidth}
+\vspace{1.5\baselineskip}
 \begin{acknowledgments}
 The author thanks Ilia Slobodov for helpful discussions.
+
+The author used OpenAI GPT-6.1 and Anthropic
+Claude Opus~5.5 for scientific discussion and critique, literature searches,
+editing, and figure preparation. The author
+directed the exchanges, checked the arguments, calculations, references, and
+figures, and takes full responsibility for the manuscript.
 \end{acknowledgments}
-
-\section*{Artificial Intelligence Use Statement}
-
-The author used OpenAI ChatGPT/Codex and Anthropic Claude as interactive
-assistants for brainstorming, mathematical and editorial critique, prose
-revision, consistency checks, reference searches, and figure preparation.  All
-arguments, calculations, citations, figures, and conclusions were reviewed and
-revised by the author, who is solely responsible for the manuscript.
-
-\appendix
-\section{A quasistatic quadrupole benchmark}
-\label{app:quadrupole}
-
-We estimate the quasistatic tidal response as the source moves.  At first
-order about Schwarzschild, the even-parity $\ell=1$ vacuum mode is a
-locally pure-gauge displacement; the odd-parity mode is a constant
-angular-momentum shift \cite{MartelPoisson2005SchwarzschildPerturbations}.
-The first local, gauge-invariant time-dependent vacuum field is therefore
-quadrupolar \cite{Thorne1980Multipole}, unlike the Maxwell dipole in
-Fig.~\ref{fig:fixed-sector-field}.
-
-We compare its quasistatic acceleration with the proposed monopole scale
-$a_{\mathrm{DS}}\sim\mu R/(Ar_2^2)$.
-In the tidal approximation, the quadrupolar part of the source potential
-at the throat scales as $\mu R^2/A^3$, and the transmitted potential
-decays as $(R/r_2)^3$.
-Radial differentiation therefore gives
-\begin{equation}
- \frac{a_2}{a_{\mathrm{DS}}}
- \sim C_2\left(\frac{R}{A}\right)^2
-          \left(\frac{R}{r_2}\right)^2.
- \label{eq:quadrupole-benchmark}
-\end{equation}
-To calculate $C_2$, use the static stiff-shell construction of
-Ref.~\cite[Appendix~D.1]{CardosoEtAl2017LoveNumbers}.  Its polar metric
-amplitudes on the source and observer sides are
-$H_0^{(s)}=\alpha P_2^2(x)+\beta Q_2^2(x)$ and
-$H_0^{(o)}=\gamma Q_2^2(x)$, where $x=r/M-1$; no applied tide is present
-on the observer side.  With the surface-density perturbation set to zero,
-the angular metric amplitude $K$ and its derivative along the continuous
-tortoise coordinate are continuous at the throat.  Equivalently,
-\begin{equation}
- \frac{\gamma}{\alpha}
- =\frac12\left(\frac{K_P}{K_Q}-\frac{K_P'}{K_Q'}\right)_{r=R},
- \qquad
- C_2=\frac85\left(\frac{M}{R}\right)^5\frac{\gamma}{\alpha}.
- \label{eq:quadrupole-transfer}
-\end{equation}
-Here $K_P,K_Q$ follow from the cited relation between $K$ and $H_0$ by
-inserting $P_2^2,Q_2^2$, respectively; primes denote outward $r$ derivatives.
-The normalization follows from $P_2^2(x)\sim3x^2$,
-$Q_2^2(x)\sim8/(5x^3)$ and the factor three from radial differentiation.
-This gives $0<C_2<5/2$ for $R>2M$, approaching $5/2$ in the weak-field
-limit and zero as $R\to2M$.
-
-For favorable Sgr~A*/S2 parameters $A\sim R\sim r_g$,
-$r_g\simeq0.084\,\mathrm{AU}$ and $r_2\simeq1000\,\mathrm{AU}$,
-the geometric factor in Eq.~\eqref{eq:quadrupole-benchmark} is
-$7\times10^{-9}$.  With $C_2<5/2$, the quasistatic stiff-shell model
-gives $a_2/a_{\mathrm{DS}}\lesssim2\times10^{-8}$.
-The near-mouth substitution is an order-of-magnitude extrapolation of
-the tidal scaling, not an exact orbital calculation.
-We retain $R-r_g\gg\mu$ for perturbative consistency.
+\end{minipage}
 
 \bibliographystyle{apsrev4-2}
 \bibliography{references,references_v11_additions,references_v12_preview}

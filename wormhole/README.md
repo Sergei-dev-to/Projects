@@ -1,7 +1,7 @@
 # Wormhole paper
 
-The active manuscript is `wormhole_paper_v10_working.tex`; its latest compiled
-PDF is `wormhole_paper_v10_working.pdf`.
+The active manuscript is `wormhole_paper_v12_preview.tex`; its latest compiled
+PDF is `wormhole_paper_v12_preview.pdf`.
 
 - `figures/` — figures used by the active manuscript
 - `scripts/` — figure generators and symbolic/numerical utilities
@@ -14,8 +14,8 @@ history through commit `2c29f3b`.
 Build from this directory with:
 
 ```powershell
-pdflatex -interaction=nonstopmode -halt-on-error wormhole_paper_v10_working.tex
-bibtex wormhole_paper_v10_working
-pdflatex -interaction=nonstopmode -halt-on-error wormhole_paper_v10_working.tex
-pdflatex -interaction=nonstopmode -halt-on-error wormhole_paper_v10_working.tex
+pdflatex -interaction=nonstopmode -halt-on-error wormhole_paper_v12_preview.tex
+bibtex wormhole_paper_v12_preview
+pdflatex -interaction=nonstopmode -halt-on-error wormhole_paper_v12_preview.tex
+pdflatex -interaction=nonstopmode -halt-on-error wormhole_paper_v12_preview.tex
 ```

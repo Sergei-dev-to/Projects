@@ -71,8 +71,17 @@ This is a seed checklist, not a finished bibliography.
   - status: added to `references.bib`
   - question: does Krasnikov already state the fixed-sector/no-varying-monopole point in nearly final form?
 - Eduardo Guendelman et al., `Hiding Charge in a Wormhole` (2011)
-  - role: useful for charge/flux-sector language
-  - status: added to `references.bib`
+  - role: filed early for its charge/flux-sector language
+  - status: **REMOVED from `references.bib` 2026-08-11; do not re-add**
+  - why: the effect is not Maxwell and not topological.  Their gauge sector is
+    a non-linear Lagrangian containing a square root of the Maxwell term,
+    chosen because it gives QCD-like *confinement*; the second "universe" is
+    compactified (tube-like, Levi-Civita--Bertotti--Robinson type) rather than
+    a second asymptotically flat end; and the source is a charged lightlike
+    brane.  So the charge's flux goes down the tube because the theory confines
+    it, not because of wormhole topology.  Citing it next to Misner--Wheeler
+    would invite exactly the conflation the paper spends a paragraph avoiding.
+  - local copy: `reference-material/_hiding_charge_1108_3735/`
 
 ### Main target chain
 - De-Chang Dai and Dejan Stojkovic, `Observing a wormhole` (2019)
@@ -107,3 +116,18 @@ This is a seed checklist, not a finished bibliography.
 - Valery P. Frolov and Igor D. Novikov, `Physical effects in wormholes and time machines` (1990)
   - role: likely earlier primary source on wormhole interaction with matter and gravity
   - task: check whether the mass-change statement is restricted to actual transit through the throat
+
+## Parked bibliography (2026-08-12)
+
+`references.bib` now holds only what the paper cites: 16 entries, down from 53.
+The 37 uncited entries were moved verbatim to `notes/uncited_literature.bib` —
+four completed sweeps (wormhole classics; quasilocal energy; self-force and
+curved-space electrostatics; observational wormhole searches). Nothing was
+deleted, so no sweep has to be redone; to use one, move the entry back.
+
+Verified: rebuild after the move is byte-identical in rendered text to the
+build before it (7 pages, 16 references, no undefined citations). The parked
+entries were dead weight in the file, not silent contributors.
+
+The Guendelman et al. entry above is *not* in the parked file. It was rejected
+on the merits and stays rejected.
