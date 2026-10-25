@@ -1,0 +1,17 @@
+# Generated local files; submission inputs are assembled by the packaging script.
+/tmp/
+/build/
+/arxiv/
+/*.zip
+/*.pdf
+/*.aux
+/*.bbl
+/*.blg
+/*.log
+/*.out
+/*.fls
+/*.fdb_latexmk
+/*.synctex*
+/*Notes.bib
+/figures/*.png
+__pycache__/

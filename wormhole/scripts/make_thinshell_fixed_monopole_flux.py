@@ -9,11 +9,11 @@ source-side correction and the opposite-side field.
 Field lines are contours of the axisymmetric stream function Psi.  Each panel
 is an ordinary Euclidean meridional slice of one exterior region.
 
-v12 addition: read as the neighborhoods of the two mouths of a one-ended handle
+The panels can also be read as the neighborhoods of the two mouths of a one-ended handle
 with widely separated mouths.  A directed loop runs up to the throat in the
 source chart, out of the same throat point in the observer chart, and back
 through the shared exterior (dotted between the panels).  The field
-computation is unchanged from v7.
+computation is the same for both interpretations.
 """
 
 from __future__ import annotations
@@ -45,8 +45,8 @@ N_R = 700
 N_THETA = 421
 L_MAX = 80
 
-OUT_PNG = Path("figures/fig_thinshell_fixed_monopole_flux_v12.png")
-OUT_PDF = Path("figures/fig_thinshell_fixed_monopole_flux_v12.pdf")
+OUT_PNG = Path("figures/fig_thinshell_fixed_monopole_flux.png")
+OUT_PDF = Path("figures/fig_thinshell_fixed_monopole_flux.pdf")
 
 
 def integral_sin_pl(ell: int, mu: np.ndarray) -> np.ndarray:
