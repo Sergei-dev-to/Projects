@@ -1,7 +1,7 @@
 # Short note
 
-`main.tex` is a new draft of *Can the Journey Continue? The Boundaries of
-Alcubierre Spacetimes*. It contains
+`main.tex` is a draft of *The Alcubierre Diamond Chain: How Far Can You Go?*.
+It contains
 one extension proposition, its proof, and a compact example with a crossing
 from the core. An infinitely flat transverse perturbation produces an
 inextendible comparison profile with identical metric derivatives on the
@@ -9,28 +9,32 @@ axis. Section 2 states and explains the criterion and its consequences;
 Appendix A contains its complete proof. The longer `../main.tex` is unchanged.
 
 The PDF builds independently in this directory using `pdflatex`, `bibtex`,
-and two further `pdflatex` passes. The bibliography and checked figure are
+and two further `pdflatex` passes. The bibliography and figures are
 included locally.
 
 The appendix retains the capture, transverse-disk, and Hausdorff-attachment
 arguments, organized in three subsections. Standard boundary-geodesic
 existence is cited directly; global hyperbolicity is not needed for this
-C2 argument. The capture proof uses
-the energy identity and uniform continuity instead of auxiliary momentum
-variables and a compactified limit flow. The compact regular metric is
-checked by `checks/extension_metric.py` against the original metric.
+C2 argument. The capture proof uses the conserved energy and the normalized
+spatial momentum to rule out escape to infinity. A limit of time-translated
+trajectories then locates an accumulation point on the wall. The regular
+metric is checked by `checks/extension_metric.py` against the original metric.
+`checks/axial_tidal.py` checks the axial tidal identity of Section 2, its
+limit at the wall, and both curvature identities of the appendix.
 
 The compact example is specified by the required properties of its smooth
-profile rather than numerical shape parameters. It proves one axial
-crossing. The longer draft retains the transverse launch-data estimate.
+profile rather than numerical shape parameters. The explicit joins give a three-copy bound, attained by an axial
+null ray and by the plotted timelike geodesic. The longer draft retains the transverse launch-data estimate.
 The no-disk consequence also excludes globally real-analytic profiles,
 including profiles with asymptotic tails.
 
-The diagram is generated and geometrically checked by
-`../supplement/scripts/bubble_extension_comparison.py`. Its checked PDF is
-copied to `images/bubble_comparison.pdf`. The project supplement retains the
-other algebraic and numerical checks. No claim of first discovery is made
-for the reduced passage, local tidal growth, or regular horizon continuation.
+Generate and check the five-diamond diagram from this directory with
+`python ../supplement/scripts/bubble_extension_comparison.py --chain --output-dir images`.
+Copy `images/bubble_extension_comparison.pdf` to `images/bubble_comparison.pdf`
+for the manuscript. See axial-plotting.md for the coordinates used by the
+plot. Regenerate the appendix figure with python scripts/transverse_geometry.py.
+The CQG supplement includes both figures, their generators, and the symbolic
+checks.
 
 For the comparison profile, h(s)=exp(-1/s) for s>0 and zero otherwise.
 Then h(y^2+z^2) is flat on the axis, and

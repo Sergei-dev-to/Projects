@@ -1,11 +1,13 @@
 """One checked three-panel figure: shared axial metric, different 4D outcomes.
 
-Panel (a) is a 1+1 conformal diagram of the future and past cap attachments,
-each continued across both axial horizons on a disk inside the cap.
+Panel (a) is a 1+1 conformal diagram of the future and past cap attachments.
+For the short note, --chain shows five consecutive copies with the two
+outer joins leading to further copies.
 Panels (b,c) are finite-time Euclidean spatial wall sections, NOT spacetime
 diagrams. The comparison uses an explicit smooth global W with an affine
 collar, matching FrontCollar('cap') and its regular null coordinates.
 """
+import argparse
 from pathlib import Path
 
 import matplotlib
@@ -35,6 +37,8 @@ B = np.pi / 2
 AF = -np.pi / 6
 LABEL_SIZE = 16
 TITLE_SIZE = 18
+CHAIN_LABEL_SIZE = 18
+CHAIN_TITLE_SIZE = 20
 HORIZON_STYLE = (0, (3, 3))
 CENTER_STYLE = (0, (4, 2, 1, 2))
 BACKWARD_STYLE = (0, (7, 2.5))
@@ -100,7 +104,7 @@ def axial_flat_boundaries(cap, scales):
     return bb, boundaries
 
 
-def shade_axial_diamond(ax, bb, boundaries, offset=(0., 0.), direction=1):
+def shade_axial_diamond(ax, bb, boundaries, offset=(0., 0.), direction=1, alpha=1):
     """Copy the same metric coloring to an attached axial diamond."""
     edges = np.vstack([np.full_like(bb, -B), boundaries, np.full_like(bb, B)])
     for left, right, color in zip(edges, edges[1:],
@@ -109,11 +113,11 @@ def shade_axial_diamond(ax, bb, boundaries, offset=(0., 0.), direction=1):
         bb_polygon = np.r_[bb, bb[::-1]]
         polygon = np.column_stack(xy(*(np.asarray(offset)[:, None]
                                        + direction*np.array([aa, bb_polygon]))))
-        ax.add_patch(Polygon(polygon, facecolor=color, edgecolor="none", zorder=3))
+        ax.add_patch(Polygon(polygon, facecolor=color, edgecolor="none", alpha=alpha, zorder=3))
     a_offset, b_offset = offset
     for curve in boundaries:
         ax.plot(*xy(a_offset+direction*curve, b_offset+direction*bb),
-                color=FLAT_EDGE, lw=.8, zorder=4)
+                color=FLAT_EDGE, lw=.8, alpha=alpha, zorder=4)
 
 
 def verify_added_exterior(cap):
@@ -401,6 +405,17 @@ def axial_panel(ax, cap, traveler):
     # Outline the original domain and mark both attachments.
     boundary = np.array([(0, -B), (B, 0), (0, B), (-B, 0), (0, -B)])
     ax.plot(*boundary.T, color=GRAY, lw=1.2, zorder=4)
+    # A=-B is past null infinity of the front exterior. Reflection gives
+    # A=B, future null infinity of the rear exterior.
+    for direction, sign in ((1, "-"), (-1, "+")):
+        ax.plot(*(direction*np.asarray(xy(-B, [-B, B]))), color=GRAY, lw=2.1,
+                solid_capstyle="butt", zorder=5)
+        x, t = direction*np.asarray(xy(-B, .38))
+        ax.text(x + .13*direction, t - .13*direction,
+                rf"$\mathscr{{I}}^{{{sign}}}_{{\mathrm{{orig}}}}$",
+                rotation=45, rotation_mode="anchor", ha="center",
+                va="top" if direction > 0 else "bottom",
+                fontsize=LABEL_SIZE, color=GRAY)
     added = np.column_stack(front_xy([0, np.inf, np.inf, 0], [0, 0, -np.inf, -np.inf]))
     # The entire U<0 copy is the original axial diamond rotated about
     # (A,B)=(AF,B). The other copy is its reflection through the origin.
@@ -427,53 +442,130 @@ def axial_panel(ax, cap, traveler):
         ax.scatter(*(direction*np.vstack([added[[1, 2]], xy(-B, B)]).T),
                    s=28, facecolors="white", edgecolors=GRAY,
                    linewidths=1, zorder=11)
-        ax.scatter(*(direction*crossing), s=28, color=RED, zorder=10)
+        ax.scatter(*corners[0], s=24, facecolors="white", edgecolors=BLUE,
+                   linewidths=1.1, zorder=11)
         ax.annotate(cap_label, direction*np.asarray(xy(-.97, B)),
                     xytext=direction*np.array([3.54, -.18]), ha="center",
                     fontsize=LABEL_SIZE, color=GREEN,
                     arrowprops={"arrowstyle":"-", "color":GREEN, "lw":.8})
-        ax.annotate(rf"Original $\mathscr{{I}}^{time_sign}$", direction*np.asarray(xy(1.17, B)),
-                    xytext=direction*np.array([-1.13, 1.65]), ha="center",
+        ax.annotate(rf"$\mathscr{{I}}^{{{time_sign}}}_{{\mathrm{{orig}}}}$",
+                    direction*np.asarray(xy(1.17, B)),
+                    xytext=direction*np.array([-.59, 1.46]), ha="center",
                     fontsize=LABEL_SIZE, color=GRAY, arrowprops=gray_leader)
         for edge, label_xy in (([1, 2], [.69, 2.18]), ([2, 3], [3.09, 2.57])):
-            ax.annotate(rf"Added $\mathscr{{I}}^{time_sign}$", np.mean(corners[edge], axis=0),
+            ax.annotate(rf"$\mathscr{{I}}^{{{time_sign}}}_{{\mathrm{{add}}}}$",
+                        np.mean(corners[edge], axis=0),
                         xytext=direction*np.asarray(label_xy), ha="center",
                         va="top" if direction < 0 else "baseline",
                         fontsize=LABEL_SIZE, color=GRAY, arrowprops=gray_leader)
         ax.annotate(rf"$i^{time_sign}_{{\mathrm{{add}}}}$", corners[2],
                     xytext=direction*np.array([2.09, 2.87]), ha="center",
                     fontsize=LABEL_SIZE, color=GRAY)
-    center_x, center_t = front_xy(*traveler["center"], scales)
-    ax.plot(center_x, center_t, color=ORANGE, lw=1.7, ls=CENTER_STYLE, zorder=6)
-    ax.annotate("Center rider", (center_x[263], center_t[263]), xytext=(-2.08, .70),
-                fontsize=LABEL_SIZE, color=ORANGE, ha="center",
-                arrowprops={"arrowstyle":"-", "color":ORANGE, "lw":.7})
-    backward = traveler["backward"]
-    ax.plot(*backward.T, color=PURPLE, lw=1.8, ls=BACKWARD_STYLE, zorder=7)
-    ax.annotate("Backward free fall", backward[len(backward)//2+660],
-                xytext=(-1.23, 2.33), ha="center", fontsize=LABEL_SIZE, color=PURPLE,
-                arrowprops={"arrowstyle":"-", "color":PURPLE, "lw":.8})
-    future = np.vstack([traveler["future"], added[2]])
-    path = np.vstack([-future[:0:-1], future])
-    ax.plot(*path.T, color=RED, lw=2.4, zorder=8)
-    arrow = traveler["collar_index"] + 270
-    for start, end in ((-future[arrow], -future[arrow-38]), (future[arrow-38], future[arrow])):
-        ax.annotate("", end, xytext=start,
-                    arrowprops={"arrowstyle":"-|>", "color":RED, "lw":1.8}, zorder=9)
-    ax.annotate("Forward free fall", future[460], xytext=(1.96, -.87), fontsize=LABEL_SIZE, color=RED,
-                arrowprops={"arrowstyle":"-", "color":RED, "lw":.8})
-    ax.annotate("Rear horizon", xy(-AF, .60), xytext=(-1.60, 1.02),
-                fontsize=LABEL_SIZE, color=BLUE, ha="center",
-                arrowprops={"arrowstyle":"-", "color":BLUE, "lw":.8})
+    plot_riders(ax, traveler, crossing, added[2])
     ax.set(xlim=(-4.42, 4.42), ylim=(-3.10, 3.08))
     ax.set_title("(a) Axial spacetime and extension", loc="left", fontsize=TITLE_SIZE, pad=7)
 
 
-def spatial_panel(ax, cap, capped):
+def plot_riders(ax, traveler, crossing, future_end, label_size=LABEL_SIZE):
+    center_x, center_t = front_xy(*traveler["center"], traveler["scales"])
+    ax.plot(center_x, center_t, color=ORANGE, lw=1.7, ls=CENTER_STYLE,
+            label="Center rider", zorder=6)
+    backward = traveler["backward"]
+    ax.plot(*backward.T, color=PURPLE, lw=1.8, ls=BACKWARD_STYLE,
+            label="Backward fall", zorder=7)
+    future = np.vstack([traveler["future"], future_end])
+    path = np.vstack([-future[:0:-1], future])
+    ax.plot(*path.T, color=RED, lw=2.4, label="Forward fall", zorder=8)
+    arrow = traveler["collar_index"] + 270
+    for start, end in ((-future[arrow], -future[arrow-38]), (future[arrow-38], future[arrow])):
+        ax.annotate("", end, xytext=start,
+                    arrowprops={"arrowstyle":"-|>", "color":RED, "lw":1.8}, zorder=9)
+    for point in (crossing, -crossing):
+        ax.scatter(*point, s=28, color=RED, zorder=10)
+    ax.legend(loc="upper center", bbox_to_anchor=(.5, .025), ncols=3,
+              frameon=False, fontsize=label_size, columnspacing=1.1)
+
+
+def chain_panel(ax, cap, traveler):
+    """Use the translated null coordinates documented in axial-plotting.md."""
+    bb, flat_boundaries = axial_flat_boundaries(cap, traveler["scales"])
+    for j in range(-2, 3):
+        offset = (2*j*AF, 2*j*B)
+        a, b = offset
+        alpha = .34 if abs(j) == 2 else 1
+        shade_axial_diamond(ax, bb, flat_boundaries, offset, alpha=alpha)
+        for horizon in (a+AF, a-AF):
+            ax.plot(*xy([horizon, horizon], [b-B, b+B]), color=BLUE,
+                    ls=HORIZON_STYLE, lw=1.4, alpha=alpha, zorder=5)
+        # The nonoverlapping parts of the top and bottom edges are null
+        # infinity. The shared portions are drawn below as cap joins.
+        for aa, bb_edge in (
+            ([a-B, a-B], [b-B, b+B]),
+            ([a+B, a+B], [b-B, b+B]),
+            ([a-AF, a+B], [b+B, b+B]),
+            ([a-B, a+AF], [b-B, b-B]),
+        ):
+            ax.plot(*xy(aa, bb_edge), color=GRAY, lw=1.8, alpha=alpha,
+                    solid_capstyle="butt", zorder=5)
+
+    for j in range(-3, 3):
+        a = 2*j*AF
+        b = (2*j+1)*B
+        join = [a-B, a-AF]
+        next_center = a+2*AF
+        assert np.allclose(join, [next_center+AF, next_center+B])
+        far_join = j in (-3, 2)
+        ax.plot(*xy(join, [b, b]), color=GREEN, lw=2.4,
+                ls=":" if far_join else "-", alpha=.5 if far_join else 1, zorder=6)
+        if not far_join:
+            ax.scatter(*xy(a+AF, b), s=21, facecolors="white",
+                       edgecolors=BLUE, linewidths=1, zorder=10)
+        else:
+            x, t = xy(a+AF, b)
+            ax.text(x, t + (.27 if j == 2 else -.27), r"$\cdots$", color=GRAY,
+                    rotation=32, ha="center", va="center", fontsize=TITLE_SIZE)
+
+    crossing = np.asarray(front_xy(*traveler["cross"], traveler["scales"]))
+    future_end = np.asarray(xy(B+2*AF, 3*B))
+    assert np.allclose(future_end, front_xy(np.inf, -np.inf))
+    assert np.isclose(sum(crossing), B)
+    assert -B < crossing[1]-crossing[0] < -AF
+    assert np.isclose(3*AF, -B)
+    plot_riders(ax, traveler, crossing, future_end, label_size=CHAIN_LABEL_SIZE)
+    for direction, sign, crossing_label in (
+        (1, "+", "Central front cap\n\u2192 Next rear cap"),
+        (-1, "-", "Previous front cap\n\u2192 Central rear cap"),
+    ):
+        x, t = direction*np.asarray(xy(.96, B))
+        ax.text(x+.40*direction, t+.40*direction,
+                rf"$\mathscr{{I}}_{{\rm orig}}^{{{sign}}}$", rotation=-45,
+                ha="center", va="center", fontsize=CHAIN_LABEL_SIZE, color=GRAY)
+        x, t = direction*np.asarray(xy(B+2*AF, 2.55*B))
+        ax.text(x-.27*direction, t+.27*direction,
+                rf"$\mathscr{{I}}_{{\rm add}}^{{{sign}}}$", rotation=45,
+                ha="center", va="center", fontsize=CHAIN_LABEL_SIZE, color=GRAY)
+        ax.annotate(crossing_label, direction*crossing,
+                    xytext=direction*np.array([2.52, -.72]),
+                    ha="left" if direction > 0 else "right", va="center",
+                    multialignment="left" if direction > 0 else "right",
+                    fontsize=CHAIN_LABEL_SIZE, color=RED, zorder=11,
+                    arrowprops={"arrowstyle": "-", "color": RED, "lw": .8, "shrinkB": 3})
+        ax.annotate(rf"$i^{{{sign}}}_{{\rm add}}$", direction*future_end,
+                    xytext=direction*np.array([2.48, 2.99]), ha="center",
+                    va="center", fontsize=CHAIN_LABEL_SIZE, color=GRAY)
+    ax.set(xlim=(-6.05, 6.05), ylim=(-4.3, 4.3), aspect="equal")
+    ax.set_title("(a) Axial conformal diagram", loc="left", fontsize=CHAIN_TITLE_SIZE, pad=6)
+    ax.axis("off")
+
+
+def spatial_panel(ax, cap, capped, chain_layout=False):
     y = np.linspace(-1, 1, 1801)
     xx = np.sqrt(np.maximum(1-(cap.psi(y) if capped else y*y), 0))
     wall = np.column_stack([np.r_[xx, -xx[::-1]], np.r_[y, y[::-1]]])
     ax.add_patch(Polygon(wall, facecolor=PALE_BLUE, edgecolor=BLUE, lw=1.4))
+    if chain_layout:
+        wall_sections(ax, cap, capped)
+        return
     ax.axhline(0, color="#93999e", lw=.8, ls=(0, (4, 3)), zorder=3)
     ax.plot([-.88, .88], [0, 0], color=GRAY, lw=1.2, zorder=4)
     ax.text(0, -.25, "Axis of travel", ha="center", fontsize=LABEL_SIZE, color=GRAY)
@@ -498,20 +590,59 @@ def spatial_panel(ax, cap, capped):
     ax.axis("off")
 
 
+def wall_sections(ax, cap, capped):
+    """Label the wall sections outside their outlines in the wide layout."""
+    ax.annotate("", (2.05, 0), xytext=(1.08, 0),
+                arrowprops={"arrowstyle": "->", "lw": 1, "color": GRAY})
+    ax.text(1.66, -.13, r"$x$", ha="center", va="top",
+            fontsize=CHAIN_LABEL_SIZE, color=GRAY)
+    ax.plot([-1.15, 1.08], [0, 0], color=GRAY, lw=.8,
+            ls=(0, (4, 3)), alpha=.7)
+    if capped:
+        for side, label in ((-1, "Rear cap"), (1, "Front cap")):
+            ax.plot([side, side], [-cap.a, cap.a], color=GREEN, lw=3)
+            ax.annotate(label, (side, .40), xytext=(1.30*side, .52),
+                        ha="left" if side > 0 else "right", va="center",
+                        color=GREEN, fontsize=CHAIN_LABEL_SIZE,
+                        arrowprops={"arrowstyle": "-", "lw": .8, "color": GREEN})
+        title, result, color = "(c) Capped wall", "Smooth 4D extension", GREEN
+    else:
+        ax.annotate("Curved front", (np.sqrt(1-.40**2), .40), xytext=(1.30, .52),
+                    va="center", color=BLUE, fontsize=CHAIN_LABEL_SIZE,
+                    arrowprops={"arrowstyle": "-", "lw": .8, "color": BLUE})
+        title, result, color = "(b) Spherical wall", r"$C^2$-inextendible in 4D", RED
+    ax.set_title(title, fontsize=CHAIN_TITLE_SIZE, pad=3)
+    ax.text(0, -1.19, result, ha="center", va="top",
+            fontsize=CHAIN_LABEL_SIZE, color=color)
+    ax.set(xlim=(-2.60, 2.60), ylim=(-1.50, 1.12), aspect="equal")
+    ax.axis("off")
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--chain", action="store_true", help="draw five copies for the short note")
+    parser.add_argument("--output-dir", type=Path, default=FIGURES)
+    args = parser.parse_args()
     cap, traveler = verify_comparison()
     plt.rcParams.update({"font.family":"sans-serif", "font.sans-serif":["Arial", "DejaVu Sans"],
                          "mathtext.fontset":"stix", "font.size":12,
                          "pdf.fonttype":42, "ps.fonttype":42})
-    fig = plt.figure(figsize=(11.6, 6.6))
-    grid = fig.add_gridspec(2, 2, width_ratios=[2.05, 1], hspace=.30, wspace=.10)
-    axial_panel(fig.add_subplot(grid[:, 0]), cap, traveler)
-    spatial_panel(fig.add_subplot(grid[0, 1]), cap, False)
-    spatial_panel(fig.add_subplot(grid[1, 1]), cap, True)
+    if args.chain:
+        fig = plt.figure(figsize=(11.3, 10.9))
+        grid = fig.add_gridspec(2, 2, height_ratios=[2.8, 1], hspace=.23, wspace=.03)
+        chain_panel(fig.add_subplot(grid[0, :]), cap, traveler)
+        spatial_panel(fig.add_subplot(grid[1, 0]), cap, False, chain_layout=True)
+        spatial_panel(fig.add_subplot(grid[1, 1]), cap, True, chain_layout=True)
+    else:
+        fig = plt.figure(figsize=(11.6, 6.6))
+        grid = fig.add_gridspec(2, 2, width_ratios=[2.05, 1], hspace=.30, wspace=.10)
+        axial_panel(fig.add_subplot(grid[:, 0]), cap, traveler)
+        spatial_panel(fig.add_subplot(grid[0, 1]), cap, False)
+        spatial_panel(fig.add_subplot(grid[1, 1]), cap, True)
     fig.subplots_adjust(left=.025, right=.985, top=.945, bottom=.08)
-    FIGURES.mkdir(parents=True, exist_ok=True)
+    args.output_dir.mkdir(parents=True, exist_ok=True)
     for suffix in ["pdf", "png"]:
-        target = FIGURES / f"bubble_extension_comparison.{suffix}"
+        target = args.output_dir / f"bubble_extension_comparison.{suffix}"
         fig.savefig(target, dpi=230, bbox_inches="tight", facecolor="white")
         print(target)
     plt.close(fig)

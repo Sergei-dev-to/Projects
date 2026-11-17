@@ -1,29 +1,22 @@
-# Paper Style Reference
+# Paper composition and style checklist
 
-Use Leutheusser and Van Raamsdonk, *Tensor Network Models of Unitary Black
-Hole Evaporation* (arXiv:1611.08613), as the model for the abstract and
-introduction.
+Revised 17 November 2026 after comparing published CQG papers, including four first published online between 17 November 2024 and 17 November 2026. Use these as reader tests. Record a passage and its effect on the reader when a test is only partly met.
 
-The target is not generic simplification or popularization.  It is
-contribution-led precision:
+Leutheusser and Van Raamsdonk, [*Tensor Network Models of Unitary Black Hole Evaporation*](https://arxiv.org/html/1611.08613), remains an influence for explaining the purpose of a construction, making assumptions visible and connecting calculations to physical questions. The CQG comparisons establish substantial freedom in section forms, technical density and proof placement.
 
-1. Open with the physical or conceptual problem, not a literature inventory.
-2. State the model and the scope before introducing proof machinery.
-3. Use declarative result sentences: “We compute,” “We prove,” and “We
-   construct.”
-4. Make assumptions and qualifications visible where they limit the claim.
-5. Present the strongest concrete result first, then its converse or sharpness
-   statement, then the conceptual interpretation.
-6. Keep equations and proof vocabulary out of the abstract unless essential to
-   state the result.
-7. Move detailed comparison with earlier work after the paper's own
-   contributions are clear.
-8. Prefer concrete physical language, but retain standard technical terms when
-   they carry information that a paraphrase would lose.
+1. **Purpose and consequence.** Identify a definite physical or mathematical question and explain what changes when it is answered. Supply that motivation before the technical load requires it.
+2. **Contribution and hierarchy.** Make the central advance recognizable. Explain the roles of established ingredients, examples and secondary results. Use direct result sentences where they help.
+3. **Promise and payoff.** Align the title, abstract, introduction, evidence and final interpretation. Answer the questions the opening raises.
+4. **Scope at the inference.** Show assumptions where they materially limit a claim. Distinguish constructed extensions, necessary and sufficient conditions, arbitrary extensions, and maximality accurately.
+5. **Audience and orientation.** Address a working gravitational physicist outside the immediate specialty. Define specialized concepts before using them substantively and explain their role. Standard GR terminology can carry the argument.
+6. **Progression and economy.** Give each paragraph a job, such as motivation, definition, inference, evidence or interpretation. Repetition should add a mechanism, qualification or useful navigation. A section opening should have a purpose recoverable from context.
+7. **Checkable reasoning.** Explain non-obvious choices and expose critical implications. Preserve hypotheses, quantifiers and proof dependencies. Cite established machinery and develop the novel application fully.
+8. **Figures with a task.** Use figures to resolve a geometric relation, comparison or causal inference. Coordinate captions and terminology with the text. Identify calculated and schematic content.
+9. **Precise literature positioning.** Make clear what is borrowed, applied and newly established. Give enough context to assess the contribution and verify citations against original sources.
+10. **Interpretation and ending.** Explain what the results teach and which physical or mathematical issues remain open. Choose the ending and proof placement that serve the argument.
 
-For this paper, the opening sequence is:
+These tests allow technical abstracts, definition-led sections, useful background before a contribution statement, and proofs in either the main text or appendices. A roadmap, rhetorical question, diagram or separate conclusion is justified by its function. Assess length by the work the reader needs to follow and verify the claims.
 
-1. the reduced diagram really continues;
-2. ordinary radial four-dimensional bubbles do not;
-3. an open planar stationary-horizon patch is the exact extendible case;
-4. transverse uniformity is the common reason.
+For the Alcubierre note, the four-dimensional extension criterion is the central mathematical result. The spherical and capped bubbles with the same axial metric explain its significance. The chain gives a concrete causal consequence. The cap rim and the deformation preserving the metric derivatives on the axis show why a regular extension requires neighborhood control. A title emphasizing the chain commits the introduction to explain the three-copy restriction.
+
+Evidence and examples are recorded in [Recent CQG checklist test](../reports/Recent%20CQG%20checklist%20test.md) and the earlier [CQG composition examples](../reports/CQG%20composition%20examples.md). Recent contrasts include [Roy et al.](https://arxiv.org/html/2507.01086v2), [Collaviti et al.](https://arxiv.org/html/2407.04304v2), [Hale et al.](https://doi.org/10.1088/1361-6382/adc9f2) and [Beran et al.](https://arxiv.org/html/2603.20802). Citation counts helped select the sample. The resulting checklist makes no prediction about acceptance.
