@@ -19,4 +19,17 @@ These tests allow technical abstracts, definition-led sections, useful backgroun
 
 For the Alcubierre note, the four-dimensional extension criterion is the central mathematical result. The spherical and capped bubbles with the same axial metric explain its significance. The chain gives a concrete causal consequence. The cap rim and the deformation preserving the metric derivatives on the axis show why a regular extension requires neighborhood control. A title emphasizing the chain commits the introduction to explain the three-copy restriction.
 
+## Applying the checklist to the short note
+
+The 17 November 2026 composition review used the following sequence to assess the story. The axial metric admits a continuation, but a four-dimensional extension requires control of the transverse geometry. The criterion identifies that requirement. The capped and spherical bubbles share an axial metric but have different extendibility. The capped construction then supplies a particular infinite chain in which each future-directed causal journey visits at most three copies.
+
+The agreed revisions are:
+
+- Explain the mechanism of the three-copy bound in the introduction, rather than only announcing it.
+- Finish the traveler's journey and the general chain argument in Section 3 before introducing the deformation and rim.
+- Explain what the deformation adds to the spherical comparison. It preserves every metric derivative on the axis, including the data that determine the traveler's curvature measurements, while removing the passage.
+- Return to the chain in the Discussion. Explain the causal obstruction after two crossings and keep the bound scoped to the constructed front-to-rear gluing. Connect that scope to the nonuniqueness of smooth extensions.
+
+Keep the mathematical proofs, the finite-duration completeness result, and the present figures. Shortening the analytic-profile paragraph is optional, not part of this revision. Review the revised transitions against tests 2, 3, 4, 6 and 10 above. A successful revision makes the role of each result clear without adding a second summary of the whole paper.
+
 Evidence and examples are recorded in [Recent CQG checklist test](../reports/Recent%20CQG%20checklist%20test.md) and the earlier [CQG composition examples](../reports/CQG%20composition%20examples.md). Recent contrasts include [Roy et al.](https://arxiv.org/html/2507.01086v2), [Collaviti et al.](https://arxiv.org/html/2407.04304v2), [Hale et al.](https://doi.org/10.1088/1361-6382/adc9f2) and [Beran et al.](https://arxiv.org/html/2603.20802). Citation counts helped select the sample. The resulting checklist makes no prediction about acceptance.

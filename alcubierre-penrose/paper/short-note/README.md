@@ -1,5 +1,9 @@
 # Short note
 
+The [composition and style checklist](../../notes/paper_style_reference.md)
+records the criteria used to review this draft and the agreed revisions
+from the 17 November 2026 review.
+
 `main.tex` is a draft of *The Alcubierre Diamond Chain: How Far Can You Go?*.
 It contains
 one extension proposition, its proof, and a compact example with a crossing

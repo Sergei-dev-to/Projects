@@ -50,8 +50,10 @@ and emerges at the rear cap of a second bubble.
 
 The second bubble is a copy of the first, including the surrounding
 spacetime. We join the caps over a disk. Repeating the join gives an
-infinite chain in which a traveler or a light ray can visit at most
-three copies.
+infinite chain. A traveler or a light ray can visit at most three copies.
+Once inside a bubble, they cannot get ahead of its front wall. Crossing
+there places them at or behind the next bubble's rear wall, with no
+route to its front cap.
 
 Figure~\ref{comparison} compares two bubbles with different wall shapes
 and the same metric along the axis of travel. Fix the two transverse
@@ -101,13 +103,24 @@ and shows what stops a traveler from reaching a fourth copy.
 \section{Extensions of stationary bubbles}
 \label{extensions}
 
-For the stationary bubbles considered here, every \(C^2\) extension
-requires an open planar patch of the wall.
+We consider the Alcubierre metrics specified below. In coordinates that
+move with the bubble, the shift has a single time-independent component
+\(v(x,y,z)\) along the axis of travel \cite[Sec.~2, Eq.~(2.2)]{BarceloEtAl2022}.
+Light aimed forward along that
+axis has coordinate velocity \(dx/dt=1+v\). We call the set where this
+velocity vanishes the wall. The wall is regular if the spatial gradient
+of \(v\) is nonzero everywhere on it.
 
-We use the Alcubierre metric in coordinates that move with the bubble
-\cite[Sec.~2, Eq.~(2.2)]{BarceloEtAl2022}. We take a time-independent shift
-along the \(x\) axis, described by \(v\).
-On \(M=\R^4\), write
+\begin{proposition}[Extension criterion]
+\label{criterion}
+For a bubble in this class with a regular wall, a four-dimensional
+\(C^2\) extension exists exactly when the wall contains an open planar
+patch perpendicular to the direction of travel on which the surface
+gravity is constant and nonzero. A smooth extension can then be attached
+across any disk whose closure lies inside the patch.
+\end{proposition}
+
+On \(M=\R^4\), the metric is
 \begin{equation}
  g=-dt^2+[dx-v(\boldsymbol{x})dt]^2+dy^2+dz^2,
  \qquad \boldsymbol{x}=(x,y,z),\quad r=|\boldsymbol{x}|.
@@ -126,25 +139,19 @@ time-oriented Hausdorff Lorentzian manifold with a \(C^2\) metric
 containing \((M,g)\) isometrically as a proper open subset.
 No field equation or energy condition is imposed.
 
-\begin{proposition}[Extension criterion]
-\label{criterion}
-If \(\nabla v\ne0\) on \(\Sigma\), then \((M,g)\) admits an extension if and only if
-there are \(x_H\in\R\), a nonempty open disk \(D_0\subset\R^2_{y,z}\),
-and a constant \(\alpha\ne0\) such that
+In coordinates, the patch condition means that there are \(x_H\in\R\),
+a nonempty open disk \(D_0\subset\R^2_{y,z}\), and a constant
+\(\alpha\ne0\) such that
 \begin{equation}
  v(x_H,y,z)=-1,\qquad v_x(x_H,y,z)=\alpha
  \qquad ((y,z)\in D_0).
  \label{patch}
 \end{equation}
-When this condition holds, a smooth extension can be attached over every
-disk \(D\) with \(\overline D\subset D_0\).
-\end{proposition}
-
-The proof is in Appendix~\ref{app:criterion}.
 Time translation of the disk in \eqref{patch} gives a Killing horizon
 for \(\chi=\partial_t\), with
 signed surface gravity \(\alpha\), since \(\nabla_\chi\chi=\alpha\chi\)
 \cite[Eq.~(1)]{RaczWald1996}.
+The proof of Proposition~\ref{criterion} is in Appendix~\ref{app:criterion}.
 
 The condition \(v\leq0\) bounds forward drift and selects \(v=-1\)
 in the limiting geodesic equations. The exterior assumption rules out
@@ -291,17 +298,6 @@ front cap and emerges just outside the next bubble's rear cap. Even
 light aimed toward the next bubble's center falls behind it. The
 traveler falls farther behind and continues into the flat exterior.
 
-A deformation of the capped bubble preserves the metric and all its
-derivatives on the axis while removing the planar patches. Replace
-\(\psi(s)\) in \(v_{\rm cap}\) by \(\psi(s)+\epsilon h(s)\), where
-\(\epsilon>0\), \(h(s)=e^{-1/s}\) for \(s>0\), and \(h(s)=0\) otherwise.
-The wall remains smooth, regular, and compact. The new transverse
-profile is strictly increasing for \(s>0\), leaving no open transverse
-disk in the wall. The spacetime is therefore \(C^2\)-inextendible.
-On the axis, \(h(y^2+z^2)\) vanishes to every order. The axial
-trajectory, parallel transport, curvature, and all covariant derivatives
-of curvature agree with those of the capped bubble.
-
 Repeat the cap joins in both directions, using disks strictly inside
 the rims. The resulting smooth four-dimensional extension contains
 infinitely many copies. A future-directed causal curve can visit at
@@ -312,6 +308,18 @@ crossing therefore leaves the traveler at or behind the third
 bubble's rear wall, with its front cap out of reach.
 The red traveler and an axial light ray can each cross two joins
 (Appendix~\ref{app:chain}).
+
+The spherical comparison has divergent sideways tides. We can also
+close the passage while leaving every metric derivative on the axis
+unchanged. Replace \(\psi(s)\) in \(v_{\rm cap}\) by
+\(\psi(s)+\epsilon h(s)\), where \(\epsilon>0\),
+\(h(s)=e^{-1/s}\) for \(s>0\), and \(h(s)=0\) otherwise.
+The wall remains smooth, regular, and compact. The new transverse
+profile is strictly increasing for \(s>0\), leaving no open transverse
+disk in the wall. The spacetime is therefore \(C^2\)-inextendible.
+On the axis, \(h(y^2+z^2)\) vanishes to every order. The axial
+trajectory, parallel transport, curvature, and all covariant derivatives
+of curvature agree with those of the capped bubble.
 
 The joining disks lie strictly inside the caps. At the cap rim
 \(\rho=a\), stationary light rays have finite remaining affine length and bounded
@@ -335,16 +343,13 @@ extension theorem \cite[Thm.~6.1]{Racz2010}.
 \par
 \end{samepage}
 
-The cap crossing occurs at infinite time on the bubble's central clock.
-Replace the stationary shift in \eqref{metric} by a smooth bounded
-shift \(v(t,\boldsymbol{x})\) whose bounded spatial gradient vanishes
-outside a finite time interval. The time slices are Cauchy and their
-extrinsic curvature has a time-integrable bound, so the spacetime is
-timelike geodesically complete in both directions
-\cite[Thms.~2.1 and~3.2]{ChoquetBruhatCotsakis2002}. It is therefore
-\(C^0\)-inextendible \cite[Thm.~1]{GallowayLingSbierski2018}.
-
 \begin{samepage}
+In the front-to-rear chain constructed here, a traveler can cross two
+joins but cannot reach a third. The obstruction after the second
+crossing is causal, despite the regularity of each join. This bound
+applies to the chosen gluing.
+
+The original spacetime does not determine a unique extension.
 Finazzi et al.\ noted the nonuniqueness of axial extensions
 \cite[Sec.~II]{FinazziLiberatiBarcelo2009}. For our capped bubble,
 rescale the extended metric by \(\Omega^2\), with \(\Omega>0\) and
@@ -356,6 +361,15 @@ would have to preserve the continued geodesic and its proper time. The
 difference in scalar curvature rules out such an isometry.
 \par
 \end{samepage}
+
+The cap crossing occurs at infinite time on the bubble's central clock.
+Replace the stationary shift in \eqref{metric} by a smooth bounded
+shift \(v(t,\boldsymbol{x})\) whose bounded spatial gradient vanishes
+outside a finite time interval. The time slices are Cauchy and their
+extrinsic curvature has a time-integrable bound, so the spacetime is
+timelike geodesically complete in both directions
+\cite[Thms.~2.1 and~3.2]{ChoquetBruhatCotsakis2002}. It is therefore
+\(C^0\)-inextendible \cite[Thm.~1]{GallowayLingSbierski2018}.
 
 \begin{samepage}
 In the stationary class studied here, an arbitrarily small rounding can
@@ -404,10 +418,9 @@ We show that a timelike geodesic leaving \(M\) at finite proper time
 accumulates on the wall. A past exit becomes a future exit under
 \((t,x)\mapsto(-t,-x)\), with the shift reflected in \(x\).
 
-A \(C^2\) extension supplies a timelike geodesic through the boundary
+A \(C^2\) extension contains a timelike geodesic that leaves \(M\)
+at a boundary point \(Q_*\) in finite proper time \(\tau_*\)
 \cite[Lemma~3.2 and following paragraph]{GallowayLingSbierski2018}.
-Its unit tangent therefore has a limit at the exit point \(Q_*\), at
-finite proper time \(\tau_*\).
 
 To separate the direction of motion from the growing boost, divide the
 covariant spatial momentum by \(\Gamma=dt/d\tau>0\) to obtain
