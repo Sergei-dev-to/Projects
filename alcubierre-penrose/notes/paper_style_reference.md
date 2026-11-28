@@ -1,35 +1,21 @@
-# Paper composition and style checklist
+# LVR style guide for research papers
 
-Revised 17 November 2026 after comparing published CQG papers, including four first published online between 17 November 2024 and 17 November 2026. Use these as reader tests. Record a passage and its effect on the reader when a test is only partly met.
+Write for a colleague who knows the field and is encountering the particular problem for the first time. A useful habit in Leutheusser and Van Raamsdonk's exposition is to explain which physical feature they want to capture before introducing the mathematical choice that captures it. [Leutheusser and Van Raamsdonk, *Tensor Network Models of Unitary Black Hole Evaporation*](https://arxiv.org/html/1611.08613)
 
-Leutheusser and Van Raamsdonk, [*Tensor Network Models of Unitary Black Hole Evaporation*](https://arxiv.org/html/1611.08613), remains an influence for explaining the purpose of a construction, making assumptions visible and connecting calculations to physical questions. The CQG comparisons establish substantial freedom in section forms, technical density and proof placement.
+1. **Title and abstract.** Let the title identify the problem or result. In the abstract, state what the paper asks or constructs, what it establishes, and why that matters. Include prior work when the reader needs it to understand the advance. Include a hypothesis if omitting it would change the reader's understanding of the result.
 
-1. **Purpose and consequence.** Identify a definite physical or mathematical question and explain what changes when it is answered. Supply that motivation before the technical load requires it.
-2. **Contribution and hierarchy.** Make the central advance recognizable. Explain the roles of established ingredients, examples and secondary results. Use direct result sentences where they help.
-3. **Promise and payoff.** Align the title, abstract, introduction, evidence and final interpretation. Answer the questions the opening raises.
-4. **Scope at the inference.** Show assumptions where they materially limit a claim. Distinguish constructed extensions, necessary and sufficient conditions, arbitrary extensions, and maximality accurately.
-5. **Audience and orientation.** Address a working gravitational physicist outside the immediate specialty. Define specialized concepts before using them substantively and explain their role. Standard GR terminology can carry the argument.
-6. **Progression and economy.** Give each paragraph a job, such as motivation, definition, inference, evidence or interpretation. Repetition should add a mechanism, qualification or useful navigation. A section opening should have a purpose recoverable from context.
-7. **Checkable reasoning.** Explain non-obvious choices and expose critical implications. Preserve hypotheses, quantifiers and proof dependencies. Cite established machinery and develop the novel application fully.
-8. **Figures with a task.** Use figures to resolve a geometric relation, comparison or causal inference. Coordinate captions and terminology with the text. Identify calculated and schematic content.
-9. **Precise literature positioning.** Make clear what is borrowed, applied and newly established. Give enough context to assess the contribution and verify citations against original sources.
-10. **Interpretation and ending.** Explain what the results teach and which physical or mathematical issues remain open. Choose the ending and proof placement that serve the argument.
+2. **Introduction.** Start where a colleague's existing knowledge runs out. Describe the situation, bring the unresolved question into focus, and give the answer in words. Make clear which result is central and what the examples and secondary results contribute. Use the space beyond the abstract to explain what makes the question difficult or what observation makes the answer possible.
 
-These tests allow technical abstracts, definition-led sections, useful background before a contribution statement, and proofs in either the main text or appendices. A roadmap, rhetorical question, diagram or separate conclusion is justified by its function. Assess length by the work the reader needs to follow and verify the claims.
+3. **Section openings and transitions.** Open each section with the physical or mathematical question it answers, or the task it undertakes. Make clear why it follows from the preceding argument. A statement can serve this purpose as well as a question. If the preceding paragraph has already supplied the motivation, begin directly with the definition or calculation. Read the last sentence of one paragraph beside the first sentence of the next. Can the reader see why the next definition, example, or calculation is needed? If an inference is missing, supply it. If a roadmap helps, say what each step establishes and why the next step follows. A passage that repeats earlier material should add a mechanism or a qualification.
 
-For the Alcubierre note, the four-dimensional extension criterion is the central mathematical result. The spherical and capped bubbles with the same axial metric explain its significance. The chain gives a concrete causal consequence. The cap rim and the deformation preserving the metric derivatives on the axis show why a regular extension requires neighborhood control. A title emphasizing the chain commits the introduction to explain the three-copy restriction.
+4. **Language and notation.** Use familiar terms from the field. Introduce specialized terms and symbols where the reader first needs them. Prefer a concrete subject and verb that tell the reader who measures a quantity, what varies, or which assumption implies a conclusion.
 
-## Applying the checklist to the short note
+5. **Calculations and proofs.** Explain a consequential choice before asking the reader to work through its algebra. After a calculation, identify the feature of the result that answers the question. Keep enough of the argument in the main text to explain why the conclusion follows. An appendix can carry the technical steps needed to check it.
 
-The 17 November 2026 composition review used the following sequence to assess the story. The axial metric admits a continuation, but a four-dimensional extension requires control of the transverse geometry. The criterion identifies that requirement. The capped and spherical bubbles share an axial metric but have different extendibility. The capped construction then supplies a particular infinite chain in which each future-directed causal journey visits at most three copies.
+6. **Assumptions and scope.** When an assumption represents a physical feature, explain how the mathematical choice captures it and where it enters the calculation. Place a restriction beside the inference that uses it. Make clear whether an example establishes existence, a condition is sufficient, or a converse has also been proved.
 
-The agreed revisions are:
+7. **Literature.** Say what the cited authors calculated or proved and under which assumptions. When using their result, identify the step it supplies and explain the step the present argument adds.
 
-- Explain the mechanism of the three-copy bound in the introduction, rather than only announcing it.
-- Finish the traveler's journey and the general chain argument in Section 3 before introducing the deformation and rim.
-- Explain what the deformation adds to the spherical comparison. It preserves every metric derivative on the axis, including the data that determine the traveler's curvature measurements, while removing the passage.
-- Return to the chain in the Discussion. Explain the causal obstruction after two crossings and keep the bound scoped to the constructed front-to-rear gluing. Connect that scope to the nonuniqueness of smooth extensions.
+8. **Figures.** Decide what relation the reader should see. Use the caption to identify what is drawn, which features are calculated or schematic, and how to read the relevant comparison. Use the same names in the text and figure.
 
-Keep the mathematical proofs, the finite-duration completeness result, and the present figures. Shortening the analytic-profile paragraph is optional, not part of this revision. Review the revised transitions against tests 2, 3, 4, 6 and 10 above. A successful revision makes the role of each result clear without adding a second summary of the whole paper.
-
-Evidence and examples are recorded in [Recent CQG checklist test](../reports/Recent%20CQG%20checklist%20test.md) and the earlier [CQG composition examples](../reports/CQG%20composition%20examples.md). Recent contrasts include [Roy et al.](https://arxiv.org/html/2507.01086v2), [Collaviti et al.](https://arxiv.org/html/2407.04304v2), [Hale et al.](https://doi.org/10.1088/1361-6382/adc9f2) and [Beran et al.](https://arxiv.org/html/2603.20802). Citation counts helped select the sample. The resulting checklist makes no prediction about acceptance.
+9. **Discussion.** Return to the opening question with the benefit of the result. Explain what the reader can now infer, which assumptions matter for that inference, and what remains open as a consequence.

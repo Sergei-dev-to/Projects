@@ -1,5 +1,7 @@
 # Axial coordinates for Figure 1
 
+To draw adjacent copies on the same diagram, first choose null coordinates that stay regular across their common cap. We compactify these coordinates and translate each copy so that its front join coincides with the rear join of the next.
+
 Let \(v_0(x)=v_{\rm cap}(x,0,0)\). On \(x>-1\), choose
 \(H(0)=1\), \(H'/H=-1/(1+v_0)\), and
 \(G(x)=\exp(\int_0^x ds/(v_0(s)-1))\).

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three joined de Sitter bubble copies</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.45 system-ui,sans-serif;color:#203746;max-width:1150px;margin:auto;padding:22px}
+h1{font-size:clamp(22px,3.3vw,34px);margin:0 0 4px}p{margin:4px 0 12px}fieldset{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;border:1px solid #bcc7ca;border-radius:6px;padding:9px 14px}
+label{display:inline-flex;align-items:center;gap:6px}input[type=range]{width:115px;accent-color:#087e79}button{background:white;border:1px solid #86959b;border-radius:4px;padding:5px 9px;color:inherit;cursor:pointer}
+canvas{display:block;width:100%;height:clamp(390px,65vh,690px)}small{color:#455761}
+</style>
+<h1>A traveler and a light ray through three de Sitter bubbles</h1>
+<p>The solid red traveler and dashed violet ray pass the center of copy 2 at the same event. Unfold the sheets to see the ray at 45°.</p>
+<fieldset><legend>Diagram view</legend>
+<label>Fold <input id="fold" type="range" min="0" max="76" value="42"></label>
+<button id="flat">Unfold</button><button id="reset">Reset view</button>
+<label><input id="copy0" type="checkbox" checked> Copy 1</label>
+<label><input id="copy1" type="checkbox" checked> Copy 2</label>
+<label><input id="copy2" type="checkbox" checked> Copy 3</label>
+<label><input id="traveler" type="checkbox" checked> Traveler</label>
+<label><input id="ray" type="checkbox" checked> Light ray</label></fieldset>
+<canvas id="drawing" aria-label="A red traveler and dashed violet light ray cross two cap joins and reach distinct points of the third copy’s future infinity"></canvas>
+<p>After the second teal join the ray stays behind the third bubble’s rear horizon (dark dash-dot line). Both reach future infinity at separate points.</p>
+<small>The dotted edges of the same color are two banks of a cut along one cosmological horizon. Superposed colors outside the shared cap edges represent distinct events.</small>
+<script>
+const objects=/*GEOMETRY*/ [];
+const canvas=document.querySelector('#drawing'), ctx=canvas.getContext('2d');
+const fold=document.querySelector('#fold');
+const colors=['#dbe9f2','#f7e4b5','#d8e8d8'], outlines=['#386a8c','#92691c','#4f7650'];
+const rad=Math.PI/180;
+function render(){
+  const w=canvas.clientWidth,h=canvas.clientHeight,dpr=window.devicePixelRatio||1;
+  canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  const f=Number(fold.value),az=-12*f/42*rad,el=10*f/42*rad;
+  const dirs=[-f,0,f].map(phi=>[Math.cos(phi*rad)/2,Math.cos(phi*rad)/2,Math.sin(phi*rad)/Math.SQRT2]);
+  const offsets=[[0,0,0]];
+  for(let i=0;i<2;i++)offsets.push(offsets[i].map((v,k)=>v+2*dirs[i][k]));
+  function project(i,[x,t]){
+    const p=t-x-2*i,q=t+x+1, u=offsets[i];
+    const xx=-p/2+q*dirs[i][0]+u[0], yy=p/2+q*dirs[i][1]+u[1], zz=q*dirs[i][2]+u[2];
+    const depth=-Math.sin(az)*xx+Math.cos(az)*zz;
+    return [Math.cos(az)*xx+Math.sin(az)*zz,Math.cos(el)*yy+Math.sin(el)*depth];
+  }
+  const scene=objects.map(o=>({...o,pts:o.local.map(pt=>project(o.i,pt))}));
+  let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
+  for(const o of scene)for(const [x,y] of o.pts){xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y)}
+  const scale=Math.min((w-56)/(xmax-xmin),(h-100)/(ymax-ymin));
+  const screen=([x,y])=>[w/2+(x-(xmax+xmin)/2)*scale,h/2-(y-(ymax+ymin)/2)*scale];
+  const visible=[0,1,2].map(i=>document.querySelector('#copy'+i).checked);
+  const traveler=document.querySelector('#traveler').checked,light=document.querySelector('#ray').checked;
+  const order=['face','near','cut','past','future','join','rear','path','light'];
+  for(const kind of order)for(const o of scene){
+    if(o.kind!==kind || !visible[o.i] || (kind==='join'&&!visible[o.i+1]))continue;
+    if((kind==='path'&&!traveler)||(kind==='light'&&!light))continue;
+    const pts=o.pts.map(screen);
+    ctx.beginPath();ctx.moveTo(...pts[0]);for(const pt of pts.slice(1))ctx.lineTo(...pt);
+    ctx.setLineDash(({near:[4,3],cut:[1.4,3],light:[8,5],rear:[8,3,1.5,3]})[kind]||[]);
+    ctx.lineJoin='round';ctx.lineCap='round';ctx.globalAlpha=1;
+    if(kind==='face'){ctx.closePath();ctx.fillStyle=colors[o.i];ctx.globalAlpha=.64;ctx.fill()}
+    ctx.lineWidth=({face:.65,near:1,cut:1.3,past:2.5,future:2,join:3,rear:2,path:3.8,light:3.2})[kind];
+    ctx.strokeStyle=({join:'#087e79',path:'#9d1d37',light:'#5436a0',rear:'#203746'})[kind]||outlines[o.i];
+    if(kind==='path'||kind==='light'){ctx.save();ctx.lineWidth=6;ctx.strokeStyle='white';ctx.stroke();ctx.restore()}
+    ctx.stroke();
+  }
+  function label(at,txt,dx,dy,end){
+    const [x,y]=screen(at);ctx.globalAlpha=1;ctx.setLineDash([]);
+    if(traveler){ctx.beginPath();ctx.arc(x,y,4,0,2*Math.PI);ctx.fillStyle=end?'white':'#9d1d37';ctx.fill();ctx.strokeStyle='#9d1d37';ctx.lineWidth=2;ctx.stroke()}
+    ctx.font='bold 13px system-ui';const width=ctx.measureText(txt).width;
+    const left=Math.max(4,Math.min(w-4-width,x+dx-width/2)),base=y+dy;
+    ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(left+width/2,base-4);ctx.strokeStyle='#526069';ctx.lineWidth=.8;ctx.stroke();
+    ctx.fillStyle='rgba(255,255,255,.95)';ctx.fillRect(left-3,base-13,width+6,17);ctx.fillStyle='#203746';ctx.fillText(txt,left,base);
+  }
+  const paths=scene.filter(o=>o.kind===(traveler?'path':'light'));
+  if(traveler||light){
+    if(visible[0]) label(paths[0].pts[0],'Past infinity · 1',-42,28,true);
+    if(visible[0]&&visible[1])label(paths[0].pts.at(-1),'Front 1 / rear 2',-55,-25,false);
+    if(visible[1]&&visible[2])label(paths[1].pts.at(-1),'Front 2 / rear 3',115,-6,false);
+    if(visible[2])label(paths[2].pts.at(-1),'Future infinity · 3',45,-24,true);
+  }
+  if(light)for(const o of scene.filter(o=>o.kind==='light'&&visible[o.i])){
+    for(const [point,filled] of [[o.pts[0],o.i!==0],[o.pts.at(-1),o.i!==2]]){
+      const [x,y]=screen(point);ctx.save();ctx.translate(x,y);ctx.rotate(Math.PI/4);
+      ctx.setLineDash([]);ctx.fillStyle=filled?'#5436a0':'white';ctx.strokeStyle='#5436a0';ctx.lineWidth=1.6;
+      ctx.fillRect(-3.3,-3.3,6.6,6.6);ctx.strokeRect(-3.3,-3.3,6.6,6.6);ctx.restore();
+    }
+  }
+}
+document.querySelector('#flat').onclick=()=>{fold.value=0;render()};
+document.querySelector('#reset').onclick=()=>{fold.value=42;for(const input of document.querySelectorAll('[type=checkbox]'))input.checked=true;render()};
+document.querySelector('fieldset').oninput=render;
+new ResizeObserver(render).observe(canvas);render();
+</script></html>

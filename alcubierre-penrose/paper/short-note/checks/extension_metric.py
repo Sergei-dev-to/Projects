@@ -4,6 +4,7 @@ import sympy as s
 U, V, kappa, d = s.symbols("U V kappa d", nonzero=True, real=True)
 v = -1-kappa*U*V+U**2*V**2*d
 # t=-log(U)/kappa, x=x_H+UV; d denotes d(UV,y,z).
+# The pullback uses the value of d but no derivatives of it.
 jacobian = s.Matrix([[-1/(kappa*U), 0], [V, U]])
 original = s.Matrix([[v*v-1, -v], [-v, 1]])
 pulled_back = s.simplify(jacobian.T*original*jacobian)
