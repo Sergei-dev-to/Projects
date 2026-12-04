@@ -1,0 +1,99 @@
+{
+  "scope": "Distinct positive-square model; no cutoff-uniform locality theorem or novelty claim",
+  "parameters": {
+    "gamma": 0.5,
+    "balance": 1.0,
+    "kinetic": 1.0,
+    "quartic": 1.0,
+    "non_gaussian": 0.0,
+    "theta": 2.0,
+    "time": 2.0,
+    "samples": 401
+  },
+  "gaussian_continuum_summary": {
+    "initial_energy": 4.75,
+    "energy_error": 1.333138044401494e-10,
+    "purity_error": 6.392930629317561e-11,
+    "sampled_max_Q": 1.845204191246539,
+    "sampled_max_P": 2.562018271898631,
+    "sampled_min_kinetic_coefficient": -0.6590663729340687,
+    "Q_energy_bound": 2.179449471770337,
+    "P_energy_bound": 4.75
+  },
+  "kinetic_sector_caveat": "A positive total energy functional need not give a positive effective kinetic coefficient. This trajectory leaves that sector; no continuum non-Gaussian well-posedness claim is made.",
+  "sampled_trajectory": [
+    {
+      "time": 0.0,
+      "Q": 0.5,
+      "P": 2.5,
+      "C": 1.0
+    },
+    {
+      "time": 0.25,
+      "Q": 1.844187975033316,
+      "P": 0.7463847268874506,
+      "C": -1.0613546711847475
+    },
+    {
+      "time": 0.5,
+      "Q": 0.34117844150335075,
+      "P": 2.437117339331196,
+      "C": 0.7625561589726708
+    },
+    {
+      "time": 0.75,
+      "Q": 1.83180184547045,
+      "P": 0.47768278795334745,
+      "C": -0.79058219845714
+    },
+    {
+      "time": 1.0,
+      "Q": 0.22208768618349123,
+      "P": 2.377587448011365,
+      "C": 0.5272882466179447
+    },
+    {
+      "time": 1.25,
+      "Q": 1.8147268316446787,
+      "P": 0.2817358470262018,
+      "C": -0.5111492942643145
+    },
+    {
+      "time": 1.5,
+      "Q": 0.14490435398402474,
+      "P": 2.3336653591987173,
+      "C": 0.2969145858345156
+    },
+    {
+      "time": 1.75,
+      "Q": 1.801956441261537,
+      "P": 0.16792719508372853,
+      "C": -0.22934142851644324
+    },
+    {
+      "time": 2.0,
+      "Q": 0.11025266292064025,
+      "P": 2.3126241864532826,
+      "C": 0.0705193227406414
+    }
+  ],
+  "native_comparison": {
+    "scope": "Same initial chirped vacuum, different Hamiltonian and energy",
+    "native_energy": 1.5,
+    "native_collapse_time_approx": 0.46706336762385314
+  },
+  "canonical_selection_control": {
+    "parameters": "U=lambda=balance=1, g=0, gamma>0",
+    "energy_lower_bound": "e >= sum_i[P_ii+Q_ii^2] >= sum_i[1/(4Q_ii)+Q_ii^2] >= 3L/4",
+    "unique_minimizer": "Product oscillator vacuum: Q=P=I/2, C=0",
+    "reason": "Equality fixes each marginal to the pure minimum-uncertainty vacuum, hence the joint state is a product",
+    "scope": "Canonical untruncated algebra only; this is not selection of extended geometry"
+  },
+  "finite_N_caveat": {
+    "exact_product_correction": "[lambda sum_i Var(q_i^2) + gamma sum_ij Var(q_i q_j-s p_i p_j)]/N",
+    "vacuum_square_correction_per_flavor": "gamma (1+s)^2 L(L+1)/(4N)",
+    "vacuum_square_correction_per_site": "gamma (1+s)^2 (L+1)/(4N)",
+    "scope": "Fixed-L mean-field order; no arbitrary joint N,L limit is claimed"
+  },
+  "evaluation": "Floating-point diagnostics, not interval certificates"
+}

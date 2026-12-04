@@ -1,0 +1,13 @@
+{
+  "scope": "Representation audit, not a new histories/process theorem",
+  "one_time_ILS_eigenvalues": [
+    -0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "two_time_ILS_trace": 1.0,
+  "two_time_ILS_nonhermiticity_frobenius": 2.449489742783178,
+  "proper_process_min_eigenvalue": 0.0,
+  "proper_process_trace": 4.0
+}

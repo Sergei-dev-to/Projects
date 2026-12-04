@@ -71,6 +71,21 @@ microcanonical or canonical states determined by the energy constraint
 Within this framework, entanglement is controlled by the smaller effective
 Hilbert-space dimension compatible with the constraint.
 
+\paragraph{Scope: destination versus dynamics.}
+Condition \eqref{eq:balance} below is a statement about the entanglement of a
+\emph{typical} pure state at fixed accessible dimensions---a destination or
+typical-entropy statement---not a derivation that any particular dynamics turns
+over at $E_A^\star$. Applying it to a dissipative or otherwise non-uniform
+process requires a further assumption: that at each instant the joint state is
+close to a typical state of the instantaneously accessible energy shell. In a
+chaotic system with large microcanonical entropy $S$ this assumption is
+self-consistent, because the relevant subsystem purities self-average---their
+fluctuations about the typical value are suppressed as $O(e^{-S/2})$, and remain
+$O(e^{-S/2})$ even at the turnover, where they are largest. For systems whose
+accessible entropy is $O(1)$ the same fluctuations are $O(1)$, and
+\eqref{eq:balance} carries no dynamical content: any half-energy turnover in such
+a system must be established directly rather than inferred from dimension balance.
+
 \paragraph{Dimension-balance condition.}
 Under the assumption above, entropy turnover occurs when the effective dimensions of
 the two subsystems become comparable, leading to the balance condition
@@ -79,6 +94,15 @@ the two subsystems become comparable, leading to the balance condition
 S_A(E_A^\star) = S_B(E_0 - E_A^\star),
 \end{equation}
 up to finite-size and energy-window corrections.
+Equation \eqref{eq:balance} locates a stationary point of the typical entropy
+precisely when the two entropies have matched slopes there,
+\begin{equation}
+\label{eq:slopematch}
+S_A'(E_A^\star) = S_B'(E_0 - E_A^\star);
+\end{equation}
+when \eqref{eq:slopematch} fails, the turnover is displaced from the balance point
+by a subextensive amount. Theorem~\ref{thm:half_energy} satisfies
+\eqref{eq:slopematch} identically.
 Equation \eqref{eq:balance} is the energy-resolved analogue of Page’s
 dimension-balance criterion for random pure states \cite{Page1993}.
 
@@ -133,6 +157,9 @@ E_A^\star = \frac{E_0}{1+(\alpha_A/\alpha_B)^{1/\gamma}}.
 If $\alpha_A=\alpha_B$, then $E_A^\star=E_0/2$ for any $\gamma$.
 This symmetry-based half-energy result is distinct from the linear-entropy mechanism
 of Theorem~\ref{thm:half_energy}.
+For $\alpha_A=\alpha_B$ the slopes match at $E_0/2$, so \eqref{eq:slopematch} holds
+and $E_A^\star$ is also the entropy turnover; for $\alpha_A\neq\alpha_B$ it is the
+balance point only.
 \end{proposition}
 
 \section{Relation to Markovian cooling and many-body models}
@@ -144,6 +171,19 @@ than information backflow.
 Related Page-curve--like behavior has been reported in free-fermion models
 \cite{Kehrein2024} and in interacting spin chains coupled to baths
 \cite{RayDharKulkarni2025}.
+
+We stress the scope of this correspondence in light of the caveat above. The
+two-level and harmonic-oscillator models of \cite{Glatthard2025} are
+$O(1)$-entropy systems, and their half-energy turnover has an elementary origin
+independent of any large-dimension balance: the emitter passes through its
+maximally mixed state when half the excitation has decayed. For these models the
+framework should be read as \emph{organizing} the coincidence, not deriving it;
+the dimension-balance argument acquires genuine dynamical content, via the
+self-averaging noted above, only for systems with an extensive entropy. Its
+distinctive prediction there is not the half-energy value itself but its
+computable departure from one half once the entropy--energy relation ceases to be
+linear with a common slope (Proposition~\ref{prop:powerlaw} and the black-hole
+remark below).
 
 \section{Remark on black holes and scope}
 

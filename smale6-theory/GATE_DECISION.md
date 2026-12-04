@@ -1,7 +1,13 @@
-# Binary stopping-gate decision
+# Phase I binary stopping-gate decision
 
 **Decision date:** 2026-07-22  
 **Decision:** **PASS - consolidate and stop this search program**
+
+**Later status:** This gate closed the original counterexample-search phase.
+User-directed work subsequently reopened a separate Phase II; it did not operate
+under this stopping rule.  See `PHASE_II_DECISION_2026-08-24.md` for the
+retrospective scope and closure record.  This note is preserved rather than
+rewritten so that the original decision remains auditable.
 
 ## Gate fixed before the final review
 
@@ -38,10 +44,11 @@ normalization. Then every squared-distance function is a square in
 coordinatewise squaring, its pulled-back hyperplane bundle is a square, and
 \(\deg C\ge4\).
 
-Consequently, any infinite positive-mass fiber in Smale's sixth problem
-contains such a degree-at-least-four algebraic distance curve. The
-semialgebraic bridge covers both an explicit continuum and a merely
-countably infinite hypothetical fiber.
+Consequently, any infinite positive-mass fiber in Smale's sixth problem has
+a physical Nash arc whose squared-distance image has such a
+degree-at-least-four algebraic Zariski closure. The semialgebraic bridge
+covers both an explicit continuum and a merely countably infinite
+hypothetical fiber.
 
 ## Novelty and value assessment
 

@@ -1,0 +1,985 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[margin=1in]{geometry}
+\usepackage[final]{microtype}
+\usepackage{hyperref}
+\usepackage{doi}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue,
+  pdftitle={Positive Radical Rigidity and a Degree-Eight Barrier for Central-Configuration Curves},
+  pdfauthor={Sergei Slobodov},
+  pdfsubject={A structural obstruction for positive-mass central-configuration continua},
+  pdfkeywords={central configuration, Smale's sixth problem, mutual distances, algebraic curve, coordinatewise square, projective degree}
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\OO}{\mathcal{O}}
+\DeclareMathOperator{\Sq}{Sq}
+
+\emergencystretch=2em
+
+\begin{document}
+\raggedbottom
+
+\title{Positive Radical Rigidity and a Degree-Eight Barrier\\
+for Central-Configuration Curves}
+
+\author{Sergei Slobodov\\
+  \href{mailto:sergei@slobodov.com}{\texttt{sergei@slobodov.com}}}
+
+\date{August 25, 2026\\[2pt]\small Candidate release v0.1.0}
+
+\maketitle
+
+\begin{abstract}
+Smale's sixth problem asks whether one fixed set of positive masses can form
+infinitely many distinct central configurations---the special arrangements
+that generate shape-preserving Newtonian motion.  Suppose such a family did
+exist, and record all of its labelled squared distances.  We prove that the
+projective algebraic curve \(C\) traced by these data could not be simple:
+its degree would be divisible by four and at least eight.  The reason is that
+positivity forces the ordinary distances to be rational functions on the
+curve after its singularities are resolved; no extra square-root cover is
+needed.  Fixed inertia gives a second parity constraint.  The smallest
+remaining case would come from a quadratic curve (a conic), but positivity
+around the conic prevents the poles required by a nonconstant distance from
+cancelling.  If the degree-eight bound is sharp, the resolved curve must be
+rational or elliptic, reducing the first surviving case to the two simplest
+genera.  The argument works in every ambient dimension.  It also gives
+denominator-sensitive degree bounds for rational homogeneous potentials
+\(r^{-\alpha}\).  We also show that any infinite fixed-mass fiber would
+contain a physical arc to which the theorem applies.  Thus the result is a
+necessary complexity condition on a counterexample, not a proof of
+finiteness.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+
+A central configuration is an arrangement of bodies for which every
+gravitational acceleration points toward the center of mass with one common
+proportionality factor.  It generates a motion that can rotate and change
+scale but not shape.  Smale asked whether fixed positive masses admit only
+finitely many such shapes, after translations, rotations, and dilations are
+removed \cite{Smale1998}.  The question remains open in general.
+
+This paper approaches the problem by asking how simple a counterexample
+could be.  Fix the overall size by fixing the moment of inertia, exclude
+collisions, and record the complete labelled list of squared mutual
+distances.  A hypothetical continuum then traces an algebraic curve \(C\) in
+projective distance space.  Our main conclusion is that this curve cannot be
+algebraically small:
+\[
+  \deg C\equiv0\pmod 4,
+  \qquad
+  \deg C\geq8.
+\]
+Nothing in this conclusion depends on the ambient dimension: it holds for
+configurations in every \(\RR^d\), \(d\geq1\).  Moreover, if \(C\) spans a
+projective \(r\)-plane, the divisibility combines with the elementary
+nondegenerate-curve bound to give
+\[
+  \deg C\geq\max\!\left\{8,4\left\lceil\frac r4\right\rceil\right\}.
+\]
+
+The first step is a global lifting statement.  Every squared-distance
+function is a square in \(\RR(\widetilde C)\), the function field of the
+normalization.  Thus the positive ordinary distances seen on the physical
+arc extend as rational functions on \(\widetilde C\), and the normalized
+distance map factors through coordinatewise squaring.  Fixed inertia adds a
+second parity constraint: the lifting line bundle has even degree.  This
+makes \(\deg C\) divisible by four.  If equality held, the ordinary-distance
+lift would be a real conic.  Positivity propagates around its connected real
+locus, after which a divisor argument shows that the poles forced by any
+nonconstant distance cannot cancel.  The quartic case is therefore
+impossible.
+
+The conclusion is an obstruction rather than a solution of the
+finiteness problem.  The masses must be fixed and strictly positive, the
+family must be collision-free and normalized to fixed inertia, and every
+labelled distance must be retained.  Appendix~\ref{app:infinite-fibers} shows
+that these hypotheses still capture any genuine counterexample: an infinite
+fixed-mass fiber supplies a physical Nash arc whose distance image has such a
+curve as its algebraic closure.  The sign assumption cannot be dropped.
+Roberts's five-body continuum with one negative mass has a squared-distance
+image that is a line.
+
+The same mechanism has an arithmetic extension.  For the homogeneous
+potential \(U_\alpha=\sum_{i<j}m_im_jr_{ij}^{-\alpha}\), write
+\(\alpha/2=p/q\) in lowest terms.  Positive radical independence forces every
+squared distance to be a \(q\)-th power on the normalization.  Consequently
+\(q\mid\deg C\) and \(\deg C\geq2q\); when \(q\) is even, the real-parity and
+conic arguments strengthen this to \(2q\mid\deg C\) and
+\(\deg C\geq4q\).  The Newtonian law is the case \(p/q=1/2\).
+
+\paragraph{Context.}
+Mutual-distance formulations place the central-configuration problem
+naturally in algebraic geometry
+\cite{AlbouyChenciner1997,Dias2017,Leandro2025}, while
+the structure of exceptional mass fibers remains subtle
+\cite{AlbouyKaloshin2012}.  Our argument combines known radical-independence
+and coordinatewise-power geometry with two positive real identities: fixed
+potential and fixed inertia.  Neither abstract ingredient is claimed as new;
+the candidate contribution is the resulting global distance-cover splitting
+and degree-eight obstruction.  A detailed comparison follows the proof.
+
+\section{Precise setup and main theorem}
+\label{sec:setup}
+
+Fix \(n\geq2\), an ambient Euclidean dimension \(d\geq1\), and masses
+\(m_1,\ldots,m_n>0\).  Put
+\[
+  M=\sum_i m_i,\qquad
+  E=\bigl\{\{i,j\}:1\leq i<j\leq n\bigr\},\qquad
+  N=|E|,\qquad
+  w_{ij}=m_i m_j.
+\]
+For a collision-free labelled configuration
+\(q=(q_1,\ldots,q_n)\in(\RR^d)^n\) with center of mass zero, define
+\[
+  s_{ij}=\lVert q_i-q_j\rVert^2,\qquad
+  U(q)=\sum_{i<j}\frac{w_{ij}}{\sqrt{s_{ij}}},
+\]
+and use the centered inertia convention
+\begin{equation}
+  I(q)=\sum_i m_i\lVert q_i\rVert^2
+      =\frac{1}{M}\sum_{i<j}w_{ij}s_{ij}.
+  \label{eq:inertia}
+\end{equation}
+We use the constrained-critical definition: \(q\) is a central
+configuration when, on the center-of-mass subspace,
+\(dU_q=\lambda\,dI_q\) for some scalar \(\lambda\).
+
+Let \(J\) be a real open interval and let
+\[
+  q\colon J\longrightarrow(\RR^d)^n
+\]
+be a real-analytic arc of central configurations with these fixed masses,
+center of mass zero, no collisions, and \(I(q(t))=I_0>0\).  Assume its full
+labelled distance vector is nonconstant.  Consider the inertia-normalized
+projective distance map
+\begin{equation}
+  \delta(t)=[1:(s_e(t))_{e\in E}]\in\PP^N(\RR).
+  \label{eq:distance-map}
+\end{equation}
+The first coordinate is redundant rather than artificial: by
+\eqref{eq:inertia},
+\[
+  1=\frac{1}{M I_0}\sum_e w_e s_e
+\]
+on the arc.  Thus \eqref{eq:distance-map} is linearly equivalent, on the
+fixed-inertia hyperplane, to the usual full projective squared-distance map.
+
+Assume that the projective Zariski closure of \(\delta(J)\) is
+one-dimensional.  After shrinking \(J\), the image is Zariski dense in a
+real irreducible curve component \(C\), with its reduced structure.  Since
+\(\RR\) is perfect, \(C_{\CC}\) is reduced.  Because \(C\) is irreducible
+over \(\RR\), complex conjugation acts transitively on the irreducible
+components of \(C_{\CC}\).  If \(C_{\CC}\) were reducible, it would therefore
+have exactly two distinct components \(C_1,\overline{C_1}\), exchanged by
+conjugation.  Every real point would belong to both components and hence to
+the finite intersection \(C_1\cap\overline{C_1}\), contradicting the infinite
+image of the nonconstant real arc.  Thus \(C\) is geometrically integral.
+
+Let
+\[
+  f\colon\widetilde C\longrightarrow C\hookrightarrow\PP^N_{\RR}
+\]
+be the normalization map followed by the embedding, and put
+\(K=\RR(\widetilde C)\).  On the affine chart \(X_0\neq0\), write
+\(s_e=X_e/X_0\in K^\times\).  All projective degrees below mean geometric
+degrees after base change to \(\CC\).  The singular locus of \(C\) is finite,
+whereas the distance arc is nonconstant.  After shrinking \(J\) once more,
+its image lies in the smooth locus of \(C\), so it lifts uniquely to a
+real-analytic arc on \(\widetilde C\).  We use this lifted arc below without
+changing notation.
+
+\begin{theorem}[Positive-radical square lift and degree barrier]
+\label{thm:main}
+Under the hypotheses above:
+\begin{enumerate}
+  \item Every \(s_e\) is a square in \(K\).
+  \item If
+  \[
+    \Sq([Y_0:(Y_e)_{e\in E}])
+      =[Y_0^2:(Y_e^2)_{e\in E}]
+  \]
+  is coordinatewise squaring on \(\PP^N_{\RR}\), there is a real morphism
+  \(g\colon\widetilde C\to\PP^N_{\RR}\) such that \(f=\Sq\circ g\).
+  \item On the normalization,
+  \[
+    f^*\OO_{\PP^N}(1)
+      \cong\bigl(g^*\OO_{\PP^N}(1)\bigr)^{\otimes2}.
+  \]
+  If \(\mathcal A=g^*\OO_{\PP^N}(1)\), then \(\deg\mathcal A\) is even.
+  In particular,
+  \[
+    \deg C\equiv0\pmod4.
+  \]
+  \item The nonconstant curve \(C\) cannot have degree four.  Consequently
+  \(\deg C\geq8\).
+  \item If \(r=\dim\langle C\rangle\) is the projective dimension of the
+  linear span of \(C\), then
+  \[
+    \deg C\geq
+    \max\!\left\{8,4\left\lceil\frac r4\right\rceil\right\}.
+  \]
+\end{enumerate}
+\end{theorem}
+
+The first two conclusions say that passing from squared distances to
+ordinary distances requires no additional square-root cover after
+normalization.  Fixed inertia then doubles the apparent divisibility from two
+to four.  At the smallest remaining degree, the ordinary-distance image
+would be a conic; constant potential and positivity exclude it.
+The final assertion records that a nondegenerate integral curve in its
+projective \(r\)-dimensional span has degree at least \(r\).
+
+\paragraph{How the proof works.}
+Along a fixed-inertia family of central configurations, the Newtonian
+potential is constant.  Written in terms of squared distances, it is a
+positive weighted sum of their inverse square roots.  Linear independence
+separates the resulting terms by square class.  Within each nontrivial class,
+positivity prevents the coefficient sum from vanishing; hence only the
+trivial square class can occur.  This produces the global square lift.  Fixed
+inertia becomes a positive sum-of-squares identity among the lifting
+sections.  The distinguished section representing the affine coordinate
+cannot vanish at a real point, so its divisor consists of complex-conjugate
+pairs and the lifting degree is even.  In the quartic case the lift is a real
+conic.  Positivity extends from the physical arc around its entire real
+locus, and any complex pole in the constant-potential identity can only be
+shared by positive proportional terms.  Such poles add instead of
+cancelling, a contradiction.
+
+\section{Why the square roots cannot cancel}
+\label{sec:radical-rigidity}
+
+\subsection{Constancy of the potential}
+
+\begin{lemma}[Constancy of the potential]
+\label{lem:constant-potential}
+The Newtonian potential \(U\) is constant on \(J\).
+\end{lemma}
+
+\begin{proof}
+At a central configuration on the center-of-mass subspace,
+\[
+  dU_{q(t)}=\lambda(t)\,dI_{q(t)}.
+\]
+Differentiating along the arc gives
+\[
+  \frac{d}{dt}U(q(t))
+    =dU_{q(t)}(q'(t))
+    =\lambda(t)\frac{d}{dt}I(q(t))
+    =0.
+\]
+Hence \(U(q(t))=U_0>0\) on the connected interval \(J\), and
+\begin{equation}
+  \sum_{e\in E}w_e\sqrt{s_e^{-1}}=U_0,
+  \label{eq:constant-potential}
+\end{equation}
+using the positive physical square roots.
+\end{proof}
+
+This constancy step is known; see
+\cite[Lemma~2]{AlbouyKaloshin2012}.  The next lemma uses the abstract
+independence behind Carr--O'Sullivan's results
+\cite[especially Prop.~4.4]{CarrOSullivan2009}, but applies it over a curve
+function field with the ordering supplied by a physical real germ.  Nagy's
+conditional Zenodo working paper also uses real-branch positivity and
+monodromy to exclude odd-order zeros and to choose single-valued roots on
+simply connected continuation domains \cite{Nagy2026}.  The point here is global: the lemma
+also eliminates unramified square classes on the complete normalization.
+
+\subsection{Separating square classes}
+
+\begin{lemma}[Positive square-class separation]
+\label{lem:square-class}
+Let \(K\) be the real function field of a geometrically integral real
+algebraic curve with a real open arc.  Let
+\(a_1,\ldots,a_m\in K^\times\) be regular and strictly positive on that arc,
+and let \(c_1,\ldots,c_m>0\).  Suppose the positive analytic square-root
+branches satisfy
+\begin{equation}
+  \sum_{j=1}^m c_j\sqrt{a_j}=b,\qquad b\in K,
+  \label{eq:radical-relation}
+\end{equation}
+on the arc.  Then every \(a_j\) is a square in \(K\).
+\end{lemma}
+
+\begin{proof}
+Let \(V\) be the finite subgroup of \(K^\times/(K^\times)^2\) generated by
+the classes \([a_j]\).  Choose indices \(j_1,\ldots,j_r\) such that
+\([a_{j_1}],\ldots,[a_{j_r}]\) form an \(\FF_2\)-basis of \(V\), and set
+\(\beta_k=a_{j_k}\).  Thus every \(\beta_k\) is strictly positive on the
+arc.  Put
+\[
+  F=K(\sqrt{\beta_1},\ldots,\sqrt{\beta_r}).
+\]
+After shrinking the physical interval, take every \(\sqrt{\beta_k}\) to be
+its positive analytic branch.  Because the square classes are independent,
+the monomials
+\[
+  B_{\epsilon}
+    =\prod_{k=1}^r(\sqrt{\beta_k})^{\epsilon_k},
+  \qquad \epsilon\in\{0,1\}^r,
+\]
+form a \(K\)-basis of \(F\).
+
+For each \(j\), there are \(h_j\in K^\times\) and
+\(\epsilon(j)\in\{0,1\}^r\) such that
+\[
+  \sqrt{a_j}=h_jB_{\epsilon(j)}.
+\]
+With the chosen positive branches, this equality forces \(h_j\) to be a
+positive physical germ.  After shrinking once more, every \(h_j\) is
+positive on the interval.
+
+The lift of the physical subarc to the chosen sheet of the multiquadratic
+cover gives an injective homomorphism from \(F\) to the field of meromorphic
+real-analytic germs at a point of the shrunken physical arc.  Thus
+\eqref{eq:radical-relation}, initially an analytic identity, is an identity
+in \(F\).  For every nonzero \(\epsilon\), independence of the
+\(B_{\epsilon}\) gives
+\[
+  \sum_{\substack{1\leq j\leq m\\\epsilon(j)=\epsilon}}c_jh_j=0
+\]
+in \(K\).  At a generic physical point every summand is strictly positive,
+which is impossible.  Hence no nontrivial square class occurs, so each
+\(a_j\) is a square in \(K\).
+\end{proof}
+
+Apply Lemma~\ref{lem:square-class} to \eqref{eq:constant-potential} with
+\[
+  a_e=s_e^{-1},\qquad c_e=w_e>0,\qquad b=U_0.
+\]
+It follows that \(s_e^{-1}\), and therefore \(s_e\), is a square in \(K\)
+for every labelled edge \(e\).  This proves the first assertion of
+Theorem~\ref{thm:main}.
+
+\section{From square roots to a degree-eight barrier}
+\label{sec:degree-barrier}
+
+\subsection{The square lift and the first parity constraint}
+
+Choose \(\rho_e\in K\) with \(\rho_e^2=s_e\), and set \(\rho_0=1\).
+These functions define a rational map
+\[
+  g_0=[1:(\rho_e)_{e\in E}]
+    \colon\widetilde C\dashrightarrow\PP^N_{\RR}.
+\]
+A rational map from a smooth complete curve to projective space extends
+uniquely to a morphism; call the extension \(g\).  At the generic point,
+\[
+  \Sq(g)=[1:(\rho_e^2)_{e\in E}]
+        =[1:(s_e)_{e\in E}]
+        =f.
+\]
+The two morphisms agree generically and therefore everywhere.  Since
+\[
+  \Sq^*\OO_{\PP^N}(1)\cong\OO_{\PP^N}(2),
+\]
+we obtain
+\begin{equation}
+  f^*\OO_{\PP^N}(1)
+    \cong\bigl(g^*\OO_{\PP^N}(1)\bigr)^{\otimes2}.
+  \label{eq:bundle-square}
+\end{equation}
+The map \(f\) is the normalization and is generically one-to-one onto \(C\).
+Therefore
+\[
+  \deg C
+    =\deg f^*\OO_{\PP^N}(1)
+    =2\deg g^*\OO_{\PP^N}(1),
+\]
+which is even.  This proves the second assertion and the line-bundle identity
+in the third assertion of Theorem~\ref{thm:main}.
+
+\begin{remark}
+Equation~\eqref{eq:bundle-square} is a statement on
+\(\widetilde C\).  No descent of a square root of \(\OO_C(1)\) through
+singularities of \(C\) is asserted.  General coordinatewise power maps and
+their degrees are studied in \cite{DeyGorlachKaihnsa2020}; here positivity
+is what produces the lift from the physical curve.
+\end{remark}
+
+\subsection{Fixed inertia doubles the divisibility}
+
+Set
+\[
+  \mathcal A=g^*\OO_{\PP^N}(1),
+\]
+and let \(y_0,(y_e)_{e\in E}\in H^0(\widetilde C,\mathcal A)\) be the
+coordinate sections defining \(g\).  On the physical affine chart,
+\(\rho_e=y_e/y_0\).  The fixed-inertia identity extends from the physical
+arc to the following identity of global sections of \(\mathcal A^{\otimes2}\):
+\begin{equation}
+  \sum_{e\in E}w_e y_e^2=M I_0\,y_0^2.
+  \label{eq:homogeneous-inertia}
+\end{equation}
+
+The section \(y_0\) has no real zero.  Indeed, at a real zero of \(y_0\),
+choose a real local trivialization of \(\mathcal A\).  Equation
+\eqref{eq:homogeneous-inertia} becomes a positive weighted sum of real
+squares equal to zero, so every \(y_e\) vanishes there.  This contradicts
+the base-point-freeness of the coordinate sections defining \(g\).
+
+The effective divisor of a nonzero real section is invariant under complex
+conjugation.  Since \(\operatorname{div}(y_0)\) has no real point, its support
+comes in conjugate pairs.  Hence
+\[
+  \deg\mathcal A=\deg\operatorname{div}(y_0)\equiv0\pmod2.
+\]
+Together with \eqref{eq:bundle-square}, this gives
+\[
+  \deg C=2\deg\mathcal A\equiv0\pmod4.
+\]
+This proves the remaining assertion in part~3 of Theorem~\ref{thm:main}.
+
+\subsection{Why the quartic case is impossible}
+
+Suppose for contradiction that \(\deg C=4\).  Then
+\(\deg\mathcal A=2\).  Let \(D\) be the reduced image curve of \(g\), and
+let \(h=\Sq|_D\colon D\to C\).  The normalization map factors as
+\[
+  f=h\circ g.
+\]
+Generic degrees of nonconstant maps of projective curves multiply.  Since
+\(f\) has generic degree one, both \(g\colon\widetilde C\to D\) and
+\(h\colon D\to C\) have generic degree one.  It follows that
+\[
+  \deg\mathcal A=(\deg g)(\deg D)=\deg D=2.
+\]
+The complexification of \(D\) is integral because it is the image of the
+integral curve \(\widetilde C_{\CC}\).  Thus \(D\) is a smooth real conic,
+and the finite birational map \(g\colon\widetilde C\to D\) is an isomorphism.
+Because \(D\) contains the physical real arc, it has a real point; hence
+\(D(\RR)\cong\PP^1(\RR)\) is connected.
+
+Choose the signs of the \(\rho_e=y_e/y_0\) so that every \(\rho_e\) is the
+positive ordinary distance on the physical arc.  The preceding subsection
+shows that \(y_0\) never vanishes on \(D(\RR)\), so all \(\rho_e\) are
+continuous there.  Consider
+\[
+  \Omega=\{x\in D(\RR):\rho_e(x)>0\text{ for every }e\in E\}.
+\]
+This set is nonempty and open.  It is also closed.  Otherwise, approaching a
+boundary point from \(\Omega\), at least one \(\rho_e\) would tend to zero
+from above while all the others remained nonnegative.  But the function-field
+identity
+\begin{equation}
+  \sum_{e\in E}w_e\frac{y_0}{y_e}=U_0
+  \label{eq:conic-potential}
+\end{equation}
+would then have a left side tending to \(+\infty\).  Connectedness gives
+\(\Omega=D(\RR)\).  In particular, none of the sections \(y_e\) has a real
+zero.
+
+Because \(g\) is nonconstant, some ratio \(\rho_e=y_e/y_0\) is nonconstant.
+The real degree-two section \(y_e\) has no real zero, so on the complex conic
+\[
+  \operatorname{div}(y_e)=p+\overline p
+\]
+for a nonreal point \(p\).  The section \(y_0\) does not vanish at \(p\): if
+it did, realness and degree two would give the same divisor for \(y_0\) and
+\(y_e\), making their ratio constant.  Thus \(y_0/y_e\) has a pole at \(p\).
+
+Any term that could cancel this pole in \eqref{eq:conic-potential} must have
+\(y_j(p)=0\).  Realness then also gives \(y_j(\overline p)=0\), so the two
+degree-two sections have identical divisors and
+\[
+  y_j=c_jy_e
+\]
+for some \(c_j\in\RR^\times\).  Since both \(y_j/y_0\) and \(y_e/y_0\) are
+positive on \(D(\RR)\), one has \(c_j>0\).  Grouping all terms with the pole
+at \(p\) gives
+\[
+  \left(\sum_{j:y_j(p)=0}\frac{w_j}{c_j}\right)\frac{y_0}{y_e}.
+\]
+Its coefficient is strictly positive, so the pole cannot cancel.  This
+contradicts \eqref{eq:conic-potential}.  Therefore \(\deg C\neq4\).
+Together with divisibility by four, this proves \(\deg C\geq8\) and completes
+part~4 of Theorem~\ref{thm:main}.  Finally, \(C\) is nondegenerate in its
+span \(\PP^r\), so the standard degree bound for nondegenerate integral
+curves gives \(\deg C\geq r\).  Combining this with divisibility by four and
+the exclusion of degree four proves part~5 and completes the theorem.
+
+\begin{remark}
+The last argument does not assume that positivity survives at the complex
+point \(p\).  Positivity is first propagated only along \(D(\RR)\).  The
+degree-two divisor structure then forces any sections sharing \(p\) to be
+real proportional, and their sign on \(D(\RR)\) makes the proportionality
+constant positive.  This is what prevents the shared complex poles from
+cancelling.
+\end{remark}
+
+\subsection{The first surviving case has genus at most one}
+
+The degree-eight equality case is already much more rigid than an arbitrary
+algebraic curve.
+
+\begin{corollary}[Geometry at equality]
+\label{cor:degree-eight}
+If \(\deg C=8\), then the normalization \(\widetilde C\) has genus at most
+one.  More precisely, the ordinary-distance image is either a rational
+normal quartic in its linear span \(\PP^4\), or a degree-four curve on a
+smooth real quadric surface in its linear span \(\PP^3\), whose
+complexification has bidegree \((2,2)\).
+Thus \(\widetilde C\) is rational
+or, after choosing a physical real point as origin, elliptic.  If
+\(\ell=\dim\langle C\rangle\), then \(\ell\leq8\), and the elliptic case has
+\(\ell\leq7\); in particular, \(\ell=8\) forces the rational case.
+\end{corollary}
+
+\begin{proof}
+Let \(D\) be the reduced image of the ordinary-distance map \(g\).  As in the
+quartic exclusion, generic degrees in
+\[
+  \widetilde C\xrightarrow{g}D\xrightarrow{\Sq|_D}C
+\]
+multiply to the generic degree one of the normalization map \(f\).  Hence
+both maps are birational and
+\[
+  \deg D=\deg g^*\OO_{\PP^N}(1)=4.
+\]
+In particular, \(g\) is the normalization of \(D\).
+
+The fixed-inertia identity places \(D\) on the real Lorentz quadric
+\begin{equation}
+  Q:\qquad
+  \sum_{e\in E}w_eY_e^2=M I_0Y_0^2,
+  \label{eq:inertia-quadric}
+\end{equation}
+whose defining form has signature \((N,1)\).  Let
+\(L=\langle D\rangle\cong\PP^r_{\RR}\).  Since \(D\) is a nondegenerate
+degree-four curve in \(L\), one has \(r\leq4\).  It cannot have \(r\leq1\),
+because an integral projective curve in \(\PP^1\) is the degree-one line.
+It cannot have \(r=2\): if
+the restriction of \(Q\) to this plane were nonzero, a conic would contain
+the integral plane quartic \(D\), while if the restriction vanished
+identically, the Lorentz form would have a three-dimensional totally
+isotropic real vector subspace.  Both are impossible.  Thus \(r=3\) or
+\(4\).
+
+If \(r=4\), a nondegenerate integral curve of degree equal to the dimension
+of its span is a rational normal curve.  Hence \(D\) is a rational normal
+quartic and \(\widetilde C\cong D\) is rational.
+
+Suppose \(r=3\).  The restriction \(Q|_L\) is nondegenerate.  Indeed, if a
+nonzero vector \(v\) lay in its radical, then \(v\) would be null and
+\(L\) would lie in the Lorentz-orthogonal hyperplane \(v^\perp\).  The
+  induced form on \(v^\perp/\RR v\) is positive definite, so the real null
+  locus in \(L\) would consist only of \([v]\), contradicting the physical
+  real arc on \(D\).  Since \(D(\RR)\) contains that physical arc,
+  \(Q|_L\) is indefinite.  Its negative index is at most the negative index
+  one of the ambient Lorentz form.  Hence \(Q|_L\) has signature \((3,1)\)
+  and defines a smooth real quadric surface.  Over \(\CC\) it is
+\(\PP^1\times\PP^1\), and complex conjugation exchanges its two rulings.
+The complexification \(D_{\CC}\) is integral, as the image of the integral
+curve \(\widetilde C_{\CC}\).  Since it is defined over \(\RR\), its divisor
+class is conjugation-invariant and consequently has the form \((a,a)\).  Its degree is
+\(2a=4\), so its class is \((2,2)\), with arithmetic genus
+\((2-1)(2-1)=1\).  Its geometric genus is at most its arithmetic genus, and the lifted
+physical arc supplies a real point.  Thus \(\widetilde C\) is rational or
+elliptic.
+
+  Finally, the general span-degree bound already gives \(\ell\leq8\).  In the
+  elliptic case, \(f^*\OO_{\PP^N}(1)\) has degree eight, so Riemann--Roch gives
+  eight global sections.  The \(\ell+1\) coordinates spanning \(C\) are
+  independent; hence \(\ell\leq7\).
+\end{proof}
+
+\begin{remark}
+  The conic argument stops exactly here for a geometric reason.  On the
+  rational equality branch, \(\widetilde C\simeq\PP^1_{\RR}\) and
+  \(\mathcal A\simeq\OO_{\PP^1}(4)\).  Repeating the connected open-and-closed
+  argument from the conic case shows that every \(y_e/y_0\) is positive on
+  \(\PP^1(\RR)\).  Thus \(y_0\) and every \(y_e\) have no real zero and, after
+  a common sign choice, are positive binary quartics, each a product of two
+  positive-definite real quadratics.  The constant-potential identity becomes
+  a partial-fraction problem over conjugate quadratic factors.  Only the
+  factor-incidence patterns are finite; the factors and coefficients still
+  vary algebraically.  Unlike in degree two, sharing one conjugate pair no
+  longer forces two sections to be proportional, so the preceding argument
+  does not by itself exclude \(\deg C=8\).
+\end{remark}
+
+\section{Rational homogeneous potentials}
+\label{sec:homogeneous}
+
+The square lift reflects the exponent in the force law rather than a feature
+peculiar to square roots.  We record the extension because it makes the
+arithmetic source of the Newtonian divisibility transparent.
+
+\begin{lemma}[Positive root separation]
+\label{lem:positive-roots}
+Let \(K\subset L\) be subfields of an ordered field of characteristic zero.
+Suppose \(R_1,\ldots,R_m\in L\) and \(c_1,\ldots,c_m\in K\) are positive,
+each \(R_j\) has a positive integral power in \(K\), and
+\[
+  \sum_{j=1}^m c_jR_j\in K.
+\]
+Then every \(R_j\) belongs to \(K\).
+\end{lemma}
+
+\begin{proof}
+Group the \(R_j\)'s by proportionality over \(K\), choosing a positive
+representative in each class.  After grouping, the coefficient of every
+representative is a sum of positive elements of \(K\), hence is nonzero.
+The nontrivial representatives, together with \(1\), are pairwise linearly
+independent over \(K\).  A lone nontrivial representative is already
+incompatible with the displayed relation.  For two or more representatives,
+Carr--O'Sullivan's linear-independence theorem
+\cite[Thm.~1.2]{CarrOSullivan2009} makes them, together with \(1\), jointly
+independent: an ordered field contains no roots of unity other than
+\(\pm1\), which is precisely the relevant hypothesis in that theorem.  The
+displayed relation is therefore impossible unless every proportionality
+class already lies in \(K\).
+\end{proof}
+
+Let \(\alpha>0\) be rational and write
+\[
+  \frac{\alpha}{2}=\frac pq,
+  \qquad p,q\geq1,
+  \qquad \gcd(p,q)=1.
+\]
+The denominator is that of \(\alpha/2\), rather than of \(\alpha\), because
+the algebraic coordinates below are the squared distances \(s_e=r_e^2\).
+Replace the Newtonian potential in Section~\ref{sec:setup} by
+\[
+  U_\alpha=\sum_{e\in E}w_e r_e^{-\alpha}
+           =\sum_{e\in E}w_e s_e^{-p/q},
+\]
+and define central configurations by \(dU_\alpha=\lambda\,dI\).  Retain all
+the other hypotheses on the physical arc and its full squared-distance curve.
+
+For \(\alpha=1\), one has \(p/q=1/2\), so the theorem below recovers the
+conclusions of Theorem~\ref{thm:main}.  We keep the Newtonian proof separate
+because its square-class lemma is proved directly, whereas the general
+root-separation lemma uses Carr--O'Sullivan's theorem.
+
+\begin{theorem}[Exponent-denominator rigidity]
+\label{thm:homogeneous}
+Under these hypotheses, every \(s_e\) is a \(q\)-th power in
+\(K=\RR(\widetilde C)\).  The normalization map factors through
+coordinatewise \(q\)-th powering, and
+\[
+  q\mid\deg C,
+  \qquad
+  \deg C\geq2q.
+\]
+If \(q\) is even, then
+\[
+  2q\mid\deg C,
+  \qquad
+  \deg C\geq4q.
+\]
+More precisely, if \(\ell=\dim\langle C\rangle\), then
+\[
+  \deg C\geq
+  q\max\!\left\{2,\left\lceil\frac{\ell}{q}\right\rceil\right\},
+\]
+and for even \(q\),
+\[
+  \deg C\geq
+  2q\max\!\left\{2,\left\lceil\frac{\ell}{2q}\right\rceil\right\}.
+\]
+\end{theorem}
+
+\begin{proof}
+As before, \(U_\alpha\) is constant along the fixed-inertia arc.  Let
+\[
+  R_e=s_e^{-p/q}>0
+\]
+denote its physical branch.  Then \(R_e^q=s_e^{-p}\in K\) and
+\(\sum_e w_eR_e=U_0\).  At a generic point of the physical arc, the field
+\(K(R_e:e\in E)\) embeds into the field of real meromorphic germs.  Choose
+one side of the base point and order this field by eventual sign there; every
+nonzero meromorphic germ has a definite eventual sign.
+Lemma~\ref{lem:positive-roots} gives \(R_e\in K\) for every \(e\).
+
+Choose integers \(u,v\) with \(-pu+qv=1\) and put
+\[
+  \tau_e=R_e^u s_e^v.
+\]
+Then \(\tau_e\in K\), it is positive on a smaller physical arc, and
+\[
+  \tau_e^q=R_e^{uq}s_e^{vq}=s_e^{-pu+qv}=s_e.
+\]
+Thus the rational map
+\[
+  g=[1:(\tau_e)]\colon\widetilde C\longrightarrow\PP^N_{\RR}
+\]
+extends uniquely to a real morphism, again denoted \(g\), such that
+\(f=\operatorname{Pow}_q\circ g\), where
+\(\operatorname{Pow}_q([Y_i])=[Y_i^q]\).  If
+\(\mathcal A=g^*\OO_{\PP^N}(1)\), then
+\[
+  f^*\OO_{\PP^N}(1)\cong\mathcal A^{\otimes q},
+  \qquad
+  \deg C=q\deg\mathcal A.
+\]
+Moreover, \(g\) is generically injective onto its image: two generic points
+identified by \(g\) would also be identified by
+\(\operatorname{Pow}_q\circ g=f\), whereas the normalization map \(f\) is
+generically injective.
+If \(D\) is the reduced image of \(g\), then
+\[
+  \deg\mathcal A=(\deg g)(\deg D)=\deg D.
+\]
+
+It remains to exclude \(\deg\mathcal A=1\).  In that case \(g\) is
+birational onto a line and hence is an isomorphism onto it.  The section
+\(y_0\) is nonzero on the physical arc; call its unique zero on the line the
+point at infinity and choose a linear parameter \(t\) on the complementary
+affine chart.  There write \(\tau_e=a_e+b_et>0\).  Constancy of the potential
+would give
+\[
+  \sum_e w_e(a_e+b_et)^{-p}=U_0,
+\]
+whereas its second derivative is
+\[
+  p(p+1)\sum_e w_e b_e^2(a_e+b_et)^{-p-2}.
+\]
+This is strictly positive unless every \(b_e=0\), which would make \(g\)
+constant.  Hence \(\deg\mathcal A\geq2\), proving \(\deg C\geq2q\).
+
+Now suppose \(q\) is even.  For coordinate sections
+\(y_0,(y_e)\in H^0(\widetilde C,\mathcal A)\), fixed inertia gives
+\[
+  \sum_e w_e y_e^q=M I_0\,y_0^q.
+\]
+At a real zero of \(y_0\), positivity of the even powers would force every
+\(y_e\) to vanish, contradicting base-point-freeness.  Thus \(y_0\) has no
+real zero, \(\deg\mathcal A\) is even, and \(2q\mid\deg C\).
+
+If \(\deg\mathcal A=2\), the same generic-degree argument used above makes
+\(g\) an isomorphism onto a smooth real conic.  Positivity of the \(\tau_e\)
+propagates around its connected real locus because a first zero would make
+\[
+  \sum_e w_e\tau_e^{-p}=U_0
+\]
+diverge.  A nonconstant coordinate section has divisor \(P+\overline P\)
+for a nonreal point \(P\).  The section \(y_0\) does not vanish at \(P\),
+since otherwise its degree-two divisor would agree and the corresponding
+ratio would be constant.  Every other section sharing \(P\) is a positive
+real multiple \(c_j\) of it, so the terms with that pole have the common
+positive coefficient \(\sum_j w_jc_j^{-p}\).  The pole cannot cancel.
+Therefore \(\deg\mathcal A\neq2\); its smallest possible positive even value
+is four, and \(\deg C\geq4q\).  Finally, the elementary nondegenerate-curve
+bound gives \(\deg C\geq\ell\).  Rounding this bound up to a multiple of
+\(q\), or of \(2q\) in the even case, gives the two span-sensitive formulas.
+\end{proof}
+
+\paragraph{Relation to prior work.}
+Constancy of the potential on an algebraic continuum is explicit in
+Albouy--Kaloshin \cite[Lemma~2]{AlbouyKaloshin2012}; Carr--O'Sullivan supply
+the root-independence mechanism \cite{CarrOSullivan2009}; and the projective
+geometry of coordinatewise powers is developed by
+Dey--G\"orlach--Kaihnsa \cite{DeyGorlachKaihnsa2020}.  The weighted
+\(k\)-ellipse is a useful degree-level analogue for positive sums of distance
+radicals \cite{NieParriloSturmfels2008}.
+
+The closest recent central-configuration comparison is Nagy's unrefereed
+2026 working paper \cite{Nagy2026}.  It obtains local single-valued roots by
+positive-branch monodromy and highlights possible cancellation at shared
+complex poles, but does not give the global function-field splitting,
+line-bundle divisibility, or conic exclusion used here.  Other nearby work
+develops mutual-distance and Veronese formulations, generic finiteness, and
+rational-exponent algebraizations
+\cite{Dias2017,Dias2026Veronese,Dias2026BWC,Leandro2025,
+NatrupWangWang2025,DengHampton2023}.
+
+Accordingly, neither radical independence nor coordinatewise-power geometry
+is claimed as new.  What we have not found in the cited literature is their
+combined consequence for the full labelled squared-distance image of a
+positive-mass continuum: global distance-root splitting on the complete
+normalization, \(4\mid\deg C\), and exclusion of \(\deg C=4\).  The integer
+eight itself is not new---an ordinary three-ellipse, and generically a
+weighted one, already has degree eight \cite{NieParriloSturmfels2008}.  This
+is a bounded literature assessment, not an exhaustive priority claim; a
+source-by-source audit accompanies the manuscript.
+
+\section{Why positive masses matter}
+\label{sec:sharpness}
+
+Roberts \cite{Roberts1999} showed that four unit masses at
+\[
+  (\pm a,0),\qquad(0,\pm b),
+\]
+together with a suitable negative mass at the origin form a continuum.  The
+same construction works for every inverse-power potential \(r^{-\alpha}\),
+as a direct force calculation shows.  Write
+\[
+  A_i^{(\alpha)}
+    =\sum_{j\neq i}m_j\frac{q_j-q_i}{r_{ij}^{\alpha+2}}.
+\]
+For \(a,b>0\) with \(a^2+b^2=1\), the acceleration of the body at \((a,0)\)
+has zero vertical component and horizontal component
+\[
+  -\bigl(2^{-\alpha-1}+M_c\bigr)a^{-\alpha-1}-2a.
+\]
+The body at \((0,b)\) has the same formula with \(a\) replaced by \(b\),
+and symmetry gives the other two outer bodies.  The acceleration of the
+central body vanishes.  Therefore the choice
+\[
+  M_c=-2^{-\alpha-1}
+\]
+gives \(A_i^{(\alpha)}=-2q_i\) for every body and every \((a,b)\) on the
+quarter circle.  Thus the whole family is central (equivalently,
+\(dU_\alpha=-\alpha\,dI\) in our convention), not merely a curve on which the
+potential happens to be constant.
+
+Indeed, along this fixed-inertia family the potential is
+\[
+  U_\alpha
+    =4+\left(2^{-\alpha}+2M_c\right)
+       \left(a^{-\alpha}+b^{-\alpha}\right).
+\]
+The displayed mass makes \(U_\alpha=4\).  In the Newtonian case \(\alpha=1\),
+this is Roberts's mass \(M_c=-1/4\).  If \(u=a^2\), the ten
+labelled squared distances are
+\[
+  4u,\quad4(1-u),\quad
+  1,1,1,1,\quad
+  u,u,\quad
+  1-u,1-u.
+\]
+Their projective image is a line.  For Newtonian gravity, the coefficient of
+each varying radical class is
+\[
+  \frac12+2M_c=0.
+\]
+For general \(\alpha\), the analogous coefficient is
+\(2^{-\alpha}+2M_c=0\).  This is exactly the cancellation that positive
+weights forbid in Lemmas~\ref{lem:square-class} and
+\ref{lem:positive-roots}.  Roberts therefore supplies both a sharp sign check
+and a degree-one counterexample when positivity is removed.
+Higher-dimensional signed continua reinforce the same point
+\cite{HachmeisterEtAl2013}.
+
+The limitations are explicit.  Masses are fixed and strictly positive in
+Theorem~\ref{thm:main}; collision freedom and fixed inertia are essential;
+every labelled distance is used rather than a coordinate projection; and
+the relevant line-bundle root lives on the normalization and need not descend
+to a singular image curve.  The degree is that of the full inertia-normalized
+squared-distance image, not the degree of a chosen parametrization.  The
+result is a necessary condition and proves no new case of finiteness by
+itself.
+
+\appendix
+
+\section{From an infinite fiber to an algebraic curve}
+\label{app:infinite-fibers}
+
+\begin{corollary}
+\label{cor:infinite-fiber}
+If Smale's positive-mass finiteness conjecture fails, then, for some fixed
+positive masses and fixed inertia, the full labelled squared-distance image
+contains a nonconstant Nash arc whose projective Zariski closure is a
+geometrically integral curve \(C\).  If
+\[
+  f\colon\widetilde C\longrightarrow C\hookrightarrow\PP^N_{\RR}
+\]
+is the normalization map, then:
+\begin{enumerate}
+  \item \(s_e\in(\RR(\widetilde C)^\times)^2\) for every \(e\in E\);
+  \item there is a real morphism \(g\colon\widetilde C\to\PP^N_{\RR}\)
+        such that \(f=\Sq\circ g\);
+  \item \(\deg C\equiv0\pmod4\) and \(\deg C\geq8\).
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Let \(\widehat X\) be the augmented set in variables
+\[
+  (q,\lambda,(r_{ij})_{i<j},(u_{ij})_{i<j}),
+\]
+defined by the fixed center of mass, fixed inertia, collision-free
+conditions, central-configuration equations, and the polynomial relations
+\[
+  r_{ij}>0,\qquad u_{ij}>0,\qquad
+  r_{ij}^2=\lVert q_i-q_j\rVert^2,\qquad r_{ij}u_{ij}=1.
+\]
+Here \(u_{ij}=1/r_{ij}\) turns the inverse-distance factors into polynomial
+variables: after absorbing a scalar into \(\lambda\), the Newtonian
+central-configuration equations use the polynomial terms
+\(m_j(q_j-q_i)u_{ij}^3\).
+Let \(X\subset(\RR^d)^n\) be its projection to the position variables.  The
+augmented set is semialgebraic, and so is \(X\) by Tarski--Seidenberg
+\cite{BochnakCosteRoy1998}.  The full labelled squared-distance map
+\[
+  \pi\colon X\longrightarrow\RR^E
+\]
+is polynomial, hence \(\pi(X)\) is semialgebraic as well.
+
+Full labelled distances determine a configuration up to Euclidean
+congruence, and passing from \(\mathrm O(d)\) to \(\mathrm{SO}(d)\)
+introduces at most a finite ambiguity.  Thus infinitely many normalized
+similarity classes give an infinite set \(\pi(X)\).  A zero-dimensional
+semialgebraic set is finite, so \(\pi(X)\) has positive dimension.
+Semialgebraic stratification then supplies a nonconstant one-dimensional
+Nash arc
+\[
+  \gamma\colon J\longrightarrow\pi(X).
+\]
+Apply semialgebraic choice to
+\[
+  Y=\{(t,x)\in J\times X:\pi(x)=\gamma(t)\}.
+\]
+This gives a semialgebraic map \(q\colon J\to X\) with
+\(\pi(q(t))=\gamma(t)\).  By piecewise-Nash stratification of semialgebraic
+maps, after restricting to a nonempty open subinterval of \(J\), the map
+\(q\) is Nash, hence real analytic.  These standard selection and
+stratification facts may be found in \cite{BochnakCosteRoy1998}.
+
+Semialgebraic dimension equals the dimension of the real Zariski closure
+\cite{BochnakCosteRoy1998}.  Hence the affine Zariski closure of
+\(\gamma(J)\), and therefore the projective closure of \([1:\gamma(J)]\),
+has dimension one.  This conclusion does not require the full image
+\(\pi(X)\) to be one-dimensional.  After shrinking once more and taking the real
+irreducible component containing the arc, the geometric-integrality
+argument from Section~\ref{sec:setup} applies.  Theorem~\ref{thm:main} gives
+the three stated conclusions.
+\end{proof}
+
+In particular, a failure cannot give a merely countably infinite
+squared-distance set: semialgebraicity forces a positive-dimensional
+physical Nash family and hence a one-dimensional algebraic Zariski closure
+to which Theorem~\ref{thm:main} applies.
+
+\paragraph{AI assistance, responsibility, and code.}
+OpenAI ChatGPT/Codex assisted with literature search, mathematical and
+editorial critique, computation, and drafting; Anthropic Claude was used for
+a separate AI proof audit.  The author selected the claims, directed the
+research and publication scope, and is solely responsible for the manuscript.
+No AI audit is a substitute for human expert review.  No data were generated
+or analyzed, and the proof does not depend on computation.  The corroborative
+NumPy script \texttt{audit\_roberts\_sharpness.py} independently checks the
+signed Roberts example used in Section~\ref{sec:sharpness}.
+
+{\scriptsize\raggedright
+\bibliographystyle{unsrtnat}
+\bibliography{square_lift}
+}
+
+\end{document}

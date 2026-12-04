@@ -1,0 +1,53 @@
+{
+  "scope": "Exact modular finite-dimensional diagnostic, not cosmological dynamics",
+  "rows": [
+    {
+      "prime": 5,
+      "collective_purity": 0.3600000000000001,
+      "analytic_collective_purity": 0.36,
+      "collective_record_distance": 0.8944271909999159,
+      "analytic_collective_record_distance": 0.8944271909999159,
+      "site_record_distances": [
+        2.914335439641036e-16,
+        2.914335439641036e-16
+      ],
+      "unconditioned_site_purity": 1.0000000000000002
+    },
+    {
+      "prime": 11,
+      "collective_purity": 0.1735537190082645,
+      "analytic_collective_purity": 0.17355371900826447,
+      "collective_record_distance": 0.9534625892455924,
+      "analytic_collective_record_distance": 0.9534625892455924,
+      "site_record_distances": [
+        6.245004513516506e-17,
+        6.245004513516506e-17
+      ],
+      "unconditioned_site_purity": 1.0
+    },
+    {
+      "prime": 31,
+      "collective_purity": 0.06347554630593133,
+      "analytic_collective_purity": 0.06347554630593132,
+      "collective_record_distance": 0.9837387536759297,
+      "analytic_collective_record_distance": 0.9837387536759294,
+      "site_record_distances": [
+        9.367506770274758e-17,
+        9.367506770274758e-17
+      ],
+      "unconditioned_site_purity": 0.9999999999999998
+    },
+    {
+      "prime": 101,
+      "collective_purity": 0.019703950593079105,
+      "analytic_collective_purity": 0.01970395059307911,
+      "collective_record_distance": 0.9950371902099945,
+      "analytic_collective_record_distance": 0.9950371902099892,
+      "site_record_distances": [
+        6.591949208711867e-17,
+        6.591949208711867e-17
+      ],
+      "unconditioned_site_purity": 1.0
+    }
+  ]
+}

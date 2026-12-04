@@ -1,0 +1,17 @@
+{
+  "classification": "known positivity constraint; rejects warp/channel identification",
+  "kappa": 2.461179766971867,
+  "triangle_phase": 3.141592653589793,
+  "warped_rank_one_effect_eigenvalues": [
+    -0.33333333333333337,
+    0.6666666666666664,
+    0.6666666666666666
+  ],
+  "actual_reduced_channel_effect_eigenvalues": [
+    0.11111111111111106,
+    0.44444444444444436,
+    0.44444444444444464
+  ],
+  "uniform_coherence_limit": 0.5,
+  "noise_model_is_chosen_not_derived": true
+}

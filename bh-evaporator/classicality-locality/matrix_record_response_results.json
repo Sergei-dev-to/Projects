@@ -1,0 +1,125 @@
+{
+  "scope": "Gaussian radial sector; no gauge-complete public-record or causal-emergence claim",
+  "bulk_symbols": [
+    {
+      "k": 0.1,
+      "m0_metric": 0.07728731626823508,
+      "m0_metric_cutoff_difference": 2.499727101964999e-06,
+      "m0_inertia": 0.009506636343133394,
+      "m0_inertia_cutoff_difference": 1.8747624980219868e-11,
+      "m0_stiffness": 0.0,
+      "m0_stiffness_cutoff_difference": 0.0,
+      "m1_metric": 0.07292485714647787,
+      "m1_metric_cutoff_difference": 2.4997271015486655e-06,
+      "m1_inertia": 0.006504808206577225,
+      "m1_inertia_cutoff_difference": 1.874763278647551e-11,
+      "m1_stiffness": 0.029124980307022767,
+      "m1_stiffness_cutoff_difference": 7.499050685977338e-11,
+      "massless_metric_exact": 0.07728981633974483,
+      "massless_inertia_asymptotic": 0.009506462732485116
+    },
+    {
+      "k": 0.03,
+      "m0_metric": 0.023446945080852603,
+      "m0_metric_cutoff_difference": 2.500495910332662e-06,
+      "m0_inertia": 0.0011264769269021095,
+      "m0_inertia_cutoff_difference": 1.8754070562135294e-11,
+      "m0_stiffness": 0.0,
+      "m0_stiffness_cutoff_difference": 0.0,
+      "m1_metric": 0.023038482933041497,
+      "m1_metric_cutoff_difference": 2.5004959100516366e-06,
+      "m1_inertia": 0.0008548966200838333,
+      "m1_inertia_cutoff_difference": 1.8754070453715077e-11,
+      "m1_stiffness": 0.0037011938599710173,
+      "m1_stiffness_cutoff_difference": 7.501628138117944e-11,
+      "massless_metric_exact": 0.023449444901923445,
+      "massless_inertia_asymptotic": 0.001126475526896996
+    },
+    {
+      "k": 0.01,
+      "m0_metric": 0.007838980479523817,
+      "m0_metric_cutoff_difference": 2.5029633235699317e-06,
+      "m0_inertia": 0.00015262926575504578,
+      "m0_inertia_cutoff_difference": 1.878537600539902e-11,
+      "m0_stiffness": 0.0,
+      "m0_stiffness_cutoff_difference": 0.0,
+      "m1_metric": 0.0077930786855532445,
+      "m1_metric_cutoff_difference": 2.5029633232837023e-06,
+      "m1_inertia": 0.00012243491547376585,
+      "m1_inertia_cutoff_difference": 1.8785375978293967e-11,
+      "m1_stiffness": 0.0005210576713432756,
+      "m1_stiffness_cutoff_difference": 7.514150391317587e-11,
+      "massless_metric_exact": 0.007841481633974483,
+      "massless_inertia_asymptotic": 0.00015262925464970228
+    },
+    {
+      "k": 0.003,
+      "m0_metric": 0.0023525693047210298,
+      "m0_metric_cutoff_difference": 2.483129956965067e-06,
+      "m0_inertia": 1.6445565617869544e-05,
+      "m0_inertia_cutoff_difference": 1.8582215623950396e-11,
+      "m0_stiffness": 0.0,
+      "m0_stiffness_cutoff_difference": 0.0,
+      "m1_metric": 0.0023484217166700287,
+      "m1_metric_cutoff_difference": 2.4831299566771027e-06,
+      "m1_inertia": 1.3727834400374196e-05,
+      "m1_inertia_cutoff_difference": 1.8582215632420725e-11,
+      "m1_stiffness": 5.7730324380448464e-05,
+      "m1_stiffness_cutoff_difference": 7.432886252290664e-11,
+      "massless_metric_exact": 0.002355069490192345,
+      "massless_inertia_asymptotic": 1.6445571728206562e-05
+    }
+  ],
+  "single_link": [
+    {
+      "r": 1,
+      "omega": 1.4142135623730951,
+      "metric": 0.06249999999999997,
+      "inertia": 0.044194173824159196,
+      "stiffness": 0.3535533905932737
+    },
+    {
+      "r": 3,
+      "omega": 3.1622776601683795,
+      "metric": 0.022499999999999992,
+      "inertia": 0.00711512473537885,
+      "stiffness": 0.031622776601683784
+    },
+    {
+      "r": 10,
+      "omega": 10.04987562112089,
+      "metric": 0.002450740123517302,
+      "inertia": 0.0002438577566439538,
+      "stiffness": 0.0009851853368415735
+    },
+    {
+      "r": 30,
+      "omega": 30.01666203960727,
+      "metric": 0.00027716152111170104,
+      "inertia": 9.233589022856165e-06,
+      "stiffness": 3.6975394264859575e-05
+    }
+  ],
+  "readout": [
+    {
+      "copies": 1,
+      "quantum_error": 0.33333333333333337,
+      "radial_error": 0.375
+    },
+    {
+      "copies": 4,
+      "quantum_error": 0.19352613364675536,
+      "radial_error": 0.24930110335177166
+    },
+    {
+      "copies": 16,
+      "quantum_error": 0.0395384524743172,
+      "radial_error": 0.08463428685416069
+    },
+    {
+      "copies": 64,
+      "quantum_error": 0.00013311787868347524,
+      "radial_error": 0.002891512969567407
+    }
+  ]
+}

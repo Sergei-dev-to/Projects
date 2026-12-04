@@ -1,0 +1,156 @@
+{
+  "scope": "Selected real-mode cubic phase, not full cosmological evolution",
+  "geometry": [
+    {
+      "momenta": [
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          -0.1,
+          0.0,
+          10.0
+        ],
+        [
+          3.0,
+          0.0,
+          -5.0
+        ],
+        [
+          -3.0,
+          -0.0,
+          -5.0
+        ]
+      ],
+      "first_vertex": [
+        0.010000000000000002,
+        0.0
+      ],
+      "second_vertex": [
+        9.0,
+        0.0
+      ],
+      "exchange_contraction": 0.09000000000000002
+    },
+    {
+      "momenta": [
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          -0.1,
+          0.0,
+          10.0
+        ],
+        [
+          3.0,
+          3.0,
+          -5.0
+        ],
+        [
+          -3.0,
+          -3.0,
+          -5.0
+        ]
+      ],
+      "first_vertex": [
+        0.010000000000000002,
+        0.0
+      ],
+      "second_vertex": [
+        0.0,
+        18.0
+      ],
+      "exchange_contraction": 0.0
+    },
+    {
+      "momenta": [
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          -0.1,
+          0.0,
+          10.0
+        ],
+        [
+          0.0,
+          3.0,
+          -5.0
+        ],
+        [
+          -0.0,
+          -3.0,
+          -5.0
+        ]
+      ],
+      "first_vertex": [
+        0.010000000000000002,
+        0.0
+      ],
+      "second_vertex": [
+        -9.0,
+        0.0
+      ],
+      "exchange_contraction": -0.09000000000000002
+    }
+  ],
+  "records": [
+    {
+      "angle": 0.0,
+      "scalar_distance_n8": 0.09702281935797623,
+      "scalar_distance_n10": 0.09702199936162345,
+      "commuting_reader": {
+        "total_variation": 0.052639626827858714,
+        "error_estimate": 7.700642751090206e-10,
+        "plus_moment_pA_pC_D": 0.03
+      },
+      "source_coherence": 0.9284766908852592
+    },
+    {
+      "angle": 0.7853981633974483,
+      "scalar_distance_n8": 1.4903331094173468e-17,
+      "scalar_distance_n10": 4.470069531449827e-18,
+      "commuting_reader": {
+        "total_variation": 3.2135677383543056e-18,
+        "error_estimate": 4.64509603909039e-26,
+        "plus_moment_pA_pC_D": 1.83697019872103e-18
+      },
+      "source_coherence": 0.9284766908852592
+    },
+    {
+      "angle": 1.5707963267948966,
+      "scalar_distance_n8": 0.09702281935797624,
+      "scalar_distance_n10": 0.09702199936162359,
+      "commuting_reader": {
+        "total_variation": 0.052639626827858714,
+        "error_estimate": 7.700642751090206e-10,
+        "plus_moment_pA_pC_D": -0.03
+      },
+      "source_coherence": 0.9284766908852592
+    }
+  ],
+  "kernel": [
+    {
+      "eta": -0.01,
+      "real": 98.02950666854387,
+      "imag": -14.754063262337171
+    },
+    {
+      "eta": -0.001,
+      "real": 999.8000199977529,
+      "imag": -14.99812148409671
+    },
+    {
+      "eta": -0.0001,
+      "real": 9999.979999030003,
+      "imag": -15.000596270409401
+    }
+  ]
+}

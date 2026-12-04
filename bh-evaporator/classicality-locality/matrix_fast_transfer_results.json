@@ -1,0 +1,413 @@
+{
+  "scope": "Frozen-background residual-gauge-invariant fast-sector transfer, not a thermalization or gravity simulation",
+  "results": [
+    {
+      "r": 2,
+      "omega": 2,
+      "quartic_strength": 0.125,
+      "epsilon": 0.0625,
+      "one_fast_time": {
+        "time": 0.5,
+        "scaled_time": 0.0625,
+        "receiver_error": 0.49520780154231153,
+        "receiver_mean_vacuum": 0.001985926138125218,
+        "receiver_mean_pair": 0.02160653721728616,
+        "shell_leakage": [
+          0.0015568061876622189,
+          0.012367293315227736
+        ],
+        "norm_error": 1.6653345369377348e-15
+      },
+      "scaled_dynamics": [
+        {
+          "time": 0.0,
+          "scaled_time": 0.0,
+          "receiver_error": 0.49999999999999983,
+          "receiver_mean_vacuum": 8.278696138225882e-35,
+          "receiver_mean_pair": 1.951902790387127e-30,
+          "shell_leakage": [
+            4.337191433722469e-35,
+            3.0326228572211964e-31
+          ],
+          "norm_error": 1.1102230246251565e-15
+        },
+        {
+          "time": 4.0,
+          "scaled_time": 0.5,
+          "receiver_error": 0.47984751411714727,
+          "receiver_mean_vacuum": 0.002253896741447486,
+          "receiver_mean_pair": 0.08423066275337279,
+          "shell_leakage": [
+            0.001778874522821416,
+            0.0028951809886256855
+          ],
+          "norm_error": 1.5543122344752192e-15
+        },
+        {
+          "time": 8.0,
+          "scaled_time": 1.0,
+          "receiver_error": 0.422523931648009,
+          "receiver_mean_vacuum": 0.0013640556990952837,
+          "receiver_mean_pair": 0.31383198368019005,
+          "shell_leakage": [
+            0.0011834160738937508,
+            0.004002903461194349
+          ],
+          "norm_error": 1.2212453270876722e-15
+        },
+        {
+          "time": 16.0,
+          "scaled_time": 2.0,
+          "receiver_error": 0.2385954629298217,
+          "receiver_mean_vacuum": 0.002290524064251132,
+          "receiver_mean_pair": 1.0507636379333707,
+          "shell_leakage": [
+            0.0018702367823087722,
+            0.008102120178951885
+          ],
+          "norm_error": 5.551115123125783e-16
+        },
+        {
+          "time": 25.132741228718345,
+          "scaled_time": 3.141592653589793,
+          "receiver_error": 0.0434729824172862,
+          "receiver_mean_vacuum": 0.0014541182858736458,
+          "receiver_mean_pair": 1.8311644533929567,
+          "shell_leakage": [
+            0.0013344009503321401,
+            0.014459044729985637
+          ],
+          "norm_error": 5.551115123125783e-16
+        },
+        {
+          "time": 50.26548245743669,
+          "scaled_time": 6.283185307179586,
+          "receiver_error": 0.3402813381999683,
+          "receiver_mean_vacuum": 0.0013986713596711743,
+          "receiver_mean_pair": 0.6412016106706538,
+          "shell_leakage": [
+            0.001151709227936812,
+            0.0025610586671161607
+          ],
+          "norm_error": 1.4432899320127035e-15
+        }
+      ],
+      "max_cutoff_error": 0.00028311036926337296,
+      "max_resonant_error": 0.15971866180003164,
+      "resonant_receiver_errors": [
+        0.5,
+        0.46939564047259313,
+        0.3850755764670349,
+        0.14596329086321447,
+        0.0,
+        0.49999999999999994
+      ]
+    },
+    {
+      "r": 4,
+      "omega": 4,
+      "quartic_strength": 0.03125,
+      "epsilon": 0.0078125,
+      "one_fast_time": {
+        "time": 0.25,
+        "scaled_time": 0.0078125,
+        "receiver_error": 0.49989927079914437,
+        "receiver_mean_vacuum": 3.9119293459873754e-05,
+        "receiver_mean_pair": 0.00044230018463237776,
+        "shell_leakage": [
+          3.010740703416875e-05,
+          0.00025830675854629303
+        ],
+        "norm_error": 1.4432899320127035e-15
+      },
+      "scaled_dynamics": [
+        {
+          "time": 0.0,
+          "scaled_time": 0.0,
+          "receiver_error": 0.49999999999999983,
+          "receiver_mean_vacuum": 3.111495611311867e-36,
+          "receiver_mean_pair": 1.9368763582769885e-30,
+          "shell_leakage": [
+            2.2858423456096058e-36,
+            5.981151662078001e-32
+          ],
+          "norm_error": 4.440892098500626e-16
+        },
+        {
+          "time": 16.0,
+          "scaled_time": 0.5,
+          "receiver_error": 0.4711484050040274,
+          "receiver_mean_vacuum": 4.3446532129573705e-05,
+          "receiver_mean_pair": 0.11550409602835568,
+          "shell_leakage": [
+            3.65287356434679e-05,
+            0.00014044210401056983
+          ],
+          "norm_error": 7.771561172376096e-16
+        },
+        {
+          "time": 32.0,
+          "scaled_time": 1.0,
+          "receiver_error": 0.3912725517175743,
+          "receiver_mean_vacuum": 1.841353841054168e-05,
+          "receiver_mean_pair": 0.43495175359383187,
+          "shell_leakage": [
+            9.290640699300321e-06,
+            0.00023302499487879046
+          ],
+          "norm_error": 1.3322676295501878e-15
+        },
+        {
+          "time": 64.0,
+          "scaled_time": 2.0,
+          "receiver_error": 0.15973888881082138,
+          "receiver_mean_vacuum": 1.395159952347671e-05,
+          "receiver_mean_pair": 1.3610728735952016,
+          "shell_leakage": [
+            7.2733510131995895e-06,
+            0.00019691033159199758
+          ],
+          "norm_error": 9.992007221626409e-16
+        },
+        {
+          "time": 100.53096491487338,
+          "scaled_time": 3.141592653589793,
+          "receiver_error": 0.0011280921719606374,
+          "receiver_mean_vacuum": 3.5450097528553126e-05,
+          "receiver_mean_pair": 1.9956224817951056,
+          "shell_leakage": [
+            2.600418101993949e-05,
+            0.00010972434647990176
+          ],
+          "norm_error": 4.440892098500626e-16
+        },
+        {
+          "time": 201.06192982974676,
+          "scaled_time": 6.283185307179586,
+          "receiver_error": 0.49548435073576175,
+          "receiver_mean_vacuum": 3.701579492403525e-05,
+          "receiver_mean_pair": 0.01812876731152043,
+          "shell_leakage": [
+            3.307402877582811e-05,
+            0.00021972964360241385
+          ],
+          "norm_error": 1.2212453270876722e-15
+        }
+      ],
+      "max_cutoff_error": 3.5212629040382026e-07,
+      "max_resonant_error": 0.01377559794760691,
+      "resonant_receiver_errors": [
+        0.5,
+        0.4693956404725932,
+        0.3850755764670349,
+        0.14596329086321447,
+        0.0,
+        0.49999999999999994
+      ]
+    },
+    {
+      "r": 8,
+      "omega": 8,
+      "quartic_strength": 0.0078125,
+      "epsilon": 0.0009765625,
+      "one_fast_time": {
+        "time": 0.125,
+        "scaled_time": 0.0009765625,
+        "receiver_error": 0.49999836641188483,
+        "receiver_mean_vacuum": 6.30502258228057e-07,
+        "receiver_mean_pair": 7.164925730449523e-06,
+        "shell_leakage": [
+          4.835712690102885e-07,
+          4.185221265765125e-06
+        ],
+        "norm_error": 1.5543122344752192e-15
+      },
+      "scaled_dynamics": [
+        {
+          "time": 0.0,
+          "scaled_time": 0.0,
+          "receiver_error": 0.49999999999999944,
+          "receiver_mean_vacuum": 2.3803907833809253e-38,
+          "receiver_mean_pair": 8.718502530764875e-31,
+          "shell_leakage": [
+            3.6447591452186196e-38,
+            2.4645246927393228e-31
+          ],
+          "norm_error": 2.4424906541753444e-15
+        },
+        {
+          "time": 64.0,
+          "scaled_time": 0.5,
+          "receiver_error": 0.4696260835634191,
+          "receiver_mean_vacuum": 3.525168212894272e-07,
+          "receiver_mean_pair": 0.12149667807278175,
+          "shell_leakage": [
+            1.962369332314597e-07,
+            4.601219469363285e-06
+          ],
+          "norm_error": 2.1094237467877974e-15
+        },
+        {
+          "time": 128.0,
+          "scaled_time": 1.0,
+          "receiver_error": 0.3858922024392261,
+          "receiver_mean_vacuum": 1.700366957237933e-07,
+          "receiver_mean_pair": 0.4564318670990958,
+          "shell_leakage": [
+            1.581776628843062e-07,
+            1.0433483638023757e-06
+          ],
+          "norm_error": 1.7763568394002505e-15
+        },
+        {
+          "time": 256.0,
+          "scaled_time": 2.0,
+          "receiver_error": 0.14773364906916148,
+          "receiver_mean_vacuum": 4.886718100790017e-07,
+          "receiver_mean_pair": 1.409067160221867,
+          "shell_leakage": [
+            4.4678219211101303e-07,
+            2.9791794424407044e-06
+          ],
+          "norm_error": 6.661338147750939e-16
+        },
+        {
+          "time": 402.1238596594935,
+          "scaled_time": 3.141592653589793,
+          "receiver_error": 1.8860259567876625e-05,
+          "receiver_mean_vacuum": 4.829874050060849e-07,
+          "receiver_mean_pair": 1.9999259639563798,
+          "shell_leakage": [
+            3.6206174352817885e-07,
+            9.738704237392962e-07
+          ],
+          "norm_error": 6.661338147750939e-16
+        },
+        {
+          "time": 804.247719318987,
+          "scaled_time": 6.283185307179586,
+          "receiver_error": 0.4999250129080014,
+          "receiver_mean_vacuum": 7.576986442421298e-07,
+          "receiver_mean_pair": 0.0003013015548358804,
+          "shell_leakage": [
+            6.163797728990305e-07,
+            1.877190915145971e-06
+          ],
+          "norm_error": 1.5543122344752192e-15
+        }
+      ],
+      "max_cutoff_error": 2.5252619995086434e-09,
+      "max_resonant_error": 0.0017703582059470646,
+      "resonant_receiver_errors": [
+        0.5,
+        0.46939564047259313,
+        0.3850755764670349,
+        0.1459632908632144,
+        0.0,
+        0.49999999999999994
+      ]
+    },
+    {
+      "r": 16,
+      "omega": 16,
+      "quartic_strength": 0.001953125,
+      "epsilon": 0.0001220703125,
+      "one_fast_time": {
+        "time": 0.0625,
+        "scaled_time": 0.0001220703125,
+        "receiver_error": 0.4999999743569135,
+        "receiver_mean_vacuum": 9.890244914815964e-09,
+        "receiver_mean_pair": 1.1246260628953616e-07,
+        "shell_leakage": [
+          7.581930480448917e-09,
+          6.568928270634283e-08
+        ],
+        "norm_error": 2.3314683517128287e-15
+      },
+      "scaled_dynamics": [
+        {
+          "time": 0.0,
+          "scaled_time": 0.0,
+          "receiver_error": 0.4999999999999997,
+          "receiver_mean_vacuum": 4.80084488787445e-41,
+          "receiver_mean_pair": 2.247877428489831e-30,
+          "shell_leakage": [
+            2.185650276001184e-40,
+            2.9726502186966863e-31
+          ],
+          "norm_error": 1.1102230246251565e-15
+        },
+        {
+          "time": 256.0,
+          "scaled_time": 0.5,
+          "receiver_error": 0.46942485328476696,
+          "receiver_mean_vacuum": 2.319314417875381e-09,
+          "receiver_mean_pair": 0.12230059963320332,
+          "shell_leakage": [
+            1.409280324749236e-09,
+            4.5666987851340295e-08
+          ],
+          "norm_error": 1.3322676295501878e-15
+        },
+        {
+          "time": 512.0,
+          "scaled_time": 1.0,
+          "receiver_error": 0.3851781879702826,
+          "receiver_mean_vacuum": 6.567887414009826e-09,
+          "receiver_mean_pair": 0.4592872568005832,
+          "shell_leakage": [
+            4.2157864792242225e-09,
+            8.08744073570604e-08
+          ],
+          "norm_error": 1.6653345369377348e-15
+        },
+        {
+          "time": 1024.0,
+          "scaled_time": 2.0,
+          "receiver_error": 0.1461851951576849,
+          "receiver_mean_vacuum": 8.507034470462428e-09,
+          "receiver_mean_pair": 1.4152592399697959,
+          "shell_leakage": [
+            7.048413021418847e-09,
+            1.527371903243137e-08
+          ],
+          "norm_error": 1.2212453270876722e-15
+        },
+        {
+          "time": 1608.495438637974,
+          "scaled_time": 3.141592653589793,
+          "receiver_error": 2.9726821776376866e-07,
+          "receiver_mean_vacuum": 7.368490087906111e-09,
+          "receiver_mean_pair": 1.999998831382658,
+          "shell_leakage": [
+            5.549560713216338e-09,
+            1.3976872345670457e-08
+          ],
+          "norm_error": 9.992007221626409e-16
+        },
+        {
+          "time": 3216.990877275948,
+          "scaled_time": 6.283185307179586,
+          "receiver_error": 0.49999881964681897,
+          "receiver_mean_vacuum": 1.2144808247170394e-08,
+          "receiver_mean_pair": 4.742873389723806e-06,
+          "shell_leakage": [
+            9.796078316162524e-09,
+            2.5735032585415124e-08
+          ],
+          "norm_error": 1.4432899320127035e-15
+        }
+      ],
+      "max_cutoff_error": 1.022598672406616e-11,
+      "max_resonant_error": 0.00022190429447049853,
+      "resonant_receiver_errors": [
+        0.5,
+        0.46939564047259313,
+        0.3850755764670349,
+        0.1459632908632144,
+        0.0,
+        0.49999999999999994
+      ]
+    }
+  ]
+}

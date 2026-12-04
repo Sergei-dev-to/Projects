@@ -1,0 +1,70 @@
+{
+  "evaluation": "Floating-point evaluation of analytic inequalities; not an interval certificate",
+  "parameters": {
+    "cutoff": 3,
+    "qnorm": 1.224744871391589,
+    "pnorm": 1.224744871391589,
+    "coupling": 1.0,
+    "quartic": 1.0,
+    "source_norm": 0.75,
+    "preparation": "Two nearest-neighbor matching layers on a path",
+    "max_gate_angle_per_layer": 1e-08,
+    "depth": 2,
+    "alpha": 0.0048826437425701155,
+    "mu": 12.0,
+    "beta": 1.5,
+    "max_degree": 2,
+    "time": 0.001,
+    "theta": 0.3
+  },
+  "constants": {
+    "scope": "Fixed-cutoff, finite-window Hartree bound; not finite N",
+    "K": 35.99999999999998,
+    "y0": 0.07514868957868379,
+    "yT": 0.13368264613495254,
+    "log_A": 0.0717519890605486,
+    "jT": 5.555210500386649,
+    "eta": 1.5,
+    "V": 1.5744338335777366,
+    "log_Cmix": 3.298207877055494,
+    "log_C0": 1.8635114582886034,
+    "log_B": 7.789518289328017,
+    "A": 1.0743888508303305,
+    "kappa": 3.0,
+    "Cmix": 27.064093251258928,
+    "C0": 6.446333104981981,
+    "B": 2415.153896531186
+  },
+  "responses": [
+    {
+      "distance": 1,
+      "log_response_bound": 1.5746925504938538,
+      "response_bound": 4.82925663727548,
+      "trace_distance_bound": 1.0
+    },
+    {
+      "distance": 4,
+      "log_response_bound": -2.925307449506146,
+      "response_bound": 0.05364819526577699,
+      "trace_distance_bound": 0.026824097632888493
+    },
+    {
+      "distance": 8,
+      "log_response_bound": -8.925307449506146,
+      "response_bound": 0.00013298058078926655,
+      "trace_distance_bound": 6.649029039463326e-05
+    }
+  ],
+  "earlier_parameter_comparison": {
+    "cutoff": 10,
+    "gate_angle": 0.08,
+    "depth": 2,
+    "time": 0.3,
+    "qnorm": 3.4361591188377396,
+    "pnorm": 3.4361591188377396,
+    "alpha_lower_bound_over_mu_positive": 1.88915031839548,
+    "log_yT_lower_bound_over_mu_positive": 10706.666776481232,
+    "comparison_domain_available": false,
+    "scope": "The original filtered preparation is not covered. Even a depth-two unitary preparation with these gate angles fails yT < 1 for every mu > 0. No response bound is reported for it."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "status": "known-equilibration-method diagnostic; priority unestablished",
+  "nrc_flat_state_assumptions": [
+    "fixed flat energy probabilities",
+    "stationary equal-rank pointer",
+    "fixed factorization over time",
+    "qubit fragments"
+  ],
+  "nrc_scaling": [
+    {
+      "environment_qubits": 2,
+      "basis": "product",
+      "nrc_mean_d2_each_fragment": [
+        0.2500000000000002,
+        0.2500000000000002
+      ],
+      "uniform_bound": 0.375
+    },
+    {
+      "environment_qubits": 2,
+      "basis": "graph",
+      "nrc_mean_d2_each_fragment": [
+        0.3750000000000001,
+        0.3750000000000001
+      ],
+      "uniform_bound": 0.375
+    },
+    {
+      "environment_qubits": 3,
+      "basis": "product",
+      "nrc_mean_d2_each_fragment": [
+        0.1250000000000001,
+        0.1250000000000001,
+        0.1250000000000001
+      ],
+      "uniform_bound": 0.1875
+    },
+    {
+      "environment_qubits": 3,
+      "basis": "graph",
+      "nrc_mean_d2_each_fragment": [
+        0.18750000000000006,
+        0.18750000000000006,
+        0.18750000000000006
+      ],
+      "uniform_bound": 0.1875
+    },
+    {
+      "environment_qubits": 4,
+      "basis": "product",
+      "nrc_mean_d2_each_fragment": [
+        0.06250000000000011,
+        0.06250000000000011,
+        0.06250000000000011,
+        0.06250000000000011
+      ],
+      "uniform_bound": 0.09375
+    },
+    {
+      "environment_qubits": 4,
+      "basis": "graph",
+      "nrc_mean_d2_each_fragment": [
+        0.09375000000000006,
+        0.09375000000000006,
+        0.09375000000000006,
+        0.09375000000000006
+      ],
+      "uniform_bound": 0.09375
+    },
+    {
+      "environment_qubits": 6,
+      "basis": "product",
+      "nrc_mean_d2_each_fragment": [
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625,
+        0.015625
+      ],
+      "uniform_bound": 0.0234375
+    },
+    {
+      "environment_qubits": 6,
+      "basis": "graph",
+      "nrc_mean_d2_each_fragment": [
+        0.0234375,
+        0.0234375,
+        0.0234375,
+        0.0234375,
+        0.0234375,
+        0.0234375
+      ],
+      "uniform_bound": 0.0234375
+    }
+  ],
+  "independent_period_check": {
+    "analytic_nrc_mean_d2": 0.29622576922139904,
+    "direct_period_mean_d2": 0.2962257692213986,
+    "gap_gram_period_mean_d2": 0.29622576922139865,
+    "source_coherence_squared_period_mean": 0.2499999999999999
+  },
+  "near_resonant_controls": [
+    {
+      "epsilon_operator_norm": 0.0,
+      "minimum_ordered_gap_spacing": 0.0,
+      "mean_d2_T_100": 0.5021832432430346,
+      "nrc_infinite_mean_d2_if_nonresonant": null,
+      "uniform_T_100_bound": {
+        "gap_gram_row_bound": 3.5131406775635394,
+        "raw_mean_d2_bound": 1.3174277540863273,
+        "mean_d2_bound": 1.0
+      }
+    },
+    {
+      "epsilon_operator_norm": 1e-05,
+      "minimum_ordered_gap_spacing": 3.263110398110669e-06,
+      "mean_d2_T_100": 0.5021828634875736,
+      "nrc_infinite_mean_d2_if_nonresonant": 0.25,
+      "uniform_T_100_bound": {
+        "gap_gram_row_bound": 3.512571138471456,
+        "raw_mean_d2_bound": 1.317214176926796,
+        "mean_d2_bound": 1.0
+      }
+    },
+    {
+      "epsilon_operator_norm": 0.01,
+      "minimum_ordered_gap_spacing": 0.0032631103980707565,
+      "mean_d2_T_100": 0.4711252073857586,
+      "nrc_infinite_mean_d2_if_nonresonant": 0.25,
+      "uniform_T_100_bound": {
+        "gap_gram_row_bound": 3.19145462384676,
+        "raw_mean_d2_bound": 1.196795483942535,
+        "mean_d2_bound": 1.0
+      }
+    },
+    {
+      "epsilon_operator_norm": 0.1,
+      "minimum_ordered_gap_spacing": 0.004718040909228227,
+      "mean_d2_T_100": 0.24030750584080415,
+      "nrc_infinite_mean_d2_if_nonresonant": 0.25,
+      "uniform_T_100_bound": {
+        "gap_gram_row_bound": 3.4567783606414277,
+        "raw_mean_d2_bound": 1.2962918852405354,
+        "mean_d2_bound": 1.0
+      }
+    }
+  ],
+  "criterion_comparison": [
+    {
+      "basis": "product",
+      "nrc_record_mean_d2": 0.2500000000000002,
+      "nrc_conditional_environment_otoc_mean": 0.25000000000000133
+    },
+    {
+      "basis": "graph",
+      "nrc_record_mean_d2": 0.3750000000000001,
+      "nrc_conditional_environment_otoc_mean": 0.5625000000000008
+    }
+  ],
+  "nonflat_spectral_budget_examples": [
+    {
+      "total_dimension": 16,
+      "one_fixed_dirichlet_sample_deficit_bits": 0.5987100049797318,
+      "ensemble_expected_deficit_bits": 0.565334087767956,
+      "equilibrium_record_count_bound_if_balanced_error_01": 0.6513332617062957
+    },
+    {
+      "total_dimension": 256,
+      "one_fixed_dirichlet_sample_deficit_bits": 0.6939233686782078,
+      "ensemble_expected_deficit_bits": 0.6071329343391696,
+      "equilibrium_record_count_bound_if_balanced_error_01": 0.7549153468893478
+    },
+    {
+      "total_dimension": 4096,
+      "one_fixed_dirichlet_sample_deficit_bits": 0.6208868083297823,
+      "ensemble_expected_deficit_bits": 0.6097727605435548,
+      "equilibrium_record_count_bound_if_balanced_error_01": 0.6754592818831198
+    }
+  ]
+}

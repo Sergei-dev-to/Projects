@@ -1,0 +1,252 @@
+{
+  "scope": "Two-site finite-N low-energy elimination of the SAME full-square H+; no large-N theorem",
+  "one_flavor_parameters": {
+    "U": 1.0,
+    "lambda": 1.0,
+    "g": 0.0,
+    "s": 1.0
+  },
+  "two_flavor_parameters": {
+    "U": 1.0,
+    "lambda": 1.0,
+    "g": 0.25,
+    "s": 1.0
+  },
+  "one_flavor_cutoffs": [
+    {
+      "flavors": 1,
+      "cutoff": 16,
+      "onsite_even_energies": [
+        1.0603868330541146,
+        7.455547542120886,
+        16.194115771329088,
+        26.607182982333917
+      ],
+      "low_band_dimension": 4,
+      "high_band_gap": 2.3434075201414295,
+      "minimum_denominator_magnitude": 2.3434075201414295,
+      "connected_first_coefficient": 37.77318828608744,
+      "connected_second_coefficient": -527.1737979681333,
+      "second_components": {
+        "onsite": 6.661338147750939e-16,
+        "same_flavor": -188.4242029946815,
+        "distinct_flavor": 0.0
+      },
+      "second_interference": -338.74959497345174
+    },
+    {
+      "flavors": 1,
+      "cutoff": 24,
+      "onsite_even_energies": [
+        1.0603618989079664,
+        7.455733978704034,
+        16.260858882275468,
+        26.524868492529237
+      ],
+      "low_band_dimension": 4,
+      "high_band_gap": 2.409752823775367,
+      "minimum_denominator_magnitude": 2.409752823775367,
+      "connected_first_coefficient": 37.91345886666309,
+      "connected_second_coefficient": -546.4593193838693,
+      "second_components": {
+        "onsite": 2.184918912462308e-13,
+        "same_flavor": -193.73799008301864,
+        "distinct_flavor": 0.0
+      },
+      "second_interference": -352.7213293008509
+    },
+    {
+      "flavors": 1,
+      "cutoff": 32,
+      "onsite_even_energies": [
+        1.0603620873090547,
+        7.455697149045593,
+        16.261869035847642,
+        26.527272129238803
+      ],
+      "low_band_dimension": 4,
+      "high_band_gap": 2.410836825065511,
+      "minimum_denominator_magnitude": 2.410836825065511,
+      "connected_first_coefficient": 37.91422089944936,
+      "connected_second_coefficient": -545.811049507905,
+      "second_components": {
+        "onsite": -6.328271240363392e-14,
+        "same_flavor": -193.65743384866542,
+        "distinct_flavor": 0.0
+      },
+      "second_interference": -352.15361565923945
+    },
+    {
+      "flavors": 1,
+      "cutoff": 40,
+      "onsite_even_energies": [
+        1.0603620906057942,
+        7.4556979452464915,
+        16.261824500863806,
+        26.528520272539474
+      ],
+      "low_band_dimension": 4,
+      "high_band_gap": 2.410790700976616,
+      "minimum_denominator_magnitude": 2.410790700976616,
+      "connected_first_coefficient": 37.91412637055528,
+      "connected_second_coefficient": -545.8083418214363,
+      "second_components": {
+        "onsite": 1.2945200467129325e-13,
+        "same_flavor": -193.65505589646247,
+        "distinct_flavor": 0.0
+      },
+      "second_interference": -352.153285924974
+    }
+  ],
+  "two_flavor_projection_countercontrol": [
+    {
+      "flavors": 2,
+      "cutoff": 6,
+      "onsite_even_energies": [
+        2.080893606915977,
+        7.689087785207105,
+        7.7805157455835365,
+        8.06958519202044
+      ],
+      "low_band_dimension": 14,
+      "high_band_gap": 0.09142796037643208,
+      "minimum_denominator_magnitude": 0.09142796037643208,
+      "connected_first_coefficient": 6.5028582135959025,
+      "connected_second_coefficient": -123.65677849248554,
+      "second_components": {
+        "onsite": 3.224141142438573,
+        "same_flavor": -49.234944491854215,
+        "distinct_flavor": -81.55565880868629
+      },
+      "second_interference": 3.9096836656163845
+    },
+    {
+      "flavors": 2,
+      "cutoff": 8,
+      "onsite_even_energies": [
+        2.0702303489897886,
+        7.753636895754858,
+        7.821564719428484,
+        8.236506636481435
+      ],
+      "low_band_dimension": 12,
+      "high_band_gap": 0.06792782367362626,
+      "minimum_denominator_magnitude": 0.06792782367362626,
+      "connected_first_coefficient": 7.2652031060286575,
+      "connected_second_coefficient": -288.6073717787108,
+      "second_components": {
+        "onsite": -71.75848794339214,
+        "same_flavor": -9.468432018450669,
+        "distinct_flavor": -168.54783180258593
+      },
+      "second_interference": -38.83262001428204
+    },
+    {
+      "flavors": 2,
+      "cutoff": 10,
+      "onsite_even_energies": [
+        2.068055804445285,
+        7.73306138858246,
+        7.983000699313351,
+        8.390395178373076
+      ],
+      "low_band_dimension": 8,
+      "high_band_gap": 0.24993931073089115,
+      "minimum_denominator_magnitude": 0.24993931073089115,
+      "connected_first_coefficient": 7.690688809674563,
+      "connected_second_coefficient": -108.92276469378774,
+      "second_components": {
+        "onsite": 2.1850929751072377,
+        "same_flavor": -9.191601299369083,
+        "distinct_flavor": -76.14015224085837
+      },
+      "second_interference": -25.776104128667527
+    },
+    {
+      "flavors": 2,
+      "cutoff": 12,
+      "onsite_even_energies": [
+        2.068646786717725,
+        7.74993009116832,
+        8.00508718549503,
+        8.410024424712862
+      ],
+      "low_band_dimension": 8,
+      "high_band_gap": 0.2551570943267105,
+      "minimum_denominator_magnitude": 0.2551570943267105,
+      "connected_first_coefficient": 7.763105486184109,
+      "connected_second_coefficient": -116.07091549413062,
+      "second_components": {
+        "onsite": 2.1851316732473087,
+        "same_flavor": -10.241633048186582,
+        "distinct_flavor": -77.41909354452086
+      },
+      "second_interference": -30.59532057467048
+    }
+  ],
+  "two_flavor_warning": "The spectral low band is not a product. Even an onsite-only perturbation has a connected canonical effective diagonal; these four entries of the enlarged effective matrix are NOT an isolated logical-qubit Hamiltonian or conditional eigenenergies.",
+  "exact_dressing_checks": [
+    {
+      "gamma": 0.0002,
+      "bare_gap": 2.409752823775367,
+      "actual_gap": 2.4182154080359552,
+      "perturbation_norm": 4836.881630916787,
+      "weyl_gap_lower_bound": 0.47500017140865225,
+      "first_order_error": 3.707594119353119e-05,
+      "second_order_error": 1.5089450344772452e-07,
+      "connected_exact": 0.007560944783963741,
+      "connected_first": 0.007582691773332618,
+      "connected_second": -2.1858372775354774e-05,
+      "spectral_nonadditivity_exact": 0.0075629538133856755,
+      "spectral_nonadditivity_first": 0.007584703017881722,
+      "spectral_nonadditivity_second": 0.0075628424259424065,
+      "isometry_error": 2.9390133951777956e-15,
+      "intertwining_residual": 1.367225906939197e-12,
+      "dressing_norm": 0.0023558675087510996,
+      "dressed_expectation_error": 3.8968828164342995e-14,
+      "undressed_expectation_error": 0.0009263453609925643
+    },
+    {
+      "gamma": 0.0001,
+      "bare_gap": 2.409752823775367,
+      "actual_gap": 2.413990606764843,
+      "perturbation_norm": 4836.881630916787,
+      "weyl_gap_lower_bound": 1.4423764975920097,
+      "first_order_error": 9.287784261798017e-06,
+      "second_order_error": 1.8912869664386306e-08,
+      "connected_exact": 0.0037858952590990036,
+      "connected_first": 0.003791345886666309,
+      "connected_second": -5.464593193838693e-06,
+      "spectral_nonadditivity_exact": 0.0037863983917780786,
+      "spectral_nonadditivity_first": 0.0037918492974942097,
+      "spectral_nonadditivity_second": 0.003786384425895406,
+      "isometry_error": 1.126339310600183e-15,
+      "intertwining_residual": 1.0476719211082156e-12,
+      "dressing_norm": 0.001179942549715233,
+      "dressed_expectation_error": 1.0114131754335176e-13,
+      "undressed_expectation_error": 0.0004638937306109536
+    },
+    {
+      "gamma": 5e-05,
+      "bare_gap": 2.409752823775367,
+      "actual_gap": 2.411873344370388,
+      "perturbation_norm": 4836.881630916787,
+      "weyl_gap_lower_bound": 1.9260646606836884,
+      "first_order_error": 2.3243054981858087e-06,
+      "second_order_error": 2.367300809305129e-09,
+      "connected_exact": 0.001894308543401113,
+      "connected_first": 0.0018956729433331546,
+      "connected_second": -1.3661482984596734e-06,
+      "spectral_nonadditivity_exact": 0.0018944344363447385,
+      "spectral_nonadditivity_first": 0.0018957988711232332,
+      "spectral_nonadditivity_second": 0.0018944326879619666,
+      "isometry_error": 2.9757895807950983e-15,
+      "intertwining_residual": 1.332365413710168e-12,
+      "dressing_norm": 0.0005904755407194647,
+      "dressed_expectation_error": 1.9617640845126516e-13,
+      "undressed_expectation_error": 0.00023212781897452572
+    }
+  ],
+  "scaling_limit": "N=1,2 checks do not establish the N->infinity or joint N,L limit",
+  "evaluation": "Floating-point convergence and residual checks, not interval certificates"
+}

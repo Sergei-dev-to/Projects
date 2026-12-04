@@ -31,7 +31,24 @@ Prepare the arXiv upload with:
 python scripts/make_arxiv_pack.py
 ```
 
-The script rebuilds the paper, verifies a separate build using only the three
+The script rebuilds the paper, verifies a separate build using only the
 upload inputs, and checks that its PDF text matches the main build. It writes
 `arxiv/wormhole_paper_source.zip`, containing the TeX source, generated `.bbl`,
-and the included figure. Re-run it after any manuscript change.
+the included figure, and the Springer class and bibliography style. Re-run it
+after any manuscript change.
+
+Prepare the General Relativity and Gravitation upload with:
+
+```powershell
+python scripts/make_grg_pack.py
+```
+
+This produces the manuscript PDF and a source ZIP in `submissions/grg/upload/`.
+The ZIP includes the editable bibliography as well as the generated `.bbl`.
+It uses the official Springer Nature `sn-jnl` class with the numbered
+mathematics/physical-sciences bibliography style. Both template files are
+included unmodified, and the ZIP has a flat directory layout for submission.
+The script verifies builds from the extracted ZIP both with the supplied
+bibliography and after rerunning BibTeX. Both must match the canonical PDF
+text. Cover-letter and submission-field text is kept separately in
+`submissions/grg/`; it is not included in the manuscript source ZIP.

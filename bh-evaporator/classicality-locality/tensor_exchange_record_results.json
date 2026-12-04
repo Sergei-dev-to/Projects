@@ -1,0 +1,92 @@
+{
+  "scope": "Selected canonical oscillators, coupling/normalization stripped; fixed background",
+  "momenta": [
+    0.1,
+    10.000499987500625,
+    5.830951894845301,
+    5.830951894845301,
+    10.0
+  ],
+  "rows": [
+    {
+      "eta": -0.1,
+      "fields": {
+        "total": 875.0119389773711,
+        "virtual": 391.77623361683663,
+        "cut": 483.2357053605345,
+        "integration_error_bound_estimate": 2.578821367590039e-09
+      },
+      "mixed_X_P_P_X": {
+        "total": 8.531240578241402,
+        "virtual": -36.54446322617047,
+        "cut": 45.07570380441187,
+        "integration_error_bound_estimate": 2.40549667254514e-10
+      },
+      "eta_squared_mixed": 0.08531240578241403
+    },
+    {
+      "eta": -0.03,
+      "fields": {
+        "total": 699.6393149415123,
+        "virtual": -1747.4291126795904,
+        "cut": 2447.0684276211027,
+        "integration_error_bound_estimate": 5.085259613241176e-08
+      },
+      "mixed_X_P_P_X": {
+        "total": 933.4686365831086,
+        "virtual": 388.8833538859851,
+        "cut": 544.5852826971235,
+        "integration_error_bound_estimate": 1.1317041701025987e-08
+      },
+      "eta_squared_mixed": 0.8401217729247977
+    },
+    {
+      "eta": -0.01,
+      "fields": {
+        "total": 685.4589911010698,
+        "virtual": -19534.67726335017,
+        "cut": 20220.13625445124,
+        "integration_error_bound_estimate": 4.3547141522515223e-07
+      },
+      "mixed_X_P_P_X": {
+        "total": 9806.94701298725,
+        "virtual": 4818.927015006578,
+        "cut": 4988.019997980671,
+        "integration_error_bound_estimate": 1.0742460388781164e-07
+      },
+      "eta_squared_mixed": 0.980694701298725
+    },
+    {
+      "eta": -0.003,
+      "fields": {
+        "total": 683.8586423038796,
+        "virtual": -221757.96840944627,
+        "cut": 222441.82705175015,
+        "integration_error_bound_estimate": 3.4399018848449704e-06
+      },
+      "mixed_X_P_P_X": {
+        "total": 110916.14346446752,
+        "virtual": 55372.692400619664,
+        "cut": 55543.45106384786,
+        "integration_error_bound_estimate": 8.589392765636401e-07
+      },
+      "eta_squared_mixed": 0.9982452911802077
+    },
+    {
+      "eta": -0.001,
+      "fields": {
+        "total": 683.7180759829935,
+        "virtual": -1999535.8400771853,
+        "cut": 2000219.5581531683,
+        "integration_error_bound_estimate": 1.6046634459943203e-05
+      },
+      "mixed_X_P_P_X": {
+        "total": 999804.8623083141,
+        "virtual": 499816.9778465475,
+        "cut": 499987.8844617665,
+        "integration_error_bound_estimate": 4.011121071011899e-06
+      },
+      "eta_squared_mixed": 0.999804862308314
+    }
+  ]
+}

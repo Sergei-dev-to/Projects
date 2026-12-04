@@ -1,0 +1,170 @@
+{
+  "scope": "Canonical continuum calculations; not a cutoff-uniform locality theorem",
+  "evaluation": "Floating-point evaluations, not interval certificates",
+  "fixed_energy_gaussians": [
+    {
+      "q": 2.0,
+      "p": 5.750000000000001,
+      "c": 3.3541019662496847,
+      "fourth": 12.0,
+      "mixed31": 20.12461179749811,
+      "energy": 0.6499999999999995
+    },
+    {
+      "q": 8.0,
+      "p": 14.535714285714285,
+      "c": 10.771987480762975,
+      "fourth": 192.0,
+      "mixed31": 258.5276995383114,
+      "energy": 0.6500000000000057
+    },
+    {
+      "q": 32.0,
+      "p": 52.83064516129031,
+      "c": 41.11363089245816,
+      "fourth": 3072.0,
+      "mixed31": 3946.9085656759835,
+      "energy": 0.6500000000003183
+    },
+    {
+      "q": 128.0,
+      "p": 206.40748031496065,
+      "c": 162.54201758411565,
+      "fourth": 49152.0,
+      "mixed31": 62416.13475230041,
+      "energy": 0.6499999999978172
+    }
+  ],
+  "single_site_protected_example": {
+    "g": 0.2,
+    "theta": 0.3,
+    "energy": 0.6725,
+    "barrier": 1.2,
+    "q_bound": 0.7486098227158569,
+    "kinetic_gap": 0.25139017728414315,
+    "p_bound": 2.675124411244922,
+    "fourth_bound": 3.3625
+  },
+  "collective_soft_modes": [
+    {
+      "sites": 2,
+      "collective_p": 4,
+      "energy": 2.05,
+      "vacuum_energy": 1.3,
+      "local_p": 2.25,
+      "excess": 0.75
+    },
+    {
+      "sites": 8,
+      "collective_p": 64,
+      "energy": 5.8,
+      "vacuum_energy": 5.2,
+      "local_p": 8.4375,
+      "excess": 0.6000000000000001
+    },
+    {
+      "sites": 32,
+      "collective_p": 1024,
+      "energy": 21.3625,
+      "vacuum_energy": 20.8,
+      "local_p": 32.484375,
+      "excess": 0.5625
+    },
+    {
+      "sites": 128,
+      "collective_p": 16384,
+      "energy": 83.75312500000001,
+      "vacuum_energy": 83.2,
+      "local_p": 128.49609375,
+      "excess": 0.5531250000000001
+    }
+  ],
+  "low_total_excess_example": {
+    "g": 0.0,
+    "excess": 0.1,
+    "q_lower": 0.320871215252208,
+    "q_upper": 0.7791287847477921,
+    "kinetic_gap": 0.22087121525220788,
+    "p_operator_bound": 1.231881307912987
+  },
+  "gaussian_collapse": {
+    "theta": 2.0,
+    "energy": 1.5,
+    "time": 0.46706336762385314,
+    "quadrature_error_estimate": 5.1854450469496255e-15,
+    "elementary_lower_bound": 0.4415774542386501,
+    "elementary_upper_bound": 0.5
+  },
+  "pure_even_tail_family": [
+    {
+      "q": 0.501070602388387,
+      "p": 0.5114234467216026,
+      "c": 0.006901896222143895,
+      "fourth": 0.7598745628276751,
+      "mixed31": 0.01891766344031011,
+      "scale": 2.0,
+      "tail_weight": 0.000625,
+      "normalization": 1.0004762958904496,
+      "energy": 0.6582108533406601,
+      "p_derivative": -0.04381579366633581,
+      "default_square_energy": 0.9145236985578925,
+      "default_square_p_derivative": -0.057649142856942906
+    },
+    {
+      "q": 0.500625,
+      "p": 0.51,
+      "c": 0.0024999999999999983,
+      "fourth": 0.761875,
+      "mixed31": 0.043749999999999956,
+      "scale": 4.0,
+      "tail_weight": 3.90625e-05,
+      "normalization": 1.0000000000000002,
+      "energy": 0.657681640625,
+      "p_derivative": -0.07491249999999994,
+      "default_square_energy": 0.9130443359375,
+      "default_square_p_derivative": -0.07991874999999993
+    },
+    {
+      "q": 0.5000390624999999,
+      "p": 0.5099999999999273,
+      "c": 0.0006249999999954523,
+      "fourth": 0.7601171874999264,
+      "mixed31": 0.16093749999882892,
+      "scale": 16.0,
+      "tail_weight": 1.52587890625e-07,
+      "normalization": 0.9999999999999998,
+      "energy": 0.6570425796508278,
+      "p_derivative": -0.25872519531061755,
+      "default_square_energy": 0.9121121116637301,
+      "default_square_p_derivative": -0.25997529296685845
+    },
+    {
+      "q": 0.5000024414062546,
+      "p": 0.5100000000186263,
+      "c": 0.00015625000029103822,
+      "fourth": 0.7600073242373901,
+      "mixed31": 0.6402343761925289,
+      "scale": 64.0,
+      "tail_weight": 5.960464477539063e-10,
+      "normalization": 1.0,
+      "energy": 0.6570026611518164,
+      "p_derivative": -1.0246812549603628,
+      "default_square_energy": 0.9120538818674233,
+      "default_square_p_derivative": -1.024993756486824
+    },
+    {
+      "q": 0.5000001525878905,
+      "p": 0.51,
+      "c": 3.906249999999998e-05,
+      "fourth": 0.7600004577636718,
+      "mixed31": 2.560058593749998,
+      "scale": 256.0,
+      "tail_weight": 2.3283064365386963e-12,
+      "normalization": 1.0,
+      "energy": 0.657000166320824,
+      "p_derivative": -4.096170312547681,
+      "default_square_energy": 0.9120502426147811,
+      "default_square_p_derivative": -4.096248437571522
+    }
+  ]
+}

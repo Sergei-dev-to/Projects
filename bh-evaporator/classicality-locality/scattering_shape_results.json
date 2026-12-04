@@ -1,0 +1,374 @@
+{
+  "baseline": {
+    "classification": "intrinsic asymptotic J mod 4 observable; no apparatus or emergent spacetime",
+    "angle_width": 0.001,
+    "angle_nodes": 9,
+    "charge_nodes": 9,
+    "source_charge_nodes": 3,
+    "observer_angle_split_at_center": true,
+    "self_phase_retained": true,
+    "observers": [
+      {
+        "particle_mass": 202.82446045006768,
+        "conditional_probabilities": [
+          [
+            0.25715314082985546,
+            0.2624373338017429,
+            0.24284685917014454,
+            0.23756266619825714
+          ],
+          [
+            0.24418950625795807,
+            0.23702961927276853,
+            0.2558104937420419,
+            0.2629703807272315
+          ]
+        ],
+        "distance": 0.03837134910087174,
+        "equal_prior_error": 0.48081432544956415,
+        "cross_window_overlaps": [
+          [
+            0.014306281659710908,
+            0.024874667603485733
+          ],
+          [
+            -0.011620987484083859,
+            -0.02594076145446297
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -1100.4838814626457,
+          "ratio_slope": -54844.784168300226,
+          "angle_cusp": 4112.044711007823,
+          "energy_phase_half_width": -5.484478416830023,
+          "angular_phase_half_width": 2.0560223555039117,
+          "linearized_visibility_magnitude": 0.0562027388943523
+        },
+        "direct_dense_probability_difference": 2.3314683517128287e-15,
+        "abstract_distance_with_self": 0.13261432770607456
+      },
+      {
+        "particle_mass": 101.41223022503674,
+        "conditional_probabilities": [
+          [
+            0.2021247139339527,
+            0.41434078041345856,
+            0.2978752860660473,
+            0.08565921958654141
+          ],
+          [
+            0.2879299827189381,
+            0.08173729053155235,
+            0.2120700172810619,
+            0.4182627094684477
+          ]
+        ],
+        "distance": 0.41840875866689164,
+        "equal_prior_error": 0.2907956206665542,
+        "cross_window_overlaps": [
+          [
+            -0.09575057213209458,
+            0.3286815608269172
+          ],
+          [
+            0.0758599654378762,
+            -0.3365254189368953
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -275.1209703656771,
+          "ratio_slope": -13711.196042075839,
+          "angle_cusp": 1028.0111777520146,
+          "energy_phase_half_width": -1.371119604207584,
+          "angular_phase_half_width": 0.5140055888760073,
+          "linearized_visibility_magnitude": 0.6837759425636
+        },
+        "direct_dense_probability_difference": 5.88418203051333e-15,
+        "abstract_distance_with_self": 0.7181769507164839
+      },
+      {
+        "particle_mass": 202.82446044999787,
+        "conditional_probabilities": [
+          [
+            0.25626369484955,
+            0.26304087048751384,
+            0.24373630515044997,
+            0.23695912951248613
+          ],
+          [
+            0.24418950626787417,
+            0.23702961926829313,
+            0.25581049373212583,
+            0.26297038073170687
+          ]
+        ],
+        "distance": 0.038085439800896584,
+        "equal_prior_error": 0.4809572800995517,
+        "cross_window_overlaps": [
+          [
+            0.012527389699100043,
+            0.026081740975027717
+          ],
+          [
+            -0.01162098746425168,
+            -0.025940761463413745
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -1100.4838814618881,
+          "ratio_slope": -54844.78416826247,
+          "angle_cusp": 4112.044711004992,
+          "energy_phase_half_width": -5.4844784168262475,
+          "angular_phase_half_width": 2.056022355502496,
+          "linearized_visibility_magnitude": 0.056202738894678285
+        },
+        "direct_dense_probability_difference": 7.605027718682322e-15,
+        "abstract_distance_with_self": 0.13331035639871075
+      }
+    ]
+  },
+  "refined": {
+    "classification": "intrinsic asymptotic J mod 4 observable; no apparatus or emergent spacetime",
+    "angle_width": 0.001,
+    "angle_nodes": 17,
+    "charge_nodes": 13,
+    "source_charge_nodes": 5,
+    "observer_angle_split_at_center": true,
+    "self_phase_retained": true,
+    "observers": [
+      {
+        "particle_mass": 202.82446045006768,
+        "conditional_probabilities": [
+          [
+            0.2571609020411606,
+            0.2624304987909216,
+            0.2428390979588394,
+            0.23756950120907838
+          ],
+          [
+            0.24418950551789376,
+            0.2370296181950218,
+            0.25581049448210624,
+            0.2629703818049782
+          ]
+        ],
+        "distance": 0.03837227711916667,
+        "equal_prior_error": 0.48081386144041666,
+        "cross_window_overlaps": [
+          [
+            0.014321804082321192,
+            0.02486099758184325
+          ],
+          [
+            -0.011620988964212499,
+            -0.0259407636099564
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -1100.4838814626457,
+          "ratio_slope": -54844.784168300226,
+          "angle_cusp": 4112.044711007823,
+          "energy_phase_half_width": -5.484478416830023,
+          "angular_phase_half_width": 2.0560223555039117,
+          "linearized_visibility_magnitude": 0.0562027388943523
+        }
+      },
+      {
+        "particle_mass": 101.41223022503674,
+        "conditional_probabilities": [
+          [
+            0.20212471393607548,
+            0.41434078041401246,
+            0.29787528606392455,
+            0.08565921958598757
+          ],
+          [
+            0.2879034144999642,
+            0.08173424192588144,
+            0.2120965855000358,
+            0.4182657580741186
+          ]
+        ],
+        "distance": 0.4183852390520198,
+        "equal_prior_error": 0.29080738047399013,
+        "cross_window_overlaps": [
+          [
+            -0.09575057212784906,
+            0.32868156082802485
+          ],
+          [
+            0.0758068289999284,
+            -0.3365315161482371
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -275.1209703656771,
+          "ratio_slope": -13711.196042075839,
+          "angle_cusp": 1028.0111777520146,
+          "energy_phase_half_width": -1.371119604207584,
+          "angular_phase_half_width": 0.5140055888760073,
+          "linearized_visibility_magnitude": 0.6837759425636
+        }
+      },
+      {
+        "particle_mass": 202.82446044999787,
+        "conditional_probabilities": [
+          [
+            0.2562636455675603,
+            0.26304082993866756,
+            0.24373635443243966,
+            0.23695917006133244
+          ],
+          [
+            0.2441895055277154,
+            0.23702961819054796,
+            0.2558104944722846,
+            0.26297038180945204
+          ]
+        ],
+        "distance": 0.03808535178796453,
+        "equal_prior_error": 0.4809573241060177,
+        "cross_window_overlaps": [
+          [
+            0.012527291135120687,
+            0.026081659877335142
+          ],
+          [
+            -0.011620988944569227,
+            -0.025940763618904083
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -1100.4838814618881,
+          "ratio_slope": -54844.78416826247,
+          "angle_cusp": 4112.044711004992,
+          "energy_phase_half_width": -5.4844784168262475,
+          "angular_phase_half_width": 2.056022355502496,
+          "linearized_visibility_magnitude": 0.056202738894678285
+        }
+      }
+    ]
+  },
+  "fine": {
+    "classification": "intrinsic asymptotic J mod 4 observable; no apparatus or emergent spacetime",
+    "angle_width": 0.001,
+    "angle_nodes": 33,
+    "charge_nodes": 17,
+    "source_charge_nodes": 7,
+    "observer_angle_split_at_center": true,
+    "self_phase_retained": true,
+    "observers": [
+      {
+        "particle_mass": 202.82446045006768,
+        "conditional_probabilities": [
+          [
+            0.25716111701256766,
+            0.2624290875269995,
+            0.24283888298743234,
+            0.2375709124730005
+          ],
+          [
+            0.2441895055154926,
+            0.23702961819349458,
+            0.25581049448450743,
+            0.26297038180650545
+          ]
+        ],
+        "distance": 0.03837108083058002,
+        "equal_prior_error": 0.48081445958471,
+        "cross_window_overlaps": [
+          [
+            0.014322234025135322,
+            0.02485817505399902
+          ],
+          [
+            -0.011620988969014815,
+            -0.02594076361301085
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -1100.4838814626457,
+          "ratio_slope": -54844.784168300226,
+          "angle_cusp": 4112.044711007823,
+          "energy_phase_half_width": -5.484478416830023,
+          "angular_phase_half_width": 2.0560223555039117,
+          "linearized_visibility_magnitude": 0.0562027388943523
+        }
+      },
+      {
+        "particle_mass": 101.41223022503674,
+        "conditional_probabilities": [
+          [
+            0.20212471393536588,
+            0.4143407804136,
+            0.29787528606463415,
+            0.08565921958639999
+          ],
+          [
+            0.2879033845086359,
+            0.08173422638381661,
+            0.21209661549136405,
+            0.4182657736161834
+          ]
+        ],
+        "distance": 0.4183852246030534,
+        "equal_prior_error": 0.2908073876984733,
+        "cross_window_overlaps": [
+          [
+            -0.09575057212926825,
+            0.3286815608272
+          ],
+          [
+            0.07580676901727183,
+            -0.3365315472323668
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -275.1209703656771,
+          "ratio_slope": -13711.196042075839,
+          "angle_cusp": 1028.0111777520146,
+          "energy_phase_half_width": -1.371119604207584,
+          "angular_phase_half_width": 0.5140055888760073,
+          "linearized_visibility_magnitude": 0.6837759425636
+        }
+      },
+      {
+        "particle_mass": 202.82446044999787,
+        "conditional_probabilities": [
+          [
+            0.2562636439711697,
+            0.26304083301443326,
+            0.24373635602883031,
+            0.23695916698556674
+          ],
+          [
+            0.24418950552525276,
+            0.2370296181890906,
+            0.25581049447474724,
+            0.2629703818109094
+          ]
+        ],
+        "distance": 0.0380853532712596,
+        "equal_prior_error": 0.4809573233643702,
+        "cross_window_overlaps": [
+          [
+            0.012527287942339373,
+            0.026081666028866513
+          ],
+          [
+            -0.011620988949494471,
+            -0.025940763621818814
+          ]
+        ],
+        "self_phase_scales": {
+          "center_gap": -1100.4838814618881,
+          "ratio_slope": -54844.78416826247,
+          "angle_cusp": 4112.044711004992,
+          "energy_phase_half_width": -5.4844784168262475,
+          "angular_phase_half_width": 2.056022355502496,
+          "linearized_visibility_magnitude": 0.056202738894678285
+        }
+      }
+    ]
+  }
+}

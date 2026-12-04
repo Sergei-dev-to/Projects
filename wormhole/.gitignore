@@ -2,6 +2,7 @@
 /tmp/
 /build/
 /arxiv/
+/submissions/grg/upload/
 /*.zip
 /*.pdf
 /*.aux

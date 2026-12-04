@@ -1,0 +1,54 @@
+{
+  "status": "local filtered current access; not initially blank spatial fragments",
+  "amplitude": 100,
+  "ratio": 0.5,
+  "tau": 0.8,
+  "half_band": 340,
+  "samples": 8192,
+  "target": "classical_difference",
+  "readouts": [
+    {
+      "center": 0.0,
+      "half_width": 0.9,
+      "first_mean": 1.7791555657411804,
+      "second_mean": 0.4629347425350092,
+      "first_variance": 3.6308988520660033,
+      "second_variance": 3.63092483713022,
+      "error_upper_bound": 0.5,
+      "initial_mean_difference": 8.633094239485217e-13,
+      "initial_variance_difference": 6.217248937900877e-15,
+      "source_leakage": 8.530886522519436e-15,
+      "constant_component": 0.016565609482078417,
+      "projection_condition": 21.387536269492724
+    },
+    {
+      "center": 2.0943951023931953,
+      "half_width": 0.9,
+      "first_mean": 11.12489093211468,
+      "second_mean": 1.7084829916348792,
+      "first_variance": 3.776968202531173,
+      "second_variance": 3.715436853831281,
+      "error_upper_bound": 0.14456509524951539,
+      "initial_mean_difference": -1.971756091734278e-13,
+      "initial_variance_difference": 1.7319479184152442e-14,
+      "source_leakage": 4.010197541665265e-15,
+      "constant_component": 0.015839388579918418,
+      "projection_condition": 21.38753626949272
+    },
+    {
+      "center": 4.1887902047863905,
+      "half_width": 0.9,
+      "first_mean": 0.796447449906653,
+      "second_mean": 0.372901516807973,
+      "first_variance": 3.652348070960306,
+      "second_variance": 3.652341559247387,
+      "error_upper_bound": 0.5,
+      "initial_mean_difference": -1.6076029396572267e-13,
+      "initial_variance_difference": -3.9968028886505635e-15,
+      "source_leakage": 1.7389516827703242e-15,
+      "constant_component": -0.01634307939639985,
+      "projection_condition": 21.387536269492838
+    }
+  ],
+  "maximum_support_overlap": 0.0
+}

@@ -1,0 +1,178 @@
+{
+  "scope": "Mixed-channel symmetry and explicit symmetry-breaking controls",
+  "quantum_source": [
+    {
+      "self_coupling": 0.0,
+      "dimensions": [
+        3,
+        5,
+        5
+      ],
+      "branch_probabilities": [
+        0.17910964282653838,
+        0.1791096428265382
+      ],
+      "scalar_only_distance": 5.161480108606357e-17,
+      "tensor_only_distance": 5.764461265208101e-17,
+      "joint_distance": 0.5823497660255471,
+      "source_purity": 0.928531093295237
+    },
+    {
+      "self_coupling": 0.3,
+      "dimensions": [
+        3,
+        5,
+        5
+      ],
+      "branch_probabilities": [
+        0.1789603449907366,
+        0.17896034499073646
+      ],
+      "scalar_only_distance": 0.1866479068137252,
+      "tensor_only_distance": 1.3406205532183464e-16,
+      "joint_distance": 0.588177959052993,
+      "source_purity": 0.9271032532667576
+    }
+  ],
+  "packets": [
+    {
+      "coupling": 0.4,
+      "self_coupling": 0.0,
+      "nodes": 60,
+      "scalar_only_distance": 4.778655653889136e-17,
+      "tensor_only_distance": 3.839124504610685e-17,
+      "joint_distance": 0.6246950475544247,
+      "analytic_joint_distance": 0.6246950475544243,
+      "source_coherence": 0.7808688094430299,
+      "analytic_source_coherence": 0.7808688094430303
+    },
+    {
+      "coupling": 0.4,
+      "self_coupling": 0.0,
+      "nodes": 100,
+      "scalar_only_distance": 4.140614040435529e-17,
+      "tensor_only_distance": 3.673589387100893e-17,
+      "joint_distance": 0.624695047554425,
+      "analytic_joint_distance": 0.6246950475544243,
+      "source_coherence": 0.7808688094430297,
+      "analytic_source_coherence": 0.7808688094430303
+    },
+    {
+      "coupling": 0.4,
+      "self_coupling": 0.1,
+      "nodes": 60,
+      "scalar_only_distance": 0.16209659562233064,
+      "tensor_only_distance": 4.471856158757492e-16,
+      "joint_distance": 0.6246950475544248,
+      "analytic_joint_distance": 0.6246950475544243,
+      "source_coherence": 0.7808688094430298,
+      "analytic_source_coherence": 0.7808688094430303
+    },
+    {
+      "coupling": 0.4,
+      "self_coupling": 0.1,
+      "nodes": 100,
+      "scalar_only_distance": 0.16209659562236378,
+      "tensor_only_distance": 3.15502428344882e-16,
+      "joint_distance": 0.6246950475544244,
+      "analytic_joint_distance": 0.6246950475544243,
+      "source_coherence": 0.7808688094430303,
+      "analytic_source_coherence": 0.7808688094430303
+    },
+    {
+      "coupling": 0.4,
+      "self_coupling": 0.2,
+      "nodes": 60,
+      "scalar_only_distance": 0.2692322490299121,
+      "tensor_only_distance": 3.6291567132190933e-16,
+      "joint_distance": 0.624695047554425,
+      "analytic_joint_distance": 0.6246950475544243,
+      "source_coherence": 0.7808688094430297,
+      "analytic_source_coherence": 0.7808688094430303
+    },
+    {
+      "coupling": 0.4,
+      "self_coupling": 0.2,
+      "nodes": 100,
+      "scalar_only_distance": 0.2692322494216236,
+      "tensor_only_distance": 4.014361180563223e-16,
+      "joint_distance": 0.6246950475544244,
+      "analytic_joint_distance": 0.6246950475544243,
+      "source_coherence": 0.7808688094430302,
+      "analytic_source_coherence": 0.7808688094430303
+    }
+  ],
+  "weak_coupling": [
+    {
+      "coupling": 0.1,
+      "self_coupling": 0.1,
+      "nodes": 60,
+      "scalar_only_distance": 0.06783864145218353,
+      "tensor_only_distance": 5.087160220650367e-16,
+      "joint_distance": 0.19611613513818707,
+      "analytic_joint_distance": 0.19611613513818402,
+      "source_coherence": 0.9805806756909196,
+      "analytic_source_coherence": 0.9805806756909201
+    },
+    {
+      "coupling": 0.05,
+      "self_coupling": 0.05,
+      "nodes": 60,
+      "scalar_only_distance": 0.020158018004971245,
+      "tensor_only_distance": 4.735435677938981e-16,
+      "joint_distance": 0.09950371902100343,
+      "analytic_joint_distance": 0.09950371902099893,
+      "source_coherence": 0.9950371902099887,
+      "analytic_source_coherence": 0.9950371902099893
+    },
+    {
+      "coupling": 0.025,
+      "self_coupling": 0.025,
+      "nodes": 60,
+      "scalar_only_distance": 0.005328417727236487,
+      "tensor_only_distance": 5.839043227396268e-16,
+      "joint_distance": 0.049937616943901794,
+      "analytic_joint_distance": 0.04993761694389223,
+      "source_coherence": 0.9987523388778442,
+      "analytic_source_coherence": 0.9987523388778446
+    },
+    {
+      "coupling": 0.0125,
+      "self_coupling": 0.0125,
+      "nodes": 60,
+      "scalar_only_distance": 0.0013525219807015627,
+      "tensor_only_distance": 4.344461253911627e-16,
+      "joint_distance": 0.02499219116023647,
+      "analytic_joint_distance": 0.024992191160203066,
+      "source_coherence": 0.9996876464081219,
+      "analytic_source_coherence": 0.9996876464081226
+    }
+  ],
+  "weak_scalar_coefficient": 8.701310988644298,
+  "quadrature_readout": [
+    {
+      "angle": 0.7853981633974483,
+      "nodes": 60,
+      "total_variation": 0.13005375907373276,
+      "integration_error_estimate": 6.523657170021124e-10,
+      "plus_branch_third_moment": 0.3394112549695429,
+      "analytic_plus_third_moment": 0.339411254969543
+    },
+    {
+      "angle": 0.7853981633974483,
+      "nodes": 100,
+      "total_variation": 0.13005375855231158,
+      "integration_error_estimate": 6.525193441131449e-10,
+      "plus_branch_third_moment": 0.33941125496954294,
+      "analytic_plus_third_moment": 0.339411254969543
+    },
+    {
+      "angle": 0.7853981633974483,
+      "nodes": 140,
+      "total_variation": 0.13005375854787493,
+      "integration_error_estimate": 6.525206486251989e-10,
+      "plus_branch_third_moment": 0.33941125496954294,
+      "analytic_plus_third_moment": 0.339411254969543
+    }
+  ]
+}

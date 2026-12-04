@@ -1,0 +1,138 @@
+{
+  "classification": "intrinsic spectral record improvement; no spatial reader or novelty clearance",
+  "ideal": [
+    {
+      "receivers": 11,
+      "spacing": 0.00030000000000000003,
+      "search_success": true,
+      "search_scope": "bounded scalar search, not a global optimum certificate",
+      "readouts": [
+        {
+          "choice": "baseline",
+          "mass_scale": 1.0,
+          "minimum": 0.9211273969531886,
+          "maximum": 0.9772396515280837,
+          "argmin": 0
+        },
+        {
+          "choice": "equalized_trial",
+          "mass_scale": 1.018394338194656,
+          "minimum": 0.981189310784473,
+          "maximum": 0.9815972694179977,
+          "argmin": 5
+        },
+        {
+          "choice": "bounded_numerical_search",
+          "mass_scale": 1.0182951272054714,
+          "minimum": 0.9813407302872436,
+          "maximum": 0.9818420502724987,
+          "argmin": 0
+        }
+      ]
+    },
+    {
+      "receivers": 53,
+      "spacing": 3.0000000000000004e-05,
+      "search_success": true,
+      "search_scope": "bounded scalar search, not a global optimum certificate",
+      "readouts": [
+        {
+          "choice": "baseline",
+          "mass_scale": 1.0,
+          "minimum": 0.9036694875213398,
+          "maximum": 0.9743994768761588,
+          "argmin": 52
+        },
+        {
+          "choice": "equalized_trial",
+          "mass_scale": 1.0087372426576657,
+          "minimum": 0.9748657230463076,
+          "maximum": 0.9749578791734252,
+          "argmin": 26
+        },
+        {
+          "choice": "bounded_numerical_search",
+          "mass_scale": 1.0086972736394508,
+          "minimum": 0.9748776300648944,
+          "maximum": 0.9752565945044647,
+          "argmin": 0
+        }
+      ]
+    },
+    {
+      "receivers": 247,
+      "spacing": 3e-06,
+      "search_success": true,
+      "search_scope": "bounded scalar search, not a global optimum certificate",
+      "readouts": [
+        {
+          "choice": "baseline",
+          "mass_scale": 1.0,
+          "minimum": 0.9007963822461535,
+          "maximum": 0.9740882288274424,
+          "argmin": 0
+        },
+        {
+          "choice": "equalized_trial",
+          "mass_scale": 1.0040435278052233,
+          "minimum": 0.9739663838733382,
+          "maximum": 0.9739862188345418,
+          "argmin": 123
+        },
+        {
+          "choice": "bounded_numerical_search",
+          "mass_scale": 1.0040336015475435,
+          "minimum": 0.973968303321397,
+          "maximum": 0.9741614592431674,
+          "argmin": 246
+        }
+      ]
+    }
+  ],
+  "normalizable": [
+    {
+      "width": 1e-06,
+      "receivers": 247,
+      "target": 0,
+      "charge_nodes": 3,
+      "mass_scale": 1.0040435278052233,
+      "source_mass_unchanged": 2.6107307306652956,
+      "constant_calibration_distance": 0.9739655682010497,
+      "matched_distance": 0.9739674556748298,
+      "ideal_distance": 0.9739678407973861
+    },
+    {
+      "width": 1e-06,
+      "receivers": 247,
+      "target": 61,
+      "charge_nodes": 3,
+      "mass_scale": 1.0040435278052233,
+      "source_mass_unchanged": 2.6107307306652956,
+      "constant_calibration_distance": 0.9739839457776622,
+      "matched_distance": 0.9739858332868641,
+      "ideal_distance": 0.9739862184236854
+    },
+    {
+      "width": 1e-06,
+      "receivers": 247,
+      "target": 123,
+      "charge_nodes": 3,
+      "mass_scale": 1.0040435278052233,
+      "source_mass_unchanged": 2.6107307306652956,
+      "constant_calibration_distance": 0.9739642428483015,
+      "matched_distance": 0.9739661303193183,
+      "ideal_distance": 0.9739663838733382
+    }
+  ],
+  "refinement": {
+    "width": 1e-06,
+    "receivers": 247,
+    "target": 0,
+    "charge_nodes": 5,
+    "mass_scale": 1.0040435278052233,
+    "source_mass_unchanged": 2.6107307306652956,
+    "constant_calibration_distance": 0.9739655682009621,
+    "matched_distance": 0.9739674556747423,
+    "ideal_distance": 0.9739678407973861
+  }
+}

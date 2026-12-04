@@ -15,7 +15,10 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 STEM = "wormhole_paper"
 FIGURE = Path("figures/fig_thinshell_fixed_monopole_flux.pdf")
-UPLOAD_FILES = (Path(f"{STEM}.tex"), Path(f"{STEM}.bbl"), FIGURE)
+UPLOAD_FILES = (
+    Path(f"{STEM}.tex"), Path(f"{STEM}.bbl"), FIGURE,
+    Path("sn-jnl.cls"), Path("sn-mathphys-num.bst"),
+)
 BAD_LOG = re.compile(
     r"Undefined control sequence|undefined|LaTeX Error|Overfull|^!|"
     r"Rerun to get cross-references right",
@@ -59,6 +62,17 @@ def check_log(directory: Path) -> None:
         raise RuntimeError("Build needs attention:\n" + "\n".join(problems))
 
 
+def settle(directory: Path, *, isolated: bool = False) -> None:
+    """Let labels and bookmarks converge before checking the final log."""
+    for _ in range(4):
+        latex(directory, isolated=isolated)
+        log = (directory / f"{STEM}.log").read_text(errors="replace")
+        if not re.search(r"Rerun to get|Rerun LaTeX|rerunfilecheck Warning", log, re.I):
+            check_log(directory)
+            return
+    raise RuntimeError(f"Cross-references did not settle after four passes: {directory}")
+
+
 def check_local_inputs(directory: Path) -> None:
     """Reject any fallback to a manuscript file outside the isolated package."""
     recorder = (directory / f"{STEM}.fls").read_text(errors="replace")
@@ -85,9 +99,7 @@ def main() -> None:
     print("Building the canonical manuscript...", flush=True)
     latex(ROOT)
     run(["bibtex", STEM], ROOT)
-    latex(ROOT)
-    latex(ROOT)
-    check_log(ROOT)
+    settle(ROOT)
 
     build = workspace_path(ROOT / "build")
     build.mkdir(exist_ok=True)
@@ -98,9 +110,7 @@ def main() -> None:
         shutil.copy2(ROOT / relative, target)
 
     print("Verifying a build from only the upload inputs...", flush=True)
-    latex(check, isolated=True)
-    latex(check, isolated=True)
-    check_log(check)
+    settle(check, isolated=True)
     check_local_inputs(check)
     if pdf_text(ROOT) != pdf_text(check):
         raise RuntimeError(f"The isolated PDF text differs from the canonical build: {check}")

@@ -1,0 +1,75 @@
+{
+  "scope": "SU(2) conditional vacuum; one invariant environment observable; no emergent-locality claim",
+  "information": [
+    {
+      "omega_over_mass": 1,
+      "fisher_log_omega": 0.6666666666666665,
+      "analytic_lower_bound": 0.6666666666666666,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 1.01,
+      "fisher_log_omega": 0.6710800027804386,
+      "analytic_lower_bound": 0.6710742714295113,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 1.1,
+      "fisher_log_omega": 0.7080256180566259,
+      "analytic_lower_bound": 0.7076023391812866,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 2,
+      "fisher_log_omega": 0.8920256480833694,
+      "analytic_lower_bound": 0.8888888888888888,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 4,
+      "fisher_log_omega": 0.9706640524813057,
+      "analytic_lower_bound": 0.9696969696969697,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 10,
+      "fisher_log_omega": 0.9951152036357389,
+      "analytic_lower_bound": 0.9950248756218907,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 30,
+      "fisher_log_omega": 0.9994485992178941,
+      "analytic_lower_bound": 0.9994447529150471,
+      "fixed_frame_qfi": 1.0
+    },
+    {
+      "omega_over_mass": 100,
+      "fisher_log_omega": 0.9999501111507287,
+      "analytic_lower_bound": 0.9999500024998749,
+      "fixed_frame_qfi": 1.0
+    }
+  ],
+  "binary_error": [
+    {
+      "omega0_over_mass": 1,
+      "omega1_over_mass": 2,
+      "invariant_error": 0.3887373880702433
+    },
+    {
+      "omega0_over_mass": 2,
+      "omega1_over_mass": 4,
+      "invariant_error": 0.3798899633824023
+    },
+    {
+      "omega0_over_mass": 10,
+      "omega1_over_mass": 20,
+      "invariant_error": 0.37517324811296643
+    },
+    {
+      "omega0_over_mass": 100,
+      "omega1_over_mass": 200,
+      "invariant_error": 0.37500157882034607
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "scope": "Known AF/BW process and straightforward future record copies",
+  "fixed_point_counts_all_64_local_maps": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "game_success": 1.0,
+  "causal_success_bound": 0.75,
+  "records": [
+    {
+      "settings": [
+        0,
+        0,
+        0
+      ],
+      "outcome": [
+        0,
+        0,
+        0
+      ],
+      "records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "settings": [
+        0,
+        0,
+        1
+      ],
+      "outcome": [
+        1,
+        0,
+        0
+      ],
+      "records": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "settings": [
+        0,
+        1,
+        0
+      ],
+      "outcome": [
+        0,
+        0,
+        1
+      ],
+      "records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "settings": [
+        0,
+        1,
+        1
+      ],
+      "outcome": [
+        0,
+        0,
+        1
+      ],
+      "records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "settings": [
+        1,
+        0,
+        0
+      ],
+      "outcome": [
+        0,
+        1,
+        0
+      ],
+      "records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "settings": [
+        1,
+        0,
+        1
+      ],
+      "outcome": [
+        1,
+        0,
+        0
+      ],
+      "records": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "settings": [
+        1,
+        1,
+        0
+      ],
+      "outcome": [
+        0,
+        1,
+        0
+      ],
+      "records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "settings": [
+        1,
+        1,
+        1
+      ],
+      "outcome": [
+        0,
+        0,
+        0
+      ],
+      "records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "temporal_transcripts": [
+    {
+      "settings": [
+        0,
+        0,
+        0
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        0,
+        0,
+        0
+      ],
+      "final_outcomes": [
+        0,
+        0,
+        0
+      ],
+      "future": [
+        0,
+        0,
+        0
+      ],
+      "repair": false,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        0,
+        0,
+        1
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        1,
+        0,
+        0
+      ],
+      "final_outcomes": [
+        1,
+        0,
+        0
+      ],
+      "future": [
+        0,
+        0,
+        1
+      ],
+      "repair": false,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        0,
+        1,
+        0
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        0,
+        0,
+        0
+      ],
+      "final_outcomes": [
+        0,
+        0,
+        1
+      ],
+      "future": [
+        0,
+        1,
+        0
+      ],
+      "repair": true,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        0,
+        1,
+        1
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        0,
+        0,
+        0
+      ],
+      "final_outcomes": [
+        0,
+        0,
+        1
+      ],
+      "future": [
+        0,
+        1,
+        1
+      ],
+      "repair": true,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        1,
+        0,
+        0
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        0,
+        1,
+        0
+      ],
+      "final_outcomes": [
+        0,
+        1,
+        0
+      ],
+      "future": [
+        1,
+        0,
+        0
+      ],
+      "repair": false,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        1,
+        0,
+        1
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        1,
+        0,
+        0
+      ],
+      "final_outcomes": [
+        1,
+        0,
+        0
+      ],
+      "future": [
+        1,
+        0,
+        1
+      ],
+      "repair": false,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        1,
+        1,
+        0
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        0,
+        1,
+        0
+      ],
+      "final_outcomes": [
+        0,
+        1,
+        0
+      ],
+      "future": [
+        1,
+        1,
+        0
+      ],
+      "repair": false,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "settings": [
+        1,
+        1,
+        1
+      ],
+      "past": [
+        0,
+        0,
+        0
+      ],
+      "early_outcomes": [
+        0,
+        0,
+        0
+      ],
+      "final_outcomes": [
+        0,
+        0,
+        0
+      ],
+      "future": [
+        1,
+        1,
+        1
+      ],
+      "repair": false,
+      "persistent_records": [
+        {
+          "slot": "C_initial",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_first",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "AB_second",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "slot": "C_final",
+          "copies": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "early_commit_success": 0.75,
+  "final_success": 1.0,
+  "record_revision_fraction": 0.25
+}

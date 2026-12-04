@@ -1,0 +1,187 @@
+{
+  "scope": "Convergence and packet-width checks; no observer-access claim",
+  "results": [
+    {
+      "settings": {
+        "model": "moving",
+        "points": 480,
+        "cutoff": 6
+      },
+      "result": {
+        "model": "moving",
+        "radius": 32,
+        "width": 1.0,
+        "points": 480,
+        "cutoff": 6,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": null,
+        "velocity_correction": null,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.019778443141764,
+        "radial_standard_deviation": 1.7267330438523936,
+        "pair_transfer_probability": 5.262084381627209e-06,
+        "shell_leakage": 0.0008361715758506265,
+        "edge_probability": 9.059359220404685e-08,
+        "norm_error": 1.0058620603103918e-13,
+        "relative_energy_error": 9.782501571569689e-14
+      }
+    },
+    {
+      "settings": {
+        "model": "moving",
+        "points": 640,
+        "cutoff": 6
+      },
+      "result": {
+        "model": "moving",
+        "radius": 32,
+        "width": 1.0,
+        "points": 640,
+        "cutoff": 6,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": null,
+        "velocity_correction": null,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.00509435178727,
+        "radial_standard_deviation": 1.7307474900881872,
+        "pair_transfer_probability": 5.267494346628864e-06,
+        "shell_leakage": 0.0008464421272165232,
+        "edge_probability": 9.933420367767342e-08,
+        "norm_error": 1.8105517085587053e-12,
+        "relative_energy_error": 1.806324496535834e-12
+      }
+    },
+    {
+      "settings": {
+        "model": "moving",
+        "points": 480,
+        "cutoff": 8
+      },
+      "result": {
+        "model": "moving",
+        "radius": 32,
+        "width": 1.0,
+        "points": 480,
+        "cutoff": 8,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": null,
+        "velocity_correction": null,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.01977844343868,
+        "radial_standard_deviation": 1.7267330434106796,
+        "pair_transfer_probability": 5.2620826166741785e-06,
+        "shell_leakage": 0.0008361723238338045,
+        "edge_probability": 9.058343418784177e-08,
+        "norm_error": 3.1019631308026874e-13,
+        "relative_energy_error": 3.076718748246521e-13
+      }
+    },
+    {
+      "settings": {
+        "model": "projected",
+        "points": 640
+      },
+      "result": {
+        "model": "projected",
+        "radius": 32,
+        "width": 1.0,
+        "points": 640,
+        "cutoff": null,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": true,
+        "velocity_correction": true,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.00509972353869,
+        "radial_standard_deviation": 1.73074059823261,
+        "pair_transfer_probability": 5.233715083676692e-06,
+        "shell_leakage": 0.0,
+        "edge_probability": 5.583207822432685e-08,
+        "norm_error": 4.0123460109953157e-13,
+        "relative_energy_error": 3.9862031421300467e-13
+      }
+    },
+    {
+      "settings": {
+        "model": "projected",
+        "points": 640,
+        "width": 0.7
+      },
+      "result": {
+        "model": "projected",
+        "radius": 32,
+        "width": 0.7,
+        "points": 640,
+        "cutoff": null,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": true,
+        "velocity_correction": true,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.005307591224295,
+        "radial_standard_deviation": 2.136051703003988,
+        "pair_transfer_probability": 5.305515659795804e-06,
+        "shell_leakage": 0.0,
+        "edge_probability": 8.459317759588724e-06,
+        "norm_error": 4.1033842990145786e-13,
+        "relative_energy_error": 4.0996080028251107e-13
+      }
+    },
+    {
+      "settings": {
+        "model": "projected",
+        "points": 640,
+        "width": 1.5
+      },
+      "result": {
+        "model": "projected",
+        "radius": 32,
+        "width": 1.5,
+        "points": 640,
+        "cutoff": null,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": true,
+        "velocity_correction": true,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.005010763598644,
+        "radial_standard_deviation": 1.7709083646781767,
+        "pair_transfer_probability": 5.300236626768154e-06,
+        "shell_leakage": 0.0,
+        "edge_probability": 1.0825800501001969e-07,
+        "norm_error": 3.679279103607769e-13,
+        "relative_energy_error": 3.646568187478912e-13
+      }
+    },
+    {
+      "settings": {
+        "model": "projected",
+        "points": 704,
+        "lower": 0.1,
+        "upper": 1.475
+      },
+      "result": {
+        "model": "projected",
+        "radius": 32,
+        "width": 1.0,
+        "points": 704,
+        "cutoff": null,
+        "mass": 1.0,
+        "interaction": true,
+        "geometric": true,
+        "velocity_correction": true,
+        "time": 2.8284271247461903,
+        "mean_radius": 16.005102576620786,
+        "radial_standard_deviation": 1.7307398081842391,
+        "pair_transfer_probability": 5.233714261783869e-06,
+        "shell_leakage": 0.0,
+        "edge_probability": 4.520852769640898e-10,
+        "norm_error": 7.51620987671231e-14,
+        "relative_energy_error": 7.253691861305093e-14
+      }
+    }
+  ]
+}

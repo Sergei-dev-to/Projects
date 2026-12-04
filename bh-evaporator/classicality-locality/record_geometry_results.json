@@ -1,0 +1,539 @@
+{
+  "status": "fixed-code diagnostic cannot adjudicate co-emergence; record-dependent entropy is not geometry change",
+  "cases": [
+    {
+      "fragments": 1,
+      "angle": 0,
+      "single_record_readout_success": 0.33333333333333337,
+      "single_record_holevo_bits": -0.0,
+      "remaining_logical_offdiagonal_factor": 1.0,
+      "logical_entropy_bits": -3.2034265038149176e-16,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "boundary_I3_bits": -3.2034265038149176e-16,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211563,
+        1.5849625007211563,
+        1.5849625007211563
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 1,
+      "angle": 0.2617993877991494,
+      "single_record_readout_success": 0.37799153207185376,
+      "single_record_holevo_bits": 0.30791477656447785,
+      "remaining_logical_offdiagonal_factor": 0.9330127018922194,
+      "logical_entropy_bits": 0.30791477656447774,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        1.892877277285633,
+        1.892877277285633,
+        1.892877277285633
+      ],
+      "boundary_I3_bits": -0.6158295531289539,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211552,
+        1.5849625007211552,
+        1.5849625007211552
+      ],
+      "max_pair_recovery_error": 2.884444029575346e-16
+    },
+    {
+      "fragments": 1,
+      "angle": 0.5235987755982988,
+      "single_record_readout_success": 0.4999999999999999,
+      "single_record_holevo_bits": 0.8166890883150204,
+      "remaining_logical_offdiagonal_factor": 0.7500000000000001,
+      "logical_entropy_bits": 0.8166890883150203,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.401651589036177,
+        2.401651589036177,
+        2.401651589036177
+      ],
+      "boundary_I3_bits": -1.633378176630042,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 1,
+      "angle": 0.7853981633974483,
+      "single_record_readout_success": 0.6666666666666665,
+      "single_record_holevo_bits": 1.2516291673878226,
+      "remaining_logical_offdiagonal_factor": 0.5000000000000001,
+      "logical_entropy_bits": 1.2516291673878226,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.8365916681089796,
+        2.8365916681089796,
+        2.8365916681089796
+      ],
+      "boundary_I3_bits": -2.503258334775648,
+      "inferred_pair_area_terms_bits": [
+        1.584962500721157,
+        1.584962500721157,
+        1.584962500721157
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 1,
+      "angle": 1.5707963267948966,
+      "single_record_readout_success": 1.0,
+      "single_record_holevo_bits": 1.584962500721156,
+      "remaining_logical_offdiagonal_factor": 3.749399456654644e-33,
+      "logical_entropy_bits": 1.584962500721156,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.1699250014423126,
+        3.1699250014423126,
+        3.1699250014423126
+      ],
+      "boundary_I3_bits": -3.169925001442314,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "max_pair_recovery_error": 9.614813431917819e-17
+    },
+    {
+      "fragments": 2,
+      "angle": 0,
+      "single_record_readout_success": 0.33333333333333337,
+      "single_record_holevo_bits": -0.0,
+      "remaining_logical_offdiagonal_factor": 1.0,
+      "logical_entropy_bits": -3.2034265038149176e-16,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "boundary_I3_bits": -3.2034265038149176e-16,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211563,
+        1.5849625007211563,
+        1.5849625007211563
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 2,
+      "angle": 0.2617993877991494,
+      "single_record_readout_success": 0.37799153207185376,
+      "single_record_holevo_bits": 0.30791477656447785,
+      "remaining_logical_offdiagonal_factor": 0.8705127018922195,
+      "logical_entropy_bits": 0.5104071106070893,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.095369611328245,
+        2.095369611328245,
+        2.095369611328245
+      ],
+      "boundary_I3_bits": -1.020814221214179,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211559,
+        1.5849625007211559,
+        1.5849625007211559
+      ],
+      "max_pair_recovery_error": 2.884444029575346e-16
+    },
+    {
+      "fragments": 2,
+      "angle": 0.5235987755982988,
+      "single_record_readout_success": 0.4999999999999999,
+      "single_record_holevo_bits": 0.8166890883150204,
+      "remaining_logical_offdiagonal_factor": 0.5625000000000002,
+      "logical_entropy_bits": 1.1625311359020307,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.7474936366231875,
+        2.7474936366231875,
+        2.7474936366231875
+      ],
+      "boundary_I3_bits": -2.3250622718040637,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211567,
+        1.5849625007211567,
+        1.5849625007211567
+      ],
+      "max_pair_recovery_error": 1.1775693440128312e-16
+    },
+    {
+      "fragments": 2,
+      "angle": 0.7853981633974483,
+      "single_record_readout_success": 0.6666666666666665,
+      "single_record_holevo_bits": 1.2516291673878226,
+      "remaining_logical_offdiagonal_factor": 0.2500000000000001,
+      "logical_entropy_bits": 1.5,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.0849625007211565,
+        3.0849625007211565,
+        3.0849625007211565
+      ],
+      "boundary_I3_bits": -3.0000000000000018,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "max_pair_recovery_error": 1.1775693440128312e-16
+    },
+    {
+      "fragments": 2,
+      "angle": 1.5707963267948966,
+      "single_record_readout_success": 1.0,
+      "single_record_holevo_bits": 1.584962500721156,
+      "remaining_logical_offdiagonal_factor": 1.405799628556214e-65,
+      "logical_entropy_bits": 1.584962500721156,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.1699250014423126,
+        3.1699250014423126,
+        3.1699250014423126
+      ],
+      "boundary_I3_bits": -3.169925001442314,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "max_pair_recovery_error": 9.614813431917819e-17
+    },
+    {
+      "fragments": 3,
+      "angle": 0,
+      "single_record_readout_success": 0.33333333333333337,
+      "single_record_holevo_bits": -0.0,
+      "remaining_logical_offdiagonal_factor": 1.0,
+      "logical_entropy_bits": -3.2034265038149176e-16,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "boundary_I3_bits": -3.2034265038149176e-16,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211563,
+        1.5849625007211563,
+        1.5849625007211563
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 3,
+      "angle": 0.2617993877991494,
+      "single_record_readout_success": 0.37799153207185376,
+      "single_record_holevo_bits": 0.30791477656447785,
+      "remaining_logical_offdiagonal_factor": 0.8121994080239558,
+      "logical_entropy_bits": 0.6693271520312543,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.254289652752411,
+        2.254289652752411,
+        2.254289652752411
+      ],
+      "boundary_I3_bits": -1.338654304062511,
+      "inferred_pair_area_terms_bits": [
+        1.584962500721157,
+        1.584962500721157,
+        1.584962500721157
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 3,
+      "angle": 0.5235987755982988,
+      "single_record_readout_success": 0.4999999999999999,
+      "single_record_holevo_bits": 0.8166890883150204,
+      "remaining_logical_offdiagonal_factor": 0.42187500000000017,
+      "logical_entropy_bits": 1.3471946419647,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.9321571426858566,
+        2.9321571426858566,
+        2.9321571426858566
+      ],
+      "boundary_I3_bits": -2.694389283929402,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 3,
+      "angle": 0.7853981633974483,
+      "single_record_readout_success": 0.6666666666666665,
+      "single_record_holevo_bits": 1.2516291673878226,
+      "remaining_logical_offdiagonal_factor": 0.12500000000000008,
+      "logical_entropy_bits": 1.563202089984486,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.148164590705642,
+        3.148164590705642,
+        3.148164590705642
+      ],
+      "boundary_I3_bits": -3.126404179968972,
+      "inferred_pair_area_terms_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "max_pair_recovery_error": 1.0198049666328888e-16
+    },
+    {
+      "fragments": 3,
+      "angle": 1.5707963267948966,
+      "single_record_readout_success": 1.0,
+      "single_record_holevo_bits": 1.584962500721156,
+      "remaining_logical_offdiagonal_factor": 5.270904363473969e-98,
+      "logical_entropy_bits": 1.584962500721156,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.1699250014423126,
+        3.1699250014423126,
+        3.1699250014423126
+      ],
+      "boundary_I3_bits": -3.169925001442314,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "max_pair_recovery_error": 9.614813431917819e-17
+    },
+    {
+      "fragments": 6,
+      "angle": 0,
+      "single_record_readout_success": 0.33333333333333337,
+      "single_record_holevo_bits": -0.0,
+      "remaining_logical_offdiagonal_factor": 1.0,
+      "logical_entropy_bits": -3.2034265038149176e-16,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "boundary_I3_bits": -3.2034265038149176e-16,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211563,
+        1.5849625007211563,
+        1.5849625007211563
+      ],
+      "max_pair_recovery_error": 1.6653345369377348e-16
+    },
+    {
+      "fragments": 6,
+      "angle": 0.2617993877991494,
+      "single_record_readout_success": 0.37799153207185376,
+      "single_record_holevo_bits": 0.30791477656447785,
+      "remaining_logical_offdiagonal_factor": 0.6596678783944643,
+      "logical_entropy_bits": 0.9994350411739246,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        2.584397541895081,
+        2.584397541895081,
+        2.584397541895081
+      ],
+      "boundary_I3_bits": -1.9988700823478498,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211563,
+        1.5849625007211563,
+        1.5849625007211563
+      ],
+      "max_pair_recovery_error": 2.254873622441467e-16
+    },
+    {
+      "fragments": 6,
+      "angle": 0.5235987755982988,
+      "single_record_readout_success": 0.4999999999999999,
+      "single_record_holevo_bits": 0.8166890883150204,
+      "remaining_logical_offdiagonal_factor": 0.17797851562500017,
+      "logical_entropy_bits": 1.541352154840196,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.126314655561353,
+        3.126314655561353,
+        3.126314655561353
+      ],
+      "boundary_I3_bits": -3.0827043096803943,
+      "inferred_pair_area_terms_bits": [
+        1.584962500721157,
+        1.584962500721157,
+        1.584962500721157
+      ],
+      "max_pair_recovery_error": 1.0198049666328888e-16
+    },
+    {
+      "fragments": 6,
+      "angle": 0.7853981633974483,
+      "single_record_readout_success": 0.6666666666666665,
+      "single_record_holevo_bits": 1.2516291673878226,
+      "remaining_logical_offdiagonal_factor": 0.01562500000000002,
+      "logical_entropy_bits": 1.5846120723948678,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.169574573116025,
+        3.169574573116025,
+        3.169574573116025
+      ],
+      "boundary_I3_bits": -3.16922414478974,
+      "inferred_pair_area_terms_bits": [
+        1.5849625007211574,
+        1.5849625007211574,
+        1.5849625007211574
+      ],
+      "max_pair_recovery_error": 9.624198317931402e-17
+    },
+    {
+      "fragments": 6,
+      "angle": 1.5707963267948966,
+      "single_record_readout_success": 1.0,
+      "single_record_holevo_bits": 1.584962500721156,
+      "remaining_logical_offdiagonal_factor": 2.7782432808888926e-195,
+      "logical_entropy_bits": 1.584962500721156,
+      "single_entropies_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "pair_entropies_bits": [
+        3.169925001442312,
+        3.169925001442312,
+        3.169925001442312
+      ],
+      "boundary_I3_bits": -3.169925001442312,
+      "inferred_pair_area_terms_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "max_pair_recovery_error": 9.614813431917819e-17
+    }
+  ],
+  "same_channel_environment_comparison": {
+    "public": {
+      "size_1_holevo_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "size_2_holevo_bits": [
+        1.584962500721156,
+        1.584962500721156,
+        1.584962500721156
+      ],
+      "size_3_holevo_bits": [
+        1.584962500721156
+      ]
+    },
+    "private": {
+      "size_1_holevo_bits": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_2_holevo_bits": [
+        1.5849625007211565,
+        1.5849625007211565,
+        1.5849625007211565
+      ],
+      "size_3_holevo_bits": [
+        1.5849625007211563
+      ]
+    }
+  },
+  "max_channel_matrix_unit_difference": 1.6653345369377348e-16,
+  "caveat": "code, pointer basis, and record couplings supplied; no propagation or gravitational backreaction"
+}

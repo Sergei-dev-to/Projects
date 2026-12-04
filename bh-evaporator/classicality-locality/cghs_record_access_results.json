@@ -1,0 +1,49 @@
+{
+  "scope": "No-backreaction local conformal vacuum-pullback states; not horizon mass tracking",
+  "collapse_parameters": [
+    1,
+    2
+  ],
+  "central_charge": 1,
+  "complete_radiation_forward": 0.004621110587288867,
+  "complete_radiation_reverse": 0.005388327202673663,
+  "complete_radiation_error_lower_bound": 0.4759658820962552,
+  "late_tail_coefficient": 3.255208333333333e-05,
+  "rows": [
+    {
+      "start": 0,
+      "forward_relative_entropy": 5.705235574730965e-06,
+      "reverse_relative_entropy": 5.733776893089917e-06,
+      "binary_error_lower_bound": 0.49915551527731916,
+      "scaled_forward": 5.705235574730965e-06
+    },
+    {
+      "start": 1,
+      "forward_relative_entropy": 2.7976373984930757e-07,
+      "reverse_relative_entropy": 2.8007275028793764e-07,
+      "binary_error_lower_bound": 0.49981299607629476,
+      "scaled_forward": 1.527458264212603e-05
+    },
+    {
+      "start": 2,
+      "forward_relative_entropy": 8.086455086373132e-09,
+      "reverse_relative_entropy": 8.0879725851741e-09,
+      "binary_error_lower_bound": 0.4999682068107011,
+      "scaled_forward": 2.4105382876578197e-05
+    },
+    {
+      "start": 4,
+      "forward_relative_entropy": 3.5110501971826925e-12,
+      "reverse_relative_entropy": 3.511063924577254e-12,
+      "binary_error_lower_bound": 0.4999993375188496,
+      "scaled_forward": 3.119958009521636e-05
+    },
+    {
+      "start": 8,
+      "forward_relative_entropy": 4.119224572414172e-19,
+      "reverse_relative_entropy": 4.1192245779305565e-19,
+      "binary_error_lower_bound": 0.49999999977308524,
+      "scaled_forward": 3.2526616589506015e-05
+    }
+  ]
+}

@@ -23,11 +23,14 @@ More generally, consider steady Alcubierre bubbles for which the shift has
 a nonzero gradient everywhere on the wall. In this class a four-dimensional
 \(C^2\) extension exists exactly when the wall contains a planar patch
 perpendicular to travel on which the surface gravity is constant.
-We construct a bubble with two such caps and join copies
-front to rear in an infinite chain. In a diagram of time and position
-along the axis, each copy appears as a diamond. A traveler or light ray can visit at most three.
-A freely falling traveler reaches all three, emerging behind the third
-bubble, where even light aimed forward cannot catch its rear wall.
+An arbitrarily small change of the wall away from the axis can remove
+every such patch.
+For a bubble with two such caps we construct a smooth extension in which
+copies are joined front to rear in an infinite chain. In the axial
+conformal diagram each copy is a diamond. No causal curve meets more than three
+copies, and some freely falling travelers meet all three. Translating
+each copy along the join instead gives a \(C^2\) chain in which such a
+traveler meets every copy.
 \end{abstract}
 
 \section{Introduction}
@@ -43,14 +46,13 @@ metric has smooth coefficients and determinant \(-1\) at the horizon,
 so it extends across the front \cite[Eq.~(2.9)]{GonzalezDiaz2000}.
 Can the traveler continue in four dimensions?
 
-For a spherical wall the answer is no. Although the traveler falls along
-the axis, the sideways tide depends on how the shift varies across it.
-At the spherical front this tide diverges. Any geodesic that could
-leave the spacetime elsewhere would also encounter unbounded curvature
-at a pole. We isolate the role of the wall shape by
-constructing a spherical bubble and a capped bubble with the same metric
-on the axis. In the capped bubble the traveler can cross the front, as
-can travelers launched nearby.
+For a spherical wall it cannot. The sideways tide along the axis is
+set by the transverse second derivatives of the shift, and at a
+spherical front it diverges in the traveler's frame. Any timelike
+geodesic leaving the spacetime elsewhere accumulates at a pole of the
+wall, where the tide also diverges. A capped bubble with the same metric
+on the axis has no such divergence, and an open set of timelike
+geodesics crosses its front.
 
 A \(C^2\) extension of \(M\) is a connected, time-oriented Hausdorff
 spacetime with a twice continuously differentiable metric, into which
@@ -59,19 +61,20 @@ Section~\ref{extensions}, with shift \(v\) along the axis of travel.
 If \(\nabla v\) is nonzero everywhere on the wall, we prove that such
 an extension exists exactly when the wall contains a planar patch
 perpendicular to travel with constant, nonzero surface gravity
-(Proposition~\ref{criterion}).
+(Proposition~\ref{criterion}). A change of the wall that leaves the
+metric unchanged to all orders along the axis can remove every such patch.
 
 In their diagram of the eternal two-dimensional geometry, Finazzi et al.\
 marked the null lines across which the metric can be extended. They
 left the added regions undrawn because the matter distribution there
 is undetermined \cite[Sec.~II~A and Fig.~2]{FinazziLiberatiBarcelo2009}.
-For the capped bubble we choose a continuation by joining the front cap
-of each copy to the rear cap of the next. In the resulting chain
-(Figure~\ref{comparison}), each diamond represents one bubble
-and its surroundings on the axial diagram. A freely falling traveler
-can pass through three copies. A second crossing leaves any traveler at
-or behind the third bubble's rear wall, where even a forward light ray
-cannot reach its front cap.
+For the capped bubble we choose the smooth continuation that joins the
+front cap of each copy to the rear cap of the next. On the axial
+diagram each copy appears as a diamond in the resulting chain
+(Figure~\ref{comparison}). A freely falling traveler passes through
+three copies, and no causal curve meets a fourth. Translating
+each copy along the join instead gives a \(C^2\) chain in which the same
+traveler crosses every bubble (Appendix~\ref{app:translated}).
 
 \section{Tides at a spherical front}
 \label{extensions}
@@ -224,8 +227,9 @@ along the direction of travel. On the disk, \(\chi=\partial_t\)
 satisfies \(\nabla_\chi\chi=v_x\chi\), so the slope is the signed surface
 gravity \cite[Sec.~2, Eq.~(1)]{RaczWald1996}.
 
-At a regular endpoint, curvature stays bounded in frames carried sideways
-from the traveler across a disk of fixed radius. The boost from the stationary
+If the extension has a regular endpoint, curvature components in frames
+parallel-transported along transverse geodesics from the traveler stay
+bounded on a disk of fixed radius. The boost from the stationary
 frame to the traveler's frame multiplies two curvature components by factors
 growing quadratically and linearly with the Lorentz factor. Dividing out
 these factors shows that both unboosted components vanish in the limit.
@@ -243,11 +247,19 @@ In Appendix~\ref{app:horizon-chart} we adapt their horizon coordinates
 to continue the metric across the disk and show that the new region
 attaches to the entire original spacetime.
 
-The necessity argument produces a disk with \(v=-1\) without assuming
-the wall is regular.
-For a globally real-analytic shift this value would persist over the
-entire transverse plane, contradicting the exterior limit. Such a
-spacetime therefore admits no \(C^2\) extension.
+The necessity argument does not use regularity of the wall, so a \(C^2\)
+extension forces \(v=-1\) on an open disk in some plane \(x=x_H\). A
+real-analytic shift would then equal \(-1\) on that whole plane, which
+contradicts \(v\to-v_s\) at infinity. A steady bubble with a
+real-analytic shift therefore admits no \(C^2\) extension.
+
+Along the axis the spherical and capped bubbles differ in the sideways
+tide. Add \(\epsilon e^{-1/s}\) to \(\psi(s)\) for \(s=y^2+z^2>0\)
+and set the added term to zero on the axis. All its derivatives vanish
+there, so the perturbed metric agrees with the capped one to all orders
+along the axis. For every \(\epsilon>0\), however, the wall contains no
+planar disk, and Proposition~\ref{criterion} rules out a \(C^2\)
+extension.
 
 \section{The three-diamond journey}
 \label{chain}
@@ -256,10 +268,10 @@ To follow the traveler beyond the cap, we choose another copy of the
 bubble and its exterior as the continuation. We join front to rear over
 an open disk whose closure lies inside each cap. The reflection
 \((t,x)\mapsto(-t,-x)\) identifies the two
-cap profiles and gives a smooth join. At the join the reading on the central clock tends to
-\(+\infty\) in the departing copy and to \(-\infty\) in the arriving copy. Repeating this
-construction gives the chain in Figure~\ref{comparison}. Appendix~\ref{app:causal}
-gives the matching coordinates.
+cap profiles and gives a smooth join. The join lies at \(t=+\infty\) of
+the departing copy and \(t=-\infty\) of the arriving copy. Iterating the
+construction gives the chain in Figure~\ref{comparison} (joining
+coordinates in Appendix~\ref{app:causal}).
 
 \begin{figure}[!htbp]
  \centering
@@ -283,30 +295,30 @@ gives the matching coordinates.
 \end{figure}
 
 \begin{samepage}
-The red traveler begins in the flat exterior ahead of the first bubble.
-At the first crossing they approach the front cap from outside and
-emerge just inside the second bubble's rear cap. They fall through its
-center and approach its front cap from inside. At this second crossing
-the same matching places them just outside the third bubble's rear cap.
-There \(1+v_0<0\), so even light aimed toward the center loses ground.
-The traveler falls farther behind, reaches the flat exterior and coasts
-there for infinite proper time.
+The red geodesic in Figure~\ref{comparison} starts in the flat exterior
+ahead of \(M_{-1}\). It
+crosses the front cap of \(M_{-1}\) from outside, enters \(M_0\) just
+inside its rear cap, traverses \(M_0\) and crosses its front cap from
+inside. The matching places it just behind the rear cap of \(M_1\),
+where \(1+v_0<0\), so every future causal curve moves toward decreasing
+\(x\). The geodesic reaches the flat exterior of \(M_1\), where it is
+inertial and has infinite remaining proper time.
 \par
 \end{samepage}
 
 \begin{samepage}
-In the second bubble, let \(P_0>0\) be the traveler's axial momentum
+In \(M_0\), let \(P_0>0\) be the traveler's axial momentum
 at the center. Their energy is \(E=\sqrt{1+P_0^2}\), and
 \(\dot x=\sqrt{P_0^2+v_0^2}\ge P_0\). The trip from rear to front takes
 finite proper time. At the front the energy equation gives \(\dot w=1/(E+\dot x)\),
 and \(\dot x=E>0\). The traveler therefore crosses the disk transversely
-with finite tangent in the chart \eqref{capmetric}. By continuous
-dependence of geodesics on their initial data, nearby launches also cross.
+with finite tangent in the chart \eqref{capmetric}, and by continuous
+dependence on initial data so do all geodesics launched nearby.
 \par
 \end{samepage}
 
-Could a different trajectory reach a fourth copy? Throughout each
-bubble every future causal curve satisfies
+No causal curve meets a fourth copy. Throughout each bubble every future
+causal curve satisfies
 \begin{equation}
  \frac{dx}{dt}\le 1+v_{\rm cap}(x,y,z)\le 1+v_0(x).
  \label{causal-speed}
@@ -315,38 +327,24 @@ The first inequality follows from the light cone of \eqref{metric}.
 The second uses \(\psi\geq0\) and the fact that \(W\) is nonincreasing.
 The upper bound vanishes at both
 \(x=-1\) and \(x=1\). By scalar ODE comparison neither plane can be
-crossed toward increasing \(x\) within a copy. After the first join a
-traveler enters near the rear, so they can approach that copy's front
-only from \(x\le1\). The front-to-rear matching puts such a departure
-at or behind the following rear wall, including for a light ray that
-runs along the join (Appendix~\ref{app:chain}). From there the front is out of
-reach. The red geodesic attains the three-copy bound, as does a
-forward axial light ray.
+crossed toward increasing \(x\) within a copy. A causal curve that enters
+a copy through its rear join therefore reaches that copy's front join
+only from \(x\le1\). The reflection matching sends it to \(x\le-1\) in
+the next copy, including a null curve along the join
+(Appendix~\ref{app:chain}). By \eqref{causal-speed} it cannot then
+cross \(x=-1\) toward increasing \(x\), so it never reaches that copy's
+front join. The red geodesic and the forward
+axial null geodesic attain the bound.
 
 \section{Discussion}
 
-For this front-to-rear gluing, the light cones determine which copies
-a traveler can reach. We can preserve those cones and the traveler's
-geodesic while changing the curvature beyond the join. Finazzi et al.\ observed the
-freedom to choose an axial continuation \cite[Sec.~II~A]{FinazziLiberatiBarcelo2009}.
-To exhibit this freedom in four dimensions, rescale the extended metric by
-\(\Omega^2\), choosing a smooth
-positive \(\Omega\) equal to one on the original spacetime. Along the
-continued geodesic take \(\Omega=1\) and \(d\Omega=0\) to preserve its
-path and proper time. A nonzero spatial trace of the Hessian of
-\(\Omega\) in the traveler's rest frame at a point beyond the join
-changes the scalar curvature there. An isometry fixing the original
-spacetime must preserve the continued geodesic at equal proper time,
-so the two extensions are inequivalent.
-
-An axial traveler can distinguish the spherical bubble from the capped
-bubble by measuring the sideways tide. We can nevertheless round the
-cap while preserving every curvature measurement along that traveler's
-path. Add \(\epsilon e^{-1/s}\) to \(\psi(s)\) for \(s=y^2+z^2>0\)
-and set the added term to zero on the axis. All its derivatives vanish
-there, so the metric and its derivatives agree along the axial geodesic.
-For every \(\epsilon>0\), however, the wall loses every planar disk.
-Proposition~\ref{criterion} then rules out a crossing.
+In the translated \(C^2\) chain of Appendix~\ref{app:translated} the red
+geodesic meets every copy, and at each crossing the scalar curvature
+equals \(4\). In the reflection chain it ends in a flat region. Along
+this geodesic the curvature therefore vanishes at all late proper times
+in one extension but not in the other. An isometry fixing \(M\)
+preserves the geodesic and its proper time, so the two extensions are
+inequivalent.
 
 The cap crossing occurs at infinite time on the bubble's central clock.
 Suppose instead that the bubble forms and disappears. More precisely,
@@ -360,9 +358,9 @@ is \(C^0\)-inextendible \cite[Thm.~1]{GallowayLingSbierski2018}.
 
 In a \(2+1\)-dimensional bubble with a flat front, Barcel\'o et al.\ found
 that light rays approach different points along the front and blueshift
-there \cite[Sec.~3.3, Eq.~(3.14)]{BarceloEtAl2022}. Whether
-the passage survives the backreaction of radiation or of a gravitating
-payload remains open.
+there \cite[Sec.~3.3, Eq.~(3.14)]{BarceloEtAl2022}. We do not address
+whether the passage survives backreaction from this radiation or from a
+gravitating payload.
 
 \paragraph{Acknowledgments.}
 \textit{AI disclosure.} ChatGPT and Codex (OpenAI) helped search the
@@ -380,7 +378,8 @@ as ancillary files. The same files accompany the journal submission as
 supplementary material. The script
 \texttt{axial\_tidal.py} checks the tidal and transverse curvature
 identities, and \texttt{extension\_metric.py} checks the horizon chart
-in Appendix~\ref{app:criterion}. The plotting code for
+in Appendix~\ref{app:criterion} and the translated join in
+Appendix~\ref{app:translated}. The plotting code for
 Figure~\ref{comparison} checks the geodesic and its cap crossings
 numerically.
 
@@ -651,6 +650,37 @@ ends at \(i^+_{\mathrm{add}}\). Time reversal gives the past endpoint
 \(i^-_{\mathrm{add}}\) in \(M_{-1}\). The accompanying file
 \texttt{axial-plotting.md} gives the compactified null coordinates used
 to plot both endpoints in Figure~\ref{comparison}.
+
+\subsection{A join that repeats the transit}\label{app:translated}
+
+We now match the red traveler's exit at the front of \(M_0\) to their
+entry at the rear of \(M_1\). To translate along the joining
+surface, use \(A=-V/(1+s/2)\) and \(B=-U(1+s/2)\), where \(s=UV=AB\).
+For the cap profile of Appendix~\ref{app:chain}, \eqref{extended} becomes
+\[
+ g=-2\,dA\,dB+
+ \bigl(2B^2+AB^3+\tfrac14 A^2B^4\bigr)dA^2+dy^2+dz^2 .
+\]
+The front has \(B<0\) and the next rear has \(B>0\). At every join, give
+the chart point \((A,B,y,z)\) with \(B>0\) the rear coordinates
+\((A+h,B,y,z)\) in the next copy, for a constant \(h\). The metric
+depends on \(A\) only from order \(B^3\), so the translation first
+changes it by \(hB^3\,dA^2\). The join is therefore \(C^2\) and fails to
+be \(C^3\) for \(h\ne0\). Restrict the chart to
+\(|AB|, |(A+h)B|<s_0\) over the same disk \(D\).
+Here \(B\to0\) implies \(|t|\to\infty\) on either side, so the
+Hausdorff attachment argument of Appendix~\ref{app:chain} still applies.
+
+Set proper time to zero at the central event \(t=x=0\). The reflection
+of Appendix~\ref{app:axial} takes the outgoing segment at \(\tau\) to
+the incoming segment at \(-\tau\) and sends front coordinates \((A,B)\)
+to rear coordinates \((-A,-B)\). The traveler leaves the front from
+inside, where \(V<0\), at some \((A_*,0)\) with \(A_*>0\). They therefore
+enter at \((-A_*,0)\) with the same coordinate four-velocity. The translation
+\(h=-2A_*\) matches both events and tangents. By geodesic uniqueness
+the traveler then repeats this transit in every copy, with the same
+proper time in each.
+At every crossing the scalar curvature equals \((v_0^2)''=4\).
 
 {\small\raggedright
 \bibliographystyle{unsrtnat}

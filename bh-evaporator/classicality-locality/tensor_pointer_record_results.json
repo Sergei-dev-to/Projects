@@ -1,0 +1,34 @@
+{
+  "scope": "Two finite Gaussian pointers, spectral impulsive coupling, D register given",
+  "rows": [
+    {
+      "a": 3.0,
+      "d": 1.0,
+      "distance_n6": 0.0333817216058453,
+      "distance_n10": 0.03338171843463132,
+      "a4_distance_n10": 2.703919193205137
+    },
+    {
+      "a": 10.0,
+      "d": 1.0,
+      "distance_n6": 0.0002998482091125873,
+      "distance_n10": 0.0002998482091125873,
+      "a4_distance_n10": 2.9984820911258727
+    },
+    {
+      "a": 30.0,
+      "d": 1.0,
+      "distance_n6": 3.7036820798547796e-06,
+      "distance_n10": 3.703682079854782e-06,
+      "a4_distance_n10": 2.9999824846823735
+    },
+    {
+      "a": 100.0,
+      "d": 1.0,
+      "distance_n6": 2.9999998592625116e-08,
+      "distance_n10": 2.999999859262513e-08,
+      "a4_distance_n10": 2.999999859262513
+    }
+  ],
+  "predicted_a4_conditional_limit": 3.0
+}

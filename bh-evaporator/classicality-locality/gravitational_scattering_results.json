@@ -1,0 +1,280 @@
+{
+  "classification": "ideal fixed-charge asymptotic-sector example, not localized detectors",
+  "source_atoms": [
+    [
+      -1.4254169430706125,
+      1.0
+    ],
+    [
+      -1.3169578969248166,
+      -1.0
+    ],
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.8670147264905651,
+      2.0
+    ],
+    [
+      1.3169578969248166,
+      -1.0
+    ]
+  ],
+  "observer_rapidity_hulls": [
+    [
+      -0.11535811690672479,
+      0.09995838013869626
+    ],
+    [
+      0.7516566095838403,
+      0.9669731066292614
+    ],
+    [
+      1.2015997800180918,
+      1.4169162770635129
+    ]
+  ],
+  "observer_particle_masses": [
+    202.82446045006768,
+    101.41223022503674,
+    202.82446044999787
+  ],
+  "observer_total_energies": [
+    610.5016259547036,
+    427.3511381683047,
+    1221.0032519089868
+  ],
+  "controlled_phase_matrix": [
+    [
+      0.0,
+      -3.1415926535896688,
+      3.141592653590237,
+      -3.141592653589214
+    ],
+    [
+      -3.1415926535896688,
+      0.0,
+      -1.4551915228366852e-11,
+      -5.820766091346741e-11
+    ],
+    [
+      3.141592653590237,
+      -1.4551915228366852e-11,
+      0.0,
+      7.275957614183426e-12
+    ],
+    [
+      -3.141592653589214,
+      -5.820766091346741e-11,
+      7.275957614183426e-12,
+      0.0
+    ]
+  ],
+  "formula_record_distances": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "direct_record_distances": [
+    1.0,
+    0.9999999999999999,
+    1.0
+  ],
+  "equal_prior_errors": [
+    0.0,
+    5.551115123125783e-17,
+    0.0
+  ],
+  "source_charge": [
+    5.0,
+    0.0
+  ],
+  "internal_packet_controls": [
+    {
+      "classification": "coherent internal-shell packets; COM and local-detector gates open",
+      "angular_half_width": 0.001,
+      "quadrature_nodes_per_branch": 33,
+      "exact_separated_band_reduction": true,
+      "record_distances": [
+        0.9944839323604489,
+        0.9992163959697309,
+        0.9996559643830878
+      ],
+      "equal_prior_errors": [
+        0.002758033819775574,
+        0.0003918020151345569,
+        0.00017201780845610415
+      ],
+      "total_state_norm": 0.9999999999999996
+    },
+    {
+      "classification": "coherent internal-shell packets; COM and local-detector gates open",
+      "angular_half_width": 0.01,
+      "quadrature_nodes_per_branch": 33,
+      "exact_separated_band_reduction": true,
+      "record_distances": [
+        0.7095166132875013,
+        0.9247063080937026,
+        0.9674248001410308
+      ],
+      "equal_prior_errors": [
+        0.14524169335624937,
+        0.03764684595314871,
+        0.016287599929484586
+      ],
+      "total_state_norm": 0.9999999999999996
+    },
+    {
+      "classification": "coherent internal-shell packets; COM and local-detector gates open",
+      "angular_half_width": 0.01,
+      "quadrature_nodes_per_branch": 65,
+      "exact_separated_band_reduction": true,
+      "record_distances": [
+        0.7095212026704517,
+        0.9247057079883496,
+        0.9674250315877427
+      ],
+      "equal_prior_errors": [
+        0.14523939866477414,
+        0.037647146005825194,
+        0.016287484206128633
+      ],
+      "total_state_norm": 1.0
+    },
+    {
+      "classification": "coherent internal-shell packets; COM and local-detector gates open",
+      "angular_half_width": 0.05,
+      "quadrature_nodes_per_branch": 65,
+      "exact_separated_band_reduction": true,
+      "record_distances": [
+        0.7470200172201018,
+        0.467930851089795,
+        0.7147268783657612
+      ],
+      "equal_prior_errors": [
+        0.1264899913899491,
+        0.2660345744551025,
+        0.1426365608171194
+      ],
+      "total_state_norm": 1.0
+    }
+  ],
+  "fixed_energy_massless_limit": [
+    {
+      "constituent_mass": 1.0,
+      "fixed_source_com_energy": 5.0,
+      "fixed_observer_com_energy": 7.0,
+      "controlled_phase": 0.01990278683190347,
+      "trace_distance": 0.009951229168633684,
+      "rest_mass_bound": 1.0
+    },
+    {
+      "constituent_mass": 0.3,
+      "fixed_source_com_energy": 5.0,
+      "fixed_observer_com_energy": 7.0,
+      "controlled_phase": -0.01840201971321211,
+      "trace_distance": 0.009200880033080434,
+      "rest_mass_bound": 0.3940187603707804
+    },
+    {
+      "constituent_mass": 0.1,
+      "fixed_source_com_energy": 5.0,
+      "fixed_observer_com_energy": 7.0,
+      "controlled_phase": -0.002908368376759582,
+      "trace_distance": 0.0014541836758643453,
+      "rest_mass_bound": 0.04498481403766025
+    },
+    {
+      "constituent_mass": 0.03,
+      "fixed_source_com_energy": 5.0,
+      "fixed_observer_com_energy": 7.0,
+      "controlled_phase": -0.0002895962653732047,
+      "trace_distance": 0.00014479813218061735,
+      "rest_mass_bound": 0.00404998892832158
+    },
+    {
+      "constituent_mass": 0.01,
+      "fixed_source_com_energy": 5.0,
+      "fixed_observer_com_energy": 7.0,
+      "controlled_phase": -3.306890352387462e-05,
+      "trace_distance": 1.653445176118392e-05,
+      "rest_mass_bound": 0.00044999998481250013
+    },
+    {
+      "constituent_mass": 0.003,
+      "fixed_source_com_energy": 5.0,
+      "fixed_observer_com_energy": 7.0,
+      "controlled_phase": -3.0043600721288362e-06,
+      "trace_distance": 1.5021800360638531e-06,
+      "rest_mass_bound": 4.049999998892832e-05
+    }
+  ],
+  "finite_charge_controls": [
+    {
+      "classification": "normalizable scattering packets, achieved internal POVM; no local apparatus",
+      "ratio_half_width": 0.0001,
+      "boost_half_width": 0.0001,
+      "angular_half_width": 0.001,
+      "angle_nodes": 17,
+      "charge_nodes_per_coordinate": 3,
+      "certified_continuous_rapidity_hulls": [
+        [
+          -0.14210735175590722,
+          0.14210735175590722
+        ],
+        [
+          0.7249073747346579,
+          1.0091220782464723
+        ],
+        [
+          1.1748505451689093,
+          1.4590652486807238
+        ]
+      ],
+      "achieved_record_distances": [
+        0.994432307607962,
+        0.999180791927831,
+        0.9996042877011999
+      ],
+      "achieved_equal_prior_errors": [
+        0.002783846196019013,
+        0.0004096040360844766,
+        0.00019785614940004415
+      ]
+    },
+    {
+      "classification": "normalizable scattering packets, achieved internal POVM; no local apparatus",
+      "ratio_half_width": 0.0001,
+      "boost_half_width": 0.0001,
+      "angular_half_width": 0.001,
+      "angle_nodes": 33,
+      "charge_nodes_per_coordinate": 5,
+      "certified_continuous_rapidity_hulls": [
+        [
+          -0.14210735175590722,
+          0.14210735175590722
+        ],
+        [
+          0.7249073747346579,
+          1.0091220782464723
+        ],
+        [
+          1.1748505451689093,
+          1.4590652486807238
+        ]
+      ],
+      "achieved_record_distances": [
+        0.9944336801718563,
+        0.9991808946276104,
+        0.9996042947557102
+      ],
+      "achieved_equal_prior_errors": [
+        0.0027831599140718533,
+        0.0004095526861948029,
+        0.00019785262214488952
+      ]
+    }
+  ]
+}

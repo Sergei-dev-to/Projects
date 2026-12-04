@@ -1,0 +1,157 @@
+{
+  "status": "factorization-uniform application of known bounds; priority unestablished",
+  "scope": "Fixed H and initial state; fixed binary source measurement and TPS; no finite onset",
+  "static": [
+    {
+      "dimension": 256,
+      "records": 2,
+      "error": 0.05,
+      "source_entropy_min_bits": 0.99,
+      "fragment_dimension": null,
+      "equilibration_error_bound": 0.0,
+      "required_deficit_bits": 1.4172060857680875,
+      "purity_tail_bound": 0.0,
+      "deficit_tail_bound": 0.0035407802120258755,
+      "existence_probability_upper_bound": 0.0035407802120258755,
+      "deficit_mean_bits": 0.6071329343391696,
+      "deficit_variance_bits2": 0.0023317818443444036,
+      "purity_mean": 0.007782101167315175,
+      "purity_variance": 2.3110772107200762e-07
+    },
+    {
+      "dimension": 4096,
+      "records": 2,
+      "error": 0.05,
+      "source_entropy_min_bits": 0.99,
+      "fragment_dimension": null,
+      "equilibration_error_bound": 0.0,
+      "required_deficit_bits": 1.4172060857680875,
+      "purity_tail_bound": 0.0,
+      "deficit_tail_bound": 0.0002257300113096126,
+      "existence_probability_upper_bound": 0.0002257300113096126,
+      "deficit_mean_bits": 0.6097727605435548,
+      "deficit_variance_bits2": 0.00014719758604927604,
+      "purity_mean": 0.000488162069807176,
+      "purity_variance": 5.8094109253846456e-11
+    },
+    {
+      "dimension": 65536,
+      "records": 2,
+      "error": 0.05,
+      "source_entropy_min_bits": 0.99,
+      "fragment_dimension": null,
+      "equilibration_error_bound": 0.0,
+      "required_deficit_bits": 1.4172060857680875,
+      "purity_tail_bound": 0.0,
+      "deficit_tail_bound": 1.4125691202713753e-05,
+      "existence_probability_upper_bound": 1.4125691202713753e-05,
+      "deficit_mean_bits": 0.609937856750431,
+      "deficit_variance_bits2": 9.205588639000833e-06,
+      "purity_mean": 3.051711247081801e-05,
+      "purity_variance": 1.4209120120758427e-14
+    }
+  ],
+  "dynamic_nrc": [
+    {
+      "dimension": 256,
+      "records": 2,
+      "error": 0.05,
+      "source_entropy_min_bits": 0.99,
+      "fragment_dimension": 2,
+      "equilibration_error_bound": 0.25,
+      "required_deficit_bits": 0.22741820153861458,
+      "purity_tail_bound": 0.0037431098023080365,
+      "deficit_tail_bound": 1.0,
+      "existence_probability_upper_bound": 1.0,
+      "deficit_mean_bits": 0.6071329343391696,
+      "deficit_variance_bits2": 0.0023317818443444036,
+      "purity_mean": 0.007782101167315175,
+      "purity_variance": 2.3110772107200762e-07
+    },
+    {
+      "dimension": 4096,
+      "records": 2,
+      "error": 0.05,
+      "source_entropy_min_bits": 0.99,
+      "fragment_dimension": 2,
+      "equilibration_error_bound": 0.0625,
+      "required_deficit_bits": 0.9751780726706061,
+      "purity_tail_bound": 0.0002434861507148996,
+      "deficit_tail_bound": 0.001101215863702789,
+      "existence_probability_upper_bound": 0.0013447020144176885,
+      "deficit_mean_bits": 0.6097727605435548,
+      "deficit_variance_bits2": 0.00014719758604927604,
+      "purity_mean": 0.000488162069807176,
+      "purity_variance": 5.8094109253846456e-11
+    },
+    {
+      "dimension": 65536,
+      "records": 2,
+      "error": 0.05,
+      "source_entropy_min_bits": 0.99,
+      "fragment_dimension": 2,
+      "equilibration_error_bound": 0.015625,
+      "required_deficit_bits": 1.2912386006226964,
+      "purity_tail_bound": 1.5256228213160615e-05,
+      "deficit_tail_bound": 1.983194114341098e-05,
+      "existence_probability_upper_bound": 3.508816935657159e-05,
+      "deficit_mean_bits": 0.609937856750431,
+      "deficit_variance_bits2": 9.205588639000833e-06,
+      "purity_mean": 3.051711247081801e-05,
+      "purity_variance": 1.4209120120758427e-14
+    }
+  ],
+  "moment_checks": [
+    {
+      "dimension": 2,
+      "exact": {
+        "deficit_mean_bits": 0.2786524795555183,
+        "deficit_variance_bits2": 0.07289365807417031,
+        "purity_mean": 0.6666666666666666,
+        "purity_variance": 0.022222222222222223
+      },
+      "sample": {
+        "samples": 20000,
+        "seed": 103,
+        "deficit_mean_bits": 0.2795835957462714,
+        "deficit_variance_bits2": 0.07297721927939028,
+        "purity_mean": 0.6672105811546193,
+        "purity_variance": 0.022262102080527486
+      }
+    },
+    {
+      "dimension": 16,
+      "exact": {
+        "deficit_mean_bits": 0.5653340877679569,
+        "deficit_variance_bits2": 0.03181801810729128,
+        "purity_mean": 0.11764705882352941,
+        "purity_variance": 0.000607053967097675
+      },
+      "sample": {
+        "samples": 20000,
+        "seed": 103,
+        "deficit_mean_bits": 0.5661903992883939,
+        "deficit_variance_bits2": 0.031991576466533264,
+        "purity_mean": 0.11777004096043563,
+        "purity_variance": 0.0006136310250252328
+      }
+    },
+    {
+      "dimension": 64,
+      "exact": {
+        "deficit_mean_bits": 0.5987071595943885,
+        "deficit_variance_bits2": 0.009034306308236945,
+        "purity_mean": 0.03076923076923077,
+        "purity_variance": 1.3488233924514062e-05
+      },
+      "sample": {
+        "samples": 20000,
+        "seed": 103,
+        "deficit_mean_bits": 0.5989325186069747,
+        "deficit_variance_bits2": 0.008966489647364522,
+        "purity_mean": 0.030786788246331024,
+        "purity_variance": 1.3531933230521392e-05
+      }
+    }
+  ]
+}

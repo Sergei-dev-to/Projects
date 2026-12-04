@@ -1,0 +1,162 @@
+{
+  "status": "exact factorization-ambiguity control; no novelty claim",
+  "physical_pair": "One fixed H and ready state per n; W changes candidate observable algebras",
+  "scope": "Unperturbed record orbit is identical; off-orbit local interventions are not identified",
+  "results": [
+    {
+      "environment_qubits": 2,
+      "frame_commutator_H_norm": 1.0,
+      "ready_frame_error": 0.0,
+      "record_orbit": [
+        {
+          "time": 0.3,
+          "state_difference": 0.0,
+          "distinguishability_each_fragment": [
+            0.2955202066613396,
+            0.29552020666133944
+          ],
+          "source_coherence_magnitude": 0.9126678074548392
+        },
+        {
+          "time": 1.5707963267948966,
+          "state_difference": 0.0,
+          "distinguishability_each_fragment": [
+            1.0000000000000002,
+            1.0000000000000002
+          ],
+          "source_coherence_magnitude": 6.947930066564166e-16
+        },
+        {
+          "time": 2.4,
+          "state_difference": 0.0,
+          "distinguishability_each_fragment": [
+            0.6754631805511512,
+            0.6754631805511511
+          ],
+          "source_coherence_magnitude": 0.5437494917197231
+        }
+      ],
+      "sender_0_to_other_receivers_at_pi": [
+        {
+          "receiver": 1,
+          "original": 0.0,
+          "alternative": 0.9999999999999996
+        }
+      ]
+    },
+    {
+      "environment_qubits": 3,
+      "frame_commutator_H_norm": 2.0000000000000004,
+      "ready_frame_error": 0.0,
+      "record_orbit": [
+        {
+          "time": 0.3,
+          "state_difference": 4.112311625313823e-16,
+          "distinguishability_each_fragment": [
+            0.2955202066613397,
+            0.2955202066613397,
+            0.2955202066613397
+          ],
+          "source_coherence_magnitude": 0.8719048589118705
+        },
+        {
+          "time": 1.5707963267948966,
+          "state_difference": 5.984137654607681e-16,
+          "distinguishability_each_fragment": [
+            1.0000000000000002,
+            1.0000000000000002,
+            1.0
+          ],
+          "source_coherence_magnitude": 8.704729867202099e-16
+        },
+        {
+          "time": 2.4,
+          "state_difference": 7.452003512764129e-16,
+          "distinguishability_each_fragment": [
+            0.675463180551151,
+            0.675463180551151,
+            0.6754631805511508
+          ],
+          "source_coherence_magnitude": 0.4009574580228701
+        }
+      ],
+      "sender_0_to_other_receivers_at_pi": [
+        {
+          "receiver": 1,
+          "original": 0.0,
+          "alternative": 0.4444444444444433
+        },
+        {
+          "receiver": 2,
+          "original": 0.0,
+          "alternative": 0.44444444444444536
+        }
+      ]
+    },
+    {
+      "environment_qubits": 4,
+      "frame_commutator_H_norm": 3.1622776601683795,
+      "ready_frame_error": 0.0,
+      "record_orbit": [
+        {
+          "time": 0.3,
+          "state_difference": 7.401146992211805e-16,
+          "distinguishability_each_fragment": [
+            0.2955202066613396,
+            0.29552020666133955,
+            0.2955202066613396,
+            0.29552020666133955
+          ],
+          "source_coherence_magnitude": 0.8329625267644233
+        },
+        {
+          "time": 1.5707963267948966,
+          "state_difference": 2.3008557719772164e-15,
+          "distinguishability_each_fragment": [
+            1.0,
+            1.0,
+            1.0000000000000004,
+            1.0
+          ],
+          "source_coherence_magnitude": 4.641078537282371e-16
+        },
+        {
+          "time": 2.4,
+          "state_difference": 2.821475106025237e-15,
+          "distinguishability_each_fragment": [
+            0.6754631805511502,
+            0.6754631805511503,
+            0.6754631805511502,
+            0.6754631805511502
+          ],
+          "source_coherence_magnitude": 0.2956635097454585
+        }
+      ],
+      "sender_0_to_other_receivers_at_pi": [
+        {
+          "receiver": 1,
+          "original": 0.0,
+          "alternative": 7.51185081311728e-31
+        },
+        {
+          "receiver": 2,
+          "original": 0.0,
+          "alternative": 0.9999999999999996
+        },
+        {
+          "receiver": 3,
+          "original": 0.0,
+          "alternative": 1.3845101326230804e-30
+        }
+      ]
+    }
+  ],
+  "fixed_physical_controller": {
+    "original_hardware_conditional_receiver_probability": 0.0,
+    "same_hardware_in_alternative_coordinates": 3.0814879110195794e-33,
+    "replacement_candidate_local_hardware": 1.0,
+    "same_controller_but_alternative_reader": 0.5000000000000001,
+    "setting_copy_disagreement_probability": 0.0,
+    "whole_hardware_covariance_error": 6.591583993652513e-16
+  }
+}

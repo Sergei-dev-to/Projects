@@ -1,0 +1,509 @@
+{
+  "classification": "overlapping intrinsic records; no spatial reader or novelty clearance",
+  "convergence_caution": "Fixed-Y at N=10000 in the broad-packet runs is unconverged; do not interpret the apparent revival",
+  "baseline": {
+    "parameters": {
+      "ratio": 3.01,
+      "winding": 1,
+      "receiver_mass": 5.221461461330591,
+      "source_mass": 2.6107307306652956,
+      "unit_gram": 0.23046008331523626
+    },
+    "width_scale": 1.0,
+    "angle_nodes_per_half_window": 5,
+    "charge_nodes": 5,
+    "neighbor_modulus_range": [
+      0.9995140821800456,
+      0.9998911145571399
+    ],
+    "neighbor_residual_argument_range": [
+      -0.004170219007338814,
+      0.004170219007334261
+    ],
+    "readouts": [
+      {
+        "receivers": 1,
+        "fixed_y_distance": 0.9999453558095159,
+        "ordinary_parity_distance": 2.507232135191069e-15,
+        "matched_paired_distance": 0.9999456205692034,
+        "fixed_y_equal_prior_error": 2.7322095242032773e-05,
+        "matched_equal_prior_error": 2.718971539827919e-05
+      },
+      {
+        "receivers": 10,
+        "fixed_y_distance": 0.9978950239980686,
+        "ordinary_parity_distance": 4.755409831376251e-14,
+        "matched_paired_distance": 0.9979903162253808,
+        "fixed_y_equal_prior_error": 0.00105248800096569,
+        "matched_equal_prior_error": 0.0010048418873095932
+      },
+      {
+        "receivers": 100,
+        "fixed_y_distance": 0.9686043759195192,
+        "ordinary_parity_distance": 4.920693437134374e-13,
+        "matched_paired_distance": 0.9786956592695555,
+        "fixed_y_equal_prior_error": 0.0156978120402404,
+        "matched_equal_prior_error": 0.010652170365222258
+      },
+      {
+        "receivers": 1000,
+        "fixed_y_distance": 0.3808579955269429,
+        "ordinary_parity_distance": 5.332663455780151e-12,
+        "matched_paired_distance": 0.8089966391199699,
+        "fixed_y_equal_prior_error": 0.30957100223652856,
+        "matched_equal_prior_error": 0.09550168044001506
+      },
+      {
+        "receivers": 10000,
+        "fixed_y_distance": 0.09527750199642687,
+        "ordinary_parity_distance": 1.7953900220907607e-12,
+        "matched_paired_distance": 0.16416652506993998,
+        "fixed_y_equal_prior_error": 0.45236124900178654,
+        "matched_equal_prior_error": 0.41791673746503
+      }
+    ]
+  },
+  "refined": {
+    "parameters": {
+      "ratio": 3.01,
+      "winding": 1,
+      "receiver_mass": 5.221461461330591,
+      "source_mass": 2.6107307306652956,
+      "unit_gram": 0.23046008331523626
+    },
+    "width_scale": 1.0,
+    "angle_nodes_per_half_window": 9,
+    "charge_nodes": 9,
+    "neighbor_modulus_range": [
+      0.9994579619160657,
+      0.9998911611853778
+    ],
+    "neighbor_residual_argument_range": [
+      -0.004568860115584173,
+      0.004568860115579201
+    ],
+    "readouts": [
+      {
+        "receivers": 1,
+        "fixed_y_distance": 0.9999453924952091,
+        "ordinary_parity_distance": 4.0139970222051154e-15,
+        "matched_paired_distance": 0.9999456549685753,
+        "fixed_y_equal_prior_error": 2.7303752395457792e-05,
+        "matched_equal_prior_error": 2.717251571232593e-05
+      },
+      {
+        "receivers": 10,
+        "fixed_y_distance": 0.9978971183741787,
+        "ordinary_parity_distance": 7.610262752873268e-14,
+        "matched_paired_distance": 0.997991587286855,
+        "fixed_y_equal_prior_error": 0.0010514408129106423,
+        "matched_equal_prior_error": 0.0010042063565725012
+      },
+      {
+        "receivers": 100,
+        "fixed_y_distance": 0.968705072241477,
+        "ordinary_parity_distance": 7.699062190934919e-13,
+        "matched_paired_distance": 0.9787091035900074,
+        "fixed_y_equal_prior_error": 0.015647463879261525,
+        "matched_equal_prior_error": 0.0106454482049963
+      },
+      {
+        "receivers": 1000,
+        "fixed_y_distance": 0.382881622144045,
+        "ordinary_parity_distance": 1.1687263739526988e-12,
+        "matched_paired_distance": 0.8091147473502168,
+        "fixed_y_equal_prior_error": 0.3085591889279775,
+        "matched_equal_prior_error": 0.09544262632489159
+      },
+      {
+        "receivers": 10000,
+        "fixed_y_distance": 0.036512189482844445,
+        "ordinary_parity_distance": 2.9631298648166054e-12,
+        "matched_paired_distance": 0.16419839100408035,
+        "fixed_y_equal_prior_error": 0.4817439052585778,
+        "matched_equal_prior_error": 0.41790080449795985
+      }
+    ]
+  },
+  "boost_constants": {
+    "drift": -13.722256378873487,
+    "cusp": 68.15914948040148,
+    "relative_boost_limit": 0.05758319292926048
+  },
+  "normalizable_scaling": [
+    {
+      "boost_width": 0.001,
+      "other_widths": 1e-06,
+      "charge_nodes": 9,
+      "readouts": [
+        {
+          "receivers": 73,
+          "fixed_y_distance": 0.7594244309075396,
+          "ordinary_parity_distance": 5.502038711788226e-13,
+          "matched_paired_distance": 0.893205603464582,
+          "fixed_y_equal_prior_error": 0.12028778454623018,
+          "matched_equal_prior_error": 0.053397198267709,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.8409511989544652
+        },
+        {
+          "receivers": 219,
+          "fixed_y_distance": 0.10492147478256277,
+          "ordinary_parity_distance": 2.2811745168608427e-13,
+          "matched_paired_distance": 0.7161582677762247,
+          "fixed_y_equal_prior_error": 0.4475392626087186,
+          "matched_equal_prior_error": 0.14192086611188764,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.04525387500717119
+        },
+        {
+          "receivers": 215,
+          "matched_paired_distance": 0.7204155167996963,
+          "matched_equal_prior_error": 0.13979224160015186,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.7196652364269733
+        },
+        {
+          "receivers": 646,
+          "matched_paired_distance": 0.3944772305953757,
+          "matched_equal_prior_error": 0.3027613847023122,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.39414734117432254
+        }
+      ]
+    },
+    {
+      "boost_width": 0.0005,
+      "other_widths": 2.5e-07,
+      "charge_nodes": 9,
+      "readouts": [
+        {
+          "receivers": 146,
+          "fixed_y_distance": 0.7986518352011205,
+          "ordinary_parity_distance": 2.730967036713994e-13,
+          "matched_paired_distance": 0.9445377030837956,
+          "fixed_y_equal_prior_error": 0.10067408239943976,
+          "matched_equal_prior_error": 0.027731148458102206,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.8409511989544652
+        },
+        {
+          "receivers": 437,
+          "fixed_y_distance": 0.0833527154952009,
+          "ordinary_parity_distance": 4.006909008150844e-14,
+          "matched_paired_distance": 0.8440747968825596,
+          "fixed_y_equal_prior_error": 0.4583236422523995,
+          "matched_equal_prior_error": 0.0779626015587202,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.047623415004364573
+        },
+        {
+          "receivers": 861,
+          "matched_paired_distance": 0.7195890264085006,
+          "matched_equal_prior_error": 0.14020548679574968,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.7193986583383191
+        },
+        {
+          "receivers": 2583,
+          "matched_paired_distance": 0.3943640001094143,
+          "matched_equal_prior_error": 0.30281799994529285,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.3942773781212897
+        }
+      ]
+    },
+    {
+      "boost_width": 0.00025,
+      "other_widths": 6.25e-08,
+      "charge_nodes": 9,
+      "readouts": [
+        {
+          "receivers": 291,
+          "fixed_y_distance": 0.8204640431140046,
+          "ordinary_parity_distance": 2.342594434406875e-13,
+          "matched_paired_distance": 0.9718220838888947,
+          "fixed_y_equal_prior_error": 0.08976797844299772,
+          "matched_equal_prior_error": 0.014088958055552658,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.8419843848519272
+        },
+        {
+          "receivers": 874,
+          "fixed_y_distance": 0.06732443829995596,
+          "ordinary_parity_distance": 4.1488039674748844e-14,
+          "matched_paired_distance": 0.9180328948020212,
+          "fixed_y_equal_prior_error": 0.46633778085002203,
+          "matched_equal_prior_error": 0.04098355259898939,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.047623415004364573
+        },
+        {
+          "receivers": 3444,
+          "matched_paired_distance": 0.7194477513546526,
+          "matched_equal_prior_error": 0.14027612432267372,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.7193986583383191
+        },
+        {
+          "receivers": 10332,
+          "matched_paired_distance": 0.3943011070889594,
+          "matched_equal_prior_error": 0.3028494464555203,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.3942773781212897
+        }
+      ]
+    },
+    {
+      "boost_width": 0.000125,
+      "other_widths": 1.5625e-08,
+      "charge_nodes": 9,
+      "readouts": [
+        {
+          "receivers": 583,
+          "fixed_y_distance": 0.8305961742625437,
+          "ordinary_parity_distance": 7.2692832113994965e-12,
+          "matched_paired_distance": 0.9857486277973052,
+          "fixed_y_equal_prior_error": 0.08470191286872814,
+          "matched_equal_prior_error": 0.007125686101347395,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.8414681436892725
+        },
+        {
+          "receivers": 1749,
+          "fixed_y_distance": 0.05741021953738371,
+          "ordinary_parity_distance": 1.5882836224608704e-12,
+          "matched_paired_distance": 0.9579305716248722,
+          "fixed_y_equal_prior_error": 0.47129489023130816,
+          "matched_equal_prior_error": 0.02103471418756392,
+          "scaling": "N*w",
+          "fixed_y_limit_at_actual_count": 0.047030219799497515
+        },
+        {
+          "receivers": 13776,
+          "matched_paired_distance": 0.7194116853687413,
+          "matched_equal_prior_error": 0.14029415731562933,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.7193986583383191
+        },
+        {
+          "receivers": 41329,
+          "matched_paired_distance": 0.39427621924001793,
+          "matched_equal_prior_error": 0.302861890379991,
+          "scaling": "N*w^2",
+          "matched_limit_at_actual_count": 0.3942692493210657
+        }
+      ]
+    }
+  ],
+  "scaling_refinement": {
+    "boost_width": 0.000125,
+    "other_widths": 1.5625e-08,
+    "charge_nodes": 13,
+    "readouts": [
+      {
+        "receivers": 583,
+        "fixed_y_distance": 0.8305961741526561,
+        "ordinary_parity_distance": 2.922068701371669e-12,
+        "matched_paired_distance": 0.9857486278817038,
+        "fixed_y_equal_prior_error": 0.08470191292367196,
+        "matched_equal_prior_error": 0.007125686059148095,
+        "scaling": "N*w",
+        "fixed_y_limit_at_actual_count": 0.8414681436892725
+      },
+      {
+        "receivers": 1749,
+        "fixed_y_distance": 0.05741022083150344,
+        "ordinary_parity_distance": 7.207823849223177e-13,
+        "matched_paired_distance": 0.957930571872049,
+        "fixed_y_equal_prior_error": 0.47129488958424826,
+        "matched_equal_prior_error": 0.0210347140639755,
+        "scaling": "N*w",
+        "fixed_y_limit_at_actual_count": 0.047030219799497515
+      },
+      {
+        "receivers": 13776,
+        "matched_paired_distance": 0.7194116868851264,
+        "matched_equal_prior_error": 0.14029415655743682,
+        "scaling": "N*w^2",
+        "matched_limit_at_actual_count": 0.7193986583383191
+      },
+      {
+        "receivers": 41329,
+        "matched_paired_distance": 0.39427622172630217,
+        "matched_equal_prior_error": 0.3028618891368489,
+        "scaling": "N*w^2",
+        "matched_limit_at_actual_count": 0.3942692493210657
+      }
+    ]
+  },
+  "spectral_capacity": [
+    {
+      "boost_width": 0.001,
+      "other_widths": 1e-06,
+      "receivers": 3,
+      "charge_nodes": 3,
+      "support": {
+        "single_window_half_width_bound": 0.0010062888217510562,
+        "spacing": 0.003,
+        "same_branch_gap_bound": 0.0009874223564978876,
+        "opposite_branch_gap_bound": 0.10753727031143027,
+        "disjoint": true,
+        "pair_ordering_valid": true
+      },
+      "edge_matched_distance": 0.8907544863897897,
+      "edge_constant_calibration_distance": 0.8905803766473823,
+      "edge_ideal_distance": 0.8937548137697473,
+      "edge_leading_limit": 0.8284907382261637
+    },
+    {
+      "boost_width": 0.0001,
+      "other_widths": 1e-08,
+      "receivers": 11,
+      "charge_nodes": 3,
+      "support": {
+        "single_window_half_width_bound": 0.00010006288498159807,
+        "spacing": 0.00030000000000000003,
+        "same_branch_gap_bound": 9.987423003680388e-05,
+        "opposite_branch_gap_bound": 0.11234972218496919,
+        "disjoint": true,
+        "pair_ordering_valid": true
+      },
+      "edge_matched_distance": 0.9209866734145473,
+      "edge_constant_calibration_distance": 0.9209548099441869,
+      "edge_ideal_distance": 0.921127396953189,
+      "edge_leading_limit": 0.9114206028240902
+    },
+    {
+      "boost_width": 1e-05,
+      "other_widths": 1.0000000000000002e-10,
+      "receivers": 53,
+      "charge_nodes": 3,
+      "support": {
+        "single_window_half_width_bound": 1.0000628849492413e-05,
+        "spacing": 3.0000000000000004e-05,
+        "same_branch_gap_bound": 9.998742301015179e-06,
+        "opposite_branch_gap_bound": 0.11396984669723341,
+        "disjoint": true,
+        "pair_ordering_valid": true
+      },
+      "edge_matched_distance": 0.9036625770397619,
+      "edge_constant_calibration_distance": 0.9036547603542301,
+      "edge_ideal_distance": 0.9036694875213394,
+      "edge_leading_limit": 0.9014551353456205
+    },
+    {
+      "boost_width": 1e-06,
+      "other_widths": 1e-12,
+      "receivers": 247,
+      "charge_nodes": 3,
+      "support": {
+        "single_window_half_width_bound": 1.0000062884948918e-06,
+        "spacing": 3e-06,
+        "same_branch_gap_bound": 9.999874230102165e-07,
+        "opposite_branch_gap_bound": 0.11480984794235541,
+        "disjoint": true,
+        "pair_ordering_valid": true
+      },
+      "edge_matched_distance": 0.9007960586457068,
+      "edge_constant_calibration_distance": 0.9007943408959079,
+      "edge_ideal_distance": 0.9007963822461529,
+      "edge_leading_limit": 0.9003155661226457
+    }
+  ],
+  "spectral_refinement": {
+    "boost_width": 1e-06,
+    "other_widths": 1e-12,
+    "receivers": 247,
+    "charge_nodes": 5,
+    "support": {
+      "single_window_half_width_bound": 1.0000062884948918e-06,
+      "spacing": 3e-06,
+      "same_branch_gap_bound": 9.999874230102165e-07,
+      "opposite_branch_gap_bound": 0.11480984794235541,
+      "disjoint": true,
+      "pair_ordering_valid": true
+    },
+    "edge_matched_distance": 0.9007960586457331,
+    "edge_constant_calibration_distance": 0.9007943408959345,
+    "edge_ideal_distance": 0.9007963822461529,
+    "edge_leading_limit": 0.9003155661226457
+  },
+  "ideal_detuning": [
+    {
+      "fractional_mass_error": 0.0,
+      "readouts": [
+        {
+          "receivers": 1,
+          "distance": 1.0
+        },
+        {
+          "receivers": 10,
+          "distance": 1.0
+        },
+        {
+          "receivers": 100,
+          "distance": 1.0
+        },
+        {
+          "receivers": 1000,
+          "distance": 1.0
+        },
+        {
+          "receivers": 10000,
+          "distance": 1.0
+        }
+      ]
+    },
+    {
+      "fractional_mass_error": 0.001,
+      "readouts": [
+        {
+          "receivers": 1,
+          "distance": 0.9999987662997035
+        },
+        {
+          "receivers": 10,
+          "distance": 0.9998209505824297
+        },
+        {
+          "receivers": 100,
+          "distance": 0.9980445314981051
+        },
+        {
+          "receivers": 1000,
+          "distance": 0.9804530112927822
+        },
+        {
+          "receivers": 10000,
+          "distance": 0.8207207958734444
+        }
+      ]
+    },
+    {
+      "fractional_mass_error": 0.01,
+      "readouts": [
+        {
+          "receivers": 1,
+          "distance": 0.9998766324816606
+        },
+        {
+          "receivers": 10,
+          "distance": 0.982083741890753
+        },
+        {
+          "receivers": 100,
+          "distance": 0.8206718704597145
+        },
+        {
+          "receivers": 1000,
+          "distance": 0.13626358472262948
+        },
+        {
+          "receivers": 10000,
+          "distance": 2.1701134138162955e-09
+        }
+      ]
+    }
+  ]
+}

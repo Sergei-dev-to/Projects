@@ -1,7 +1,5 @@
-\documentclass[aps,prd,10pt,onecolumn,nofootinbib,superscriptaddress,floatfix]{revtex4-2}
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
 
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
 \usepackage[utf8]{inputenc}
 \ifdefined\pdfglyphtounicode
   \input{glyphtounicode}
@@ -10,6 +8,7 @@
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{bm}
 \usepackage{graphicx}
+\graphicspath{{figures/}}
 \usepackage{placeins}
 \usepackage{hyperref}
 
@@ -22,30 +21,45 @@
 
 \begin{document}
 \raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
 
 \title{Can a Wormhole Induce a Monopole?}
 
-\author{Sergei Slobodov}
-\email{sergei@slobodov.com}
-\noaffiliation
+\author*[1]{\fnm{Sergei} \sur{Slobodov}}\email{sergei@slobodov.com}
+\affil[1]{\orgaddress{\city{Vancouver}, \country{Canada}}}
 
-\date{\today}
-
-\begin{abstract}
-Could a star orbiting one mouth of a wormhole make the mass seen near the other
+\abstract{Could a star orbiting one mouth of a wormhole make the mass seen near the other
 rise and fall? We show that the periodic mass change proposed for searches
 around Sgr~A* does not occur. The predicted signal comes from treating static
 solutions with different masses as successive states of the same orbiting
 system. In the Maxwell analogue, charge measured around a mouth changes only
 when current crosses the measuring surface. Similarly, in gravity, source
 motion cannot change the observed Schwarzschild mass at first order.
+This first-order result also holds for nonspherical source motion and is local
+to the observer's vacuum region; it requires no assumptions about the geometry
+or supporting matter at the throat.
 Furthermore, the Bondi mass of a vacuum observer end cannot increase even
 beyond first order, though gravitational radiation can reduce it. The same
 observer-side dynamics can be reproduced with both mouths in one exterior
-at sufficiently large separation.
-\end{abstract}
+at sufficiently large separation.}
+
+\keywords{Traversable wormholes; Wormhole detection; Monopole perturbations;
+Schwarzschild perturbations; Bondi mass}
 
 \maketitle
+
+\section*{Acknowledgments}
+The author thanks Ilia Slobodov for helpful discussions.
+
+The author used OpenAI GPT-6.1 and Anthropic
+Claude Opus~5.5 for scientific discussion and critique, literature searches,
+editing, and writing plotting code. The author
+directed the exchanges, checked the arguments, calculations, references, and
+figures, and takes full responsibility for the manuscript.
+
+\clearpage
 
 \section{Introduction}
 \label{sec:introduction}
@@ -63,10 +77,16 @@ this mass rise and fall, producing a periodic $1/r^2$ acceleration of nearby
 stars. Proposed searches around Sgr~A* use this signal
 \cite{SimonettiEtAl2021SensitiveSearches,MoiseevSazhina2025ObservationalSearch}.
 
+Krasnikov challenged this interpretation using Birkhoff's theorem
+\cite{Krasnikov2020CommentObserving}. DS replied that the orbiting source
+breaks spherical symmetry and defended treating its motion as a sequence of
+monopoles \cite{DaiStojkovic2020ReplyObserving}.
+
 The proposed signal requires the inferred mass to change as the source moves.
 In the Maxwell analogue, charge conservation rules out such a response unless
 current crosses the measuring surface. Einstein's equations likewise fix the
-observer-side mass monopole at first order about Schwarzschild. Beyond first order, the
+observer-side mass monopole at first order about Schwarzschild, even for
+nonspherical source motion. Beyond first order, the
 observer-end Bondi mass cannot increase. Each result requires different assumptions:
 
 \begin{itemize}
@@ -90,22 +110,15 @@ time-varying monopole, violating charge conservation in Maxwell theory and
 the vacuum Einstein equations at first order in gravity. The proposed
 cross-throat mass monopole induction effect is therefore not present.
 Time-varying higher multipoles, however, are allowed.
+The need to fix the charge sector also appears in Linet's correction
+to Copson's black-hole electrostatic potential
+\cite{Copson1928,Linet1976} (Sec.~\ref{sec:maxwell}).
 
 Sections~\ref{sec:maxwell}--\ref{sec:nonlinear} treat the charge, the
 first-order mass and the Bondi mass in turn. We also estimate the allowed
 quadrupolar influence on the observer through the wormhole.
 
 We use $G=c=1$ and $r_g=2M$, where $M$ is the background Schwarzschild mass.
-
-\subsubsection*{Relation to earlier work}
-
-For a spherically symmetric configuration, Krasnikov pointed out that
-Birkhoff's theorem already excludes the DS signal
-\cite{Krasnikov2020CommentObserving}.  Our first-order result extends this to
-nonspherical source motion, and the Bondi argument extends it beyond first
-order. The need to fix the charge sector also appears in Linet's correction
-to Copson's black-hole electrostatic potential
-\cite{Copson1928,Linet1976} (Sec.~\ref{sec:maxwell}).
 
 \section{Conservation of electric monopole charge}
 \label{sec:maxwell}
@@ -142,11 +155,13 @@ with charge $q$ at $r_1=A$ in one exterior. We allow the asymptotic potentials
 $c_1,c_2$ at the two ends to depend on $A$.
 Matching the potential and its normal derivative gives
 \begin{equation}
- V_2=c_2+\sum_{\ell\ge0}\frac{B_\ell}{r_2^{\ell+1}}
- P_\ell(\cos\theta_2),\qquad
- B_{\ell\ge1}=q\,\frac{2\ell+1}{2(\ell+1)}
- \frac{R^{2\ell+1}}{A^{\ell+1}},\qquad
- B_0=\frac{qR}{2A}+\frac{R}{2}(c_1-c_2).
+ \begin{aligned}
+ V_2&=c_2+\sum_{\ell\ge0}\frac{B_\ell}{r_2^{\ell+1}}
+ P_\ell(\cos\theta_2),\\
+ B_{\ell\ge1}&=q\,\frac{2\ell+1}{2(\ell+1)}
+ \frac{R^{2\ell+1}}{A^{\ell+1}},\\
+ B_0&=\frac{qR}{2A}+\frac{R}{2}(c_1-c_2).
+ \end{aligned}
  \label{eq:ds-multipoles}
 \end{equation}
 Here $P_\ell$ is a Legendre polynomial and the observer-side charge is
@@ -176,7 +191,7 @@ when the mouths' exterior separation $D$ is much larger than $A$.
 
 \begin{figure}[!htbp]
   \centering
-  \includegraphics[width=0.82\textwidth]{figures/fig_thinshell_fixed_monopole_flux.pdf}
+  \includegraphics[width=\textwidth]{fig_thinshell_fixed_monopole_flux.pdf}
   \caption{The zero-flux member of Eq.~\eqref{eq:ds-multipoles}: $B_0=0$,
   requiring $c_2-c_1=q/A$.  The black circles represent the same throat sphere
   in the two exterior charts.  Field lines cross the throat but return through
@@ -357,20 +372,26 @@ at the mouth scale. Source motion may also modulate
 radiative mass loss and, when both mouths share one exterior, directly influence
 the observer through ordinary space.
 
-\noindent\begin{minipage}{\textwidth}
-\vspace{1.5\baselineskip}
-\begin{acknowledgments}
-The author thanks Ilia Slobodov for helpful discussions.
+\backmatter
 
-The author used OpenAI GPT-6.1 and Anthropic
-Claude Opus~5.5 for scientific discussion and critique, literature searches,
-editing, and figure preparation. The author
-directed the exchanges, checked the arguments, calculations, references, and
-figures, and takes full responsibility for the manuscript.
-\end{acknowledgments}
+\noindent\begin{minipage}{\textwidth}
+\section*{Statements and Declarations}
+
+\noindent\textbf{Funding.} No funding was received for this work.
+
+\noindent\textbf{Competing interests.} The author declares no competing interests.
+
+\noindent\textbf{Data and code availability.} No external datasets were used.
+The plotting code and reproduction instructions for Fig.~\ref{fig:fixed-sector-field},
+including the parameters and software versions, are publicly available in the
+\href{https://github.com/Sergei-dev-to/Projects/tree/9552189af34b9cf13cd84dce030e20d0cbf7cf0c/wormhole/scripts}{versioned repository}.
+
+\noindent\textbf{Author contributions.} Sergei Slobodov conceived the study,
+developed and checked the arguments and calculations, verified the figure,
+and wrote and revised the manuscript.
 \end{minipage}
 
-\bibliographystyle{apsrev4-2}
+\interlinepenalty=10000
 \bibliography{references}
 
 \end{document}

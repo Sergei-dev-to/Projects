@@ -1,0 +1,89 @@
+{
+  "scope": "Additive independent Gaussian instrument noise in leading phase model",
+  "rows": [
+    {
+      "total_variation": 0.05086729980086655,
+      "error_estimate": 7.509212357380409e-10,
+      "plus_moment_pA_pC_D": 0.03,
+      "scale_factor": 1.0,
+      "resolution_power": 0.0
+    },
+    {
+      "total_variation": 0.00015231620011613674,
+      "error_estimate": 2.2381566046126255e-12,
+      "plus_moment_pA_pC_D": 3.0,
+      "scale_factor": 10.0,
+      "resolution_power": 0.0
+    },
+    {
+      "total_variation": 1.5238471976201824e-08,
+      "error_estimate": 2.23408378819699e-16,
+      "plus_moment_pA_pC_D": 300.0,
+      "scale_factor": 100.0,
+      "resolution_power": 0.0
+    },
+    {
+      "total_variation": 1.5238472624153063e-12,
+      "error_estimate": 2.234083349650117e-20,
+      "plus_moment_pA_pC_D": 30000.0,
+      "scale_factor": 1000.0,
+      "resolution_power": 0.0
+    },
+    {
+      "total_variation": 0.05086729980086655,
+      "error_estimate": 7.509212357380409e-10,
+      "plus_moment_pA_pC_D": 0.03,
+      "scale_factor": 1.0,
+      "resolution_power": 2.0
+    },
+    {
+      "total_variation": 0.36753735800628684,
+      "error_estimate": 1.869718138403377e-09,
+      "plus_moment_pA_pC_D": 3.0,
+      "scale_factor": 10.0,
+      "resolution_power": 2.0
+    },
+    {
+      "total_variation": 0.39972477774196075,
+      "error_estimate": 1.9741713406379227e-09,
+      "plus_moment_pA_pC_D": 300.0,
+      "scale_factor": 100.0,
+      "resolution_power": 2.0
+    },
+    {
+      "total_variation": 0.40008483882881957,
+      "error_estimate": 1.9756399825541827e-09,
+      "plus_moment_pA_pC_D": 30000.0,
+      "scale_factor": 1000.0,
+      "resolution_power": 2.0
+    },
+    {
+      "total_variation": 0.05086729980086655,
+      "error_estimate": 7.509212357380409e-10,
+      "plus_moment_pA_pC_D": 0.03,
+      "scale_factor": 1.0,
+      "resolution_power": 3.0
+    },
+    {
+      "total_variation": 0.5850652678486734,
+      "error_estimate": 7.709958616508829e-09,
+      "plus_moment_pA_pC_D": 3.0,
+      "scale_factor": 10.0,
+      "resolution_power": 3.0
+    },
+    {
+      "total_variation": 0.9192398032992677,
+      "error_estimate": 1.0373908763126652e-08,
+      "plus_moment_pA_pC_D": 300.0,
+      "scale_factor": 100.0,
+      "resolution_power": 3.0
+    },
+    {
+      "total_variation": 0.9879493487748899,
+      "error_estimate": 1.0555984282152657e-08,
+      "plus_moment_pA_pC_D": 30000.0,
+      "scale_factor": 1000.0,
+      "resolution_power": 3.0
+    }
+  ]
+}

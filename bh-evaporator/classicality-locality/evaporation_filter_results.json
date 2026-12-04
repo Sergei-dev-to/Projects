@@ -1,0 +1,106 @@
+{
+  "status": "unitary emitter and filtering controls; not validated black-hole dynamics",
+  "poisson_boltzmann_shape": {
+    "kappa": 1,
+    "alpha": 6,
+    "beta": 24,
+    "fisher": 8,
+    "rows": [
+      {
+        "efficiency": 0,
+        "mass_ratios": [
+          1,
+          0.8,
+          0.5,
+          0.2
+        ],
+        "known_initial_mass_variance": [
+          0.0,
+          1.4414062500042744,
+          15.000000000162538,
+          624.0000000138829
+        ],
+        "uncertain_initial_mass_variance": [
+          100.0,
+          245.58203125188012,
+          1615.0000000250009,
+          63124.000001626926
+        ],
+        "stationary_variance": null
+      },
+      {
+        "efficiency": 0.01,
+        "mass_ratios": [
+          1,
+          0.8,
+          0.5,
+          0.2
+        ],
+        "known_initial_mass_variance": [
+          0.0,
+          1.4177665144883573,
+          14.056906169331288,
+          199.82611129254727
+        ],
+        "uncertain_initial_mass_variance": [
+          100.0,
+          164.61391437370247,
+          265.0892709881782,
+          297.04138910875287
+        ],
+        "stationary_variance": 297.9966554809839
+      },
+      {
+        "efficiency": 0.1,
+        "mass_ratios": [
+          1,
+          0.8,
+          0.5,
+          0.2
+        ],
+        "known_initial_mass_variance": [
+          0.0,
+          1.2183728810171837,
+          8.683513258617772,
+          26.371845786826476
+        ],
+        "uncertain_initial_mass_variance": [
+          100.0,
+          40.46366957719405,
+          29.46322844942553,
+          28.007077309133773
+        ],
+        "stationary_variance": 27.965476141489436
+      },
+      {
+        "efficiency": 1,
+        "mass_ratios": [
+          1,
+          0.8,
+          0.5,
+          0.2
+        ],
+        "known_initial_mass_variance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "uncertain_initial_mass_variance": [
+          100.0,
+          3.2517709501132193,
+          1.0704389039418534,
+          0.46383970234073624
+        ],
+        "stationary_variance": 0.0
+      }
+    ]
+  },
+  "thermal_single_mode": {
+    "occupation": 4,
+    "efficiency": 0.17,
+    "observed_count_variance": 1.1424,
+    "recoil_observation_covariance": -3.4000000000000004,
+    "mean_conditional_emitted_count_variance": 9.88095238095238
+  }
+}

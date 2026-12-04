@@ -1,0 +1,421 @@
+{
+  "status": "unitary spectral-readout candidate; not spatial records; priority unestablished",
+  "rows": [
+    {
+      "amplitude": 10,
+      "ratio": 0.5,
+      "tau": 0.8,
+      "half_band": 70,
+      "analytic_preparation_norm_error_bound": 3.372918732883277e-29,
+      "boundary_defect": 6.106226635438367e-15,
+      "readouts": [
+        {
+          "mode": 1,
+          "first_mean": [
+            9.221152237677174,
+            5.551115123125783e-15
+          ],
+          "second_mean": [
+            4.900677604635105,
+            7.16093850883226e-15
+          ],
+          "first_variance": 0.4491229463576878,
+          "second_variance": 0.48195519544858934,
+          "error_upper_bound": 0.047507181422873766
+        },
+        {
+          "mode": 2,
+          "first_mean": [
+            3.4542034091043046e-15,
+            -2.2709632483371975
+          ],
+          "second_mean": [
+            3.0616802944333612e-15,
+            -0.6699812973827006
+          ],
+          "first_variance": 0.477321413624477,
+          "second_variance": 0.49733977629823456,
+          "error_upper_bound": 0.27547569397546606
+        },
+        {
+          "mode": 3,
+          "first_mean": [
+            -0.9524818672942794,
+            -5.38429552187398e-15
+          ],
+          "second_mean": [
+            -0.15799438886092065,
+            -4.5510116911077684e-15
+          ],
+          "first_variance": 0.4870922246301882,
+          "second_variance": 0.49950507526587895,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 4,
+          "first_mean": [
+            5.551115123125783e-17,
+            0.49813321725404736
+          ],
+          "second_mean": [
+            2.248201624865942e-15,
+            0.046723162319170335
+          ],
+          "first_variance": 0.4918635194036832,
+          "second_variance": 0.4998984694481044,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 5,
+          "first_mean": [
+            0.29411827636585314,
+            9.930136612989092e-17
+          ],
+          "second_mean": [
+            0.015645357419829083,
+            -7.447602459741819e-17
+          ],
+          "first_variance": 0.49458935260220477,
+          "second_variance": 0.49997809709023944,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 6,
+          "first_mean": [
+            -1.801655441051437e-15,
+            -0.18747732154112795
+          ],
+          "second_mean": [
+            -1.6940093612401878e-15,
+            -0.005664582372146786
+          ],
+          "first_variance": 0.4962905266579248,
+          "second_variance": 0.4999951444367535,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 7,
+          "first_mean": [
+            -0.12593603869482037,
+            1.3952526609136489e-15
+          ],
+          "second_mean": [
+            -0.002162988568351182,
+            5.743615277069344e-16
+          ],
+          "first_variance": 0.4974121197748822,
+          "second_variance": 0.4999989087082498,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 8,
+          "first_mean": [
+            -1.5602793808170012e-15,
+            0.08786241766677404
+          ],
+          "second_mean": [
+            -1.0076804334443134e-15,
+            0.0008580078450865906
+          ],
+          "first_variance": 0.49817833255780153,
+          "second_variance": 0.49999975355861087,
+          "error_upper_bound": 0.5
+        }
+      ]
+    },
+    {
+      "amplitude": 30,
+      "ratio": 0.5,
+      "tau": 0.8,
+      "half_band": 130,
+      "analytic_preparation_norm_error_bound": 2.022781039852814e-26,
+      "boundary_defect": 3.6637359812630434e-15,
+      "readouts": [
+        {
+          "mode": 1,
+          "first_mean": [
+            27.663187153659855,
+            1.2434497875801753e-14
+          ],
+          "second_mean": [
+            14.701997732104022,
+            1.887379141862766e-14
+          ],
+          "first_variance": 0.4491249835753962,
+          "second_variance": 0.48195364323993434,
+          "error_upper_bound": 0.005511798108399841
+        },
+        {
+          "mode": 2,
+          "first_mean": [
+            -2.826166425630795e-15,
+            -6.813775756668962
+          ],
+          "second_mean": [
+            -4.082240392577815e-15,
+            -2.010368897160758
+          ],
+          "first_variance": 0.47730432072105045,
+          "second_variance": 0.49733534122107725,
+          "error_upper_bound": 0.040529345817517756
+        },
+        {
+          "mode": 3,
+          "first_mean": [
+            -2.8593080444671366,
+            -1.4101726366812804e-15
+          ],
+          "second_mean": [
+            -0.47444271713123914,
+            -3.717727860341557e-15
+          ],
+          "first_variance": 0.4870435500169729,
+          "second_variance": 0.49950174158631044,
+          "error_upper_bound": 0.14781339010888928
+        },
+        {
+          "mode": 4,
+          "first_mean": [
+            -8.881784197001252e-16,
+            1.497059013118888
+          ],
+          "second_mean": [
+            -3.3306690738754696e-15,
+            0.14053401661155232
+          ],
+          "first_variance": 0.491778838294486,
+          "second_variance": 0.49989670921446705,
+          "error_upper_bound": 0.35018290637733696
+        },
+        {
+          "mode": 5,
+          "first_mean": [
+            0.8856518296910623,
+            -4.5182121589100365e-15
+          ],
+          "second_mean": [
+            0.04719128835271523,
+            2.544597507078455e-15
+          ],
+          "first_variance": 0.4944696657773588,
+          "second_variance": 0.4999773160428602,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 6,
+          "first_mean": [
+            4.985713170205234e-16,
+            -0.56622780745103
+          ],
+          "second_mean": [
+            2.0396099332657777e-15,
+            -0.017160640763911147
+          ],
+          "first_variance": 0.49614029645601065,
+          "second_variance": 0.49999483289683866,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 7,
+          "first_mean": [
+            -0.3819824424597512,
+            3.105223967146166e-15
+          ],
+          "second_mean": [
+            -0.006593464127089691,
+            -1.4686870114880516e-15
+          ],
+          "first_variance": 0.49723781621857177,
+          "second_variance": 0.49999879330987057,
+          "error_upper_bound": 0.5
+        },
+        {
+          "mode": 8,
+          "first_mean": [
+            -6.162612900333816e-15,
+            0.26803595220823045
+          ],
+          "second_mean": [
+            -1.157943188279284e-15,
+            0.0026374961385250578
+          ],
+          "first_variance": 0.4979873584442315,
+          "second_variance": 0.49999971314361763,
+          "error_upper_bound": 0.5
+        }
+      ]
+    },
+    {
+      "amplitude": 100,
+      "ratio": 0.5,
+      "tau": 0.8,
+      "half_band": 340,
+      "analytic_preparation_norm_error_bound": 8.202434473569635e-33,
+      "boundary_defect": 4.662936703425725e-15,
+      "readouts": [
+        {
+          "mode": 1,
+          "first_mean": [
+            92.21052163257252,
+            -8.881784197001252e-14
+          ],
+          "second_mean": [
+            49.006645804473266,
+            -8.970602038971265e-14
+          ],
+          "first_variance": 0.4491252155219102,
+          "second_variance": 0.48195346668366307,
+          "error_upper_bound": 0.000498567674074867
+        },
+        {
+          "mode": 2,
+          "first_mean": [
+            2.51214793389404e-15,
+            -22.712921730836403
+          ],
+          "second_mean": [
+            2.51214793389404e-15,
+            -6.7013908101728745
+          ],
+          "first_variance": 0.47730237903428685,
+          "second_variance": 0.4973348363465112,
+          "error_upper_bound": 0.003787290833337495
+        },
+        {
+          "mode": 3,
+          "first_mean": [
+            -9.53173287276769,
+            1.2819751242557094e-14
+          ],
+          "second_mean": [
+            -1.5816500327143284,
+            7.948245770385398e-15
+          ],
+          "first_variance": 0.4870380167918835,
+          "second_variance": 0.4995013610381722,
+          "error_upper_bound": 0.015368928422637054
+        },
+        {
+          "mode": 4,
+          "first_mean": [
+            -2.220446049250313e-15,
+            4.991205128230199
+          ],
+          "second_mean": [
+            -7.327471962526033e-15,
+            0.46858509603429577
+          ],
+          "first_variance": 0.491769190143404,
+          "second_variance": 0.49989650708349737,
+          "error_upper_bound": 0.04624050946041572
+        },
+        {
+          "mode": 5,
+          "first_mean": [
+            2.9534236915020338,
+            -5.5608765032738915e-15
+          ],
+          "second_mean": [
+            0.15740130912806993,
+            -6.553890164572801e-15
+          ],
+          "first_variance": 0.494455964908986,
+          "second_variance": 0.4999772254286019,
+          "error_upper_bound": 0.11284730436896753
+        },
+        {
+          "mode": 6,
+          "first_mean": [
+            -3.0820772324905087e-15,
+            -1.888867695967434
+          ],
+          "second_mean": [
+            -9.06493303673679e-16,
+            -0.057265716887771025
+          ],
+          "first_variance": 0.49612296153761115,
+          "second_variance": 0.4999947961802099,
+          "error_upper_bound": 0.22894547408014457
+        },
+        {
+          "mode": 7,
+          "first_mean": [
+            -1.2748627625232787,
+            7.80502240390793e-15
+          ],
+          "second_mean": [
+            -0.0220181516510434,
+            1.0700433940841517e-15
+          ],
+          "first_variance": 0.4972174597999101,
+          "second_variance": 0.49999877940316145,
+          "error_upper_bound": 0.3884994800601376
+        },
+        {
+          "mode": 8,
+          "first_mean": [
+            -7.850462293418874e-15,
+            0.8951493805141323
+          ],
+          "second_mean": [
+            -1.1461674948391557e-14,
+            0.008816018257877917
+          ],
+          "first_variance": 0.4979646749242137,
+          "second_variance": 0.49999970812563294,
+          "error_upper_bound": 0.5
+        }
+      ]
+    }
+  ],
+  "same_interval_probe": {
+    "amplitudes": [
+      100,
+      50
+    ],
+    "time": 0.002,
+    "initial_mode": 6,
+    "output_modes": 20,
+    "classical_relative_errors": [
+      0.0029729625761808626,
+      0.0013098077389153073
+    ],
+    "branch_relative_separation": 1.569298945432098
+  },
+  "boson_check": {
+    "modes": 12,
+    "max_momentum": 26,
+    "amplitudes": [
+      2,
+      1
+    ],
+    "time": 0.1,
+    "initial_poisson_tails": [
+      3.531828887154817e-14,
+      3.5034550879167037e-29
+    ],
+    "source_cross_norm": 0.9282655747888127,
+    "readouts": [
+      {
+        "mode": 2,
+        "helstrom_error": 0.3421610655298581
+      },
+      {
+        "mode": 3,
+        "helstrom_error": 0.4216167568646784
+      },
+      {
+        "mode": 4,
+        "helstrom_error": 0.4567597197007519
+      },
+      {
+        "mode": 5,
+        "helstrom_error": 0.4747829155587505
+      },
+      {
+        "mode": 6,
+        "helstrom_error": 0.4849213280015513
+      }
+    ]
+  }
+}

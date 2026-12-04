@@ -1,0 +1,143 @@
+{
+  "scope": "Clamped leading fast sector with prescribed meter pulse; no autonomous geometry",
+  "results": [
+    {
+      "duration": 4,
+      "amplitude": 2.012680194452253,
+      "ordinary": [
+        {
+          "coherence": [
+            -0.9999559222581903,
+            -0.004843426452278622
+          ],
+          "excitation_number_branch_one": 0.00012940207785156938,
+          "norm_error": 7.133182933216631e-13,
+          "adiabatic_phase": -3.1415926535904344
+        },
+        {
+          "coherence": [
+            0.9999951281670906,
+            0.002370514940617325
+          ],
+          "excitation_number_branch_one": 8.248650417498934e-06,
+          "norm_error": 1.3065104553788842e-12,
+          "adiabatic_phase": -6.283185307180869
+        }
+      ],
+      "compensated": [
+        {
+          "coherence": [
+            0.9999559222580617,
+            0.004843426452599418
+          ],
+          "excitation_number_branch_one": 0.00012940207785264198,
+          "norm_error": 9.668932321460488e-13,
+          "adiabatic_phase": 0.0
+        },
+        {
+          "coherence": [
+            0.9999951281668454,
+            0.0023705149412294253
+          ],
+          "excitation_number_branch_one": 8.248650417501995e-06,
+          "norm_error": 1.793898363189328e-12,
+          "adiabatic_phase": 0.0
+        }
+      ],
+      "ordinary_receiver_error": 8.984765250741322e-06,
+      "compensated_receiver_error": 0.4993816944299969
+    },
+    {
+      "duration": 16,
+      "amplitude": 0.42119153509621526,
+      "ordinary": [
+        {
+          "coherence": [
+            -0.9999999768076688,
+            -0.00013737121823806584
+          ],
+          "excitation_number_branch_one": 5.5024702979800136e-08,
+          "norm_error": 1.4597212327771558e-12,
+          "adiabatic_phase": -3.141592653592579
+        },
+        {
+          "coherence": [
+            0.9999999971228675,
+            6.857600637070795e-05
+          ],
+          "excitation_number_branch_one": 2.0975202796396483e-09,
+          "norm_error": 2.8362867610098874e-12,
+          "adiabatic_phase": -6.283185307185158
+        }
+      ],
+      "compensated": [
+        {
+          "coherence": [
+            0.9999999768075902,
+            0.00013737122076465638
+          ],
+          "excitation_number_branch_one": 5.5024702980174836e-08,
+          "norm_error": 1.6163737015517654e-12,
+          "adiabatic_phase": 0.0
+        },
+        {
+          "coherence": [
+            0.9999999971227087,
+            6.857601141768748e-05
+          ],
+          "excitation_number_branch_one": 2.097520276748828e-09,
+          "norm_error": 3.153144412237907e-12,
+          "adiabatic_phase": 0.0
+        }
+      ],
+      "ordinary_receiver_error": 3.866474695968236e-09,
+      "compensated_receiver_error": 0.4999828011969134
+    },
+    {
+      "duration": 64,
+      "amplitude": 0.09997477527276157,
+      "ordinary": [
+        {
+          "coherence": [
+            -0.9999999999908101,
+            -2.6718366643803614e-06
+          ],
+          "excitation_number_branch_one": 1.4150627874217044e-11,
+          "norm_error": 4.16566781069605e-12,
+          "adiabatic_phase": -3.141592653589808
+        },
+        {
+          "coherence": [
+            0.999999999994942,
+            1.3357637090113764e-06
+          ],
+          "excitation_number_branch_one": 5.599984304848024e-15,
+          "norm_error": 8.328893130737924e-12,
+          "adiabatic_phase": -6.283185307179616
+        }
+      ],
+      "compensated": [
+        {
+          "coherence": [
+            0.9999999999907104,
+            2.671836362103395e-06
+          ],
+          "excitation_number_branch_one": 1.4150627835896624e-11,
+          "norm_error": 4.365063865918728e-12,
+          "adiabatic_phase": 0.0
+        },
+        {
+          "coherence": [
+            0.9999999999947486,
+            1.3357631017200433e-06
+          ],
+          "excitation_number_branch_one": 5.59999740475925e-15,
+          "norm_error": 8.715694832517329e-12,
+          "adiabatic_phase": 0.0
+        }
+      ],
+      "ordinary_receiver_error": 2.5581203821900544e-12,
+      "compensated_receiver_error": 0.4999996659816849
+    }
+  ]
+}

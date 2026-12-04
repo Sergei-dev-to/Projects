@@ -1,0 +1,21 @@
+{
+  "classification": "known wedge commutator identity; equal-charge response diagnostic",
+  "finite_mode_not_continuum_locality_test": true,
+  "twisted_oscillator_identity_error": 7.660863338040026e-15,
+  "equal_charge_spread": 8.881784197001252e-16,
+  "equal_charge_response_spread": 1.7763568394002505e-15,
+  "kappa": 0.5,
+  "equal_charge_shift": [
+    0.5033400063527347,
+    2.550166889047689
+  ],
+  "full_four_fragment_check": {
+    "quadrature_amplitudes": 32768,
+    "source_conditional_response_imaginary_parts": [
+      -0.8035914430995311,
+      -0.8035914430995307
+    ],
+    "response_difference": 4.440892098500626e-16,
+    "all_gravitational_pairs_included": true
+  }
+}

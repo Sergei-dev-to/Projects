@@ -1,0 +1,155 @@
+{
+  "status": "static cooling construction has close prior art; dynamical application priority unestablished",
+  "scope": "Balanced binary source, R disjoint qubit receivers, arbitrary fixed TPS",
+  "constructions": [
+    {
+      "dimension": 8,
+      "records": 1,
+      "exact_optimum_error": 0.16368809223079195,
+      "spectrum_error": 1.1102230246251565e-16,
+      "source_priors": [
+        0.5,
+        0.5
+      ],
+      "helstrom_errors": [
+        0.163688092230792
+      ],
+      "computational_readout_errors": [
+        0.16368809223079203
+      ]
+    },
+    {
+      "dimension": 16,
+      "records": 2,
+      "exact_optimum_error": 0.2532049554049153,
+      "spectrum_error": 1.1102230246251565e-16,
+      "source_priors": [
+        0.5,
+        0.5
+      ],
+      "helstrom_errors": [
+        0.2532049554049154,
+        0.2532049554049154
+      ],
+      "computational_readout_errors": [
+        0.2532049554049154,
+        0.2532049554049154
+      ]
+    },
+    {
+      "dimension": 32,
+      "records": 3,
+      "exact_optimum_error": 0.23158363758363276,
+      "spectrum_error": 5.551115123125783e-17,
+      "source_priors": [
+        0.5,
+        0.49999999999999994
+      ],
+      "helstrom_errors": [
+        0.23158363758363265,
+        0.23158363758363265,
+        0.23158363758363265
+      ],
+      "computational_readout_errors": [
+        0.23158363758363265,
+        0.23158363758363265,
+        0.23158363758363265
+      ]
+    },
+    {
+      "dimension": 32,
+      "records": 4,
+      "exact_optimum_error": 0.2821573149162725,
+      "spectrum_error": 2.7755575615628914e-17,
+      "source_priors": [
+        0.5000000000000001,
+        0.5000000000000001
+      ],
+      "helstrom_errors": [
+        0.28215731491627266,
+        0.28215731491627266,
+        0.28215731491627266,
+        0.2821573149162727
+      ],
+      "computational_readout_errors": [
+        0.2821573149162727,
+        0.2821573149162727,
+        0.2821573149162727,
+        0.2821573149162728
+      ]
+    }
+  ],
+  "haar_limits": [
+    {
+      "records": 1,
+      "limiting_optimum_error": 0.1534264097200273
+    },
+    {
+      "records": 2,
+      "limiting_optimum_error": 0.21883242769059585
+    },
+    {
+      "records": 3,
+      "limiting_optimum_error": 0.2588854161545302
+    },
+    {
+      "records": 4,
+      "limiting_optimum_error": 0.2862804916845739
+    },
+    {
+      "records": 8,
+      "limiting_optimum_error": 0.3442276115253262
+    },
+    {
+      "records": 16,
+      "limiting_optimum_error": 0.38843477643132474
+    }
+  ],
+  "finite_haar_means": [
+    {
+      "dimension": 256,
+      "records": 1,
+      "expected_optimum_error": 0.15440106488594552
+    },
+    {
+      "dimension": 256,
+      "records": 2,
+      "expected_optimum_error": 0.21980623519486964
+    },
+    {
+      "dimension": 256,
+      "records": 4,
+      "expected_optimum_error": 0.287250786980223
+    },
+    {
+      "dimension": 4096,
+      "records": 1,
+      "expected_optimum_error": 0.15348743742569715
+    },
+    {
+      "dimension": 4096,
+      "records": 2,
+      "expected_optimum_error": 0.2188934520848974
+    },
+    {
+      "dimension": 4096,
+      "records": 4,
+      "expected_optimum_error": 0.28634150235177414
+    },
+    {
+      "dimension": 65536,
+      "records": 1,
+      "expected_optimum_error": 0.1534302243881891
+    },
+    {
+      "dimension": 65536,
+      "records": 2,
+      "expected_optimum_error": 0.21883624234582233
+    },
+    {
+      "dimension": 65536,
+      "records": 4,
+      "expected_optimum_error": 0.28628430628617874
+    }
+  ]
+}

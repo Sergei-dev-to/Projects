@@ -1,0 +1,157 @@
+{
+  "scope": "Trusted Hartree-model cubic-coefficient witness, not a generic classical-model exclusion",
+  "novelty_assessment": {
+    "status": "Failed as a new entanglement criterion",
+    "prior": "https://arxiv.org/abs/0803.0757",
+    "location": "Proposition IV.2, Eq. (42)",
+    "implication": "The existing covariance criterion implies |c|,|d| <= w(1-w) for separable states. Every cubic-harmonic violation also violates that criterion; no enhanced detection power is established.",
+    "remaining_scope": "A model-specific dynamical realization, not a new common-emergence mechanism"
+  },
+  "parameters": {
+    "cutoff": 6,
+    "gamma": 0.5,
+    "balance": 1.0,
+    "kinetic": 1.0,
+    "quartic": 1.0,
+    "g": 0.2,
+    "w_for_phase_scan": 0.01,
+    "time": 0.01,
+    "angles": 8
+  },
+  "analytic_bounds": [
+    {
+      "w": 0.01,
+      "entangled_amplitude": 0.006336000000000001,
+      "separable_upper_bound": 0.00012545280000000005,
+      "ratio": 50.5050505050505
+    },
+    {
+      "w": 0.1,
+      "entangled_amplitude": 0.05760000000000002,
+      "separable_upper_bound": 0.010368000000000004,
+      "ratio": 5.5555555555555545
+    },
+    {
+      "w": 0.25,
+      "entangled_amplitude": 0.12000000000000002,
+      "separable_upper_bound": 0.04500000000000001,
+      "ratio": 2.6666666666666665
+    },
+    {
+      "w": 0.5,
+      "entangled_amplitude": 0.16000000000000003,
+      "separable_upper_bound": 0.08000000000000002,
+      "ratio": 2.0
+    }
+  ],
+  "entangled_scan": {
+    "phases": [
+      0.0,
+      0.7853981633974483,
+      1.5707963267948966,
+      2.356194490192345,
+      3.141592653589793,
+      3.9269908169872414,
+      4.71238898038469,
+      5.497787143782138
+    ],
+    "cubic_coefficients": [
+      0.0,
+      0.00633599999999999,
+      7.759362119397619e-19,
+      -0.00633599999999999,
+      -1.5518724238795236e-18,
+      0.00633599999999999,
+      2.327808635819287e-18,
+      -0.006335999999999992
+    ],
+    "cubic_harmonic": {
+      "constant": 0.0,
+      "sine": 0.006335999999999991,
+      "cosine": 3.8796810596988057e-19,
+      "amplitude": 0.006335999999999991
+    },
+    "time": 0.01,
+    "receiver_values": [
+      0.5098711834577027,
+      0.5098711904679457,
+      0.5098711849195304,
+      0.5098711779092873,
+      0.5098711834577027,
+      0.5098711904679457,
+      0.5098711849195304,
+      0.5098711779092873
+    ],
+    "finite_time_harmonic": {
+      "constant": 0.5098711841886165,
+      "sine": 6.2793292787688415e-09,
+      "cosine": -7.30913940483191e-10,
+      "amplitude": 6.321725348320369e-09
+    },
+    "max_trace_error": 0.0,
+    "max_hermiticity_error": 0.0,
+    "max_energy_error": 4.440892098500626e-16
+  },
+  "separable_extremizer_scan": {
+    "phases": [
+      0.0,
+      0.7853981633974483,
+      1.5707963267948966,
+      2.356194490192345,
+      3.141592653589793,
+      3.9269908169872414,
+      4.71238898038469,
+      5.497787143782138
+    ],
+    "cubic_coefficients": [
+      0.0001254527999999999,
+      0.0002509055999999996,
+      0.00012545279999999978,
+      2.407412430484045e-35,
+      0.00012545279999999988,
+      0.0002509055999999996,
+      0.00012545279999999983,
+      -2.407412430484045e-35
+    ],
+    "cubic_harmonic": {
+      "constant": 0.00012545279999999983,
+      "sine": 0.0001254527999999998,
+      "cosine": 7.453889935837843e-20,
+      "amplitude": 0.0001254527999999998
+    },
+    "time": 0.01,
+    "receiver_values": [
+      0.5098711843314312,
+      0.5098711844626712,
+      0.509871184345359,
+      0.5098711842141189,
+      0.5098711843314312,
+      0.5098711844626712,
+      0.509871184345359,
+      0.5098711842141189
+    ],
+    "finite_time_harmonic": {
+      "constant": 0.5098711843383951,
+      "sine": 1.24276200441642e-10,
+      "cosine": -6.963984944263757e-12,
+      "amplitude": 1.2447116566705365e-10
+    },
+    "max_trace_error": 2.220446049250313e-16,
+    "max_hermiticity_error": 0.0,
+    "max_energy_error": 1.1102230246251565e-15
+  },
+  "initial_resources": {
+    "entangled_Hartree_energy": 1.9229999999999996,
+    "separable_Hartree_energy": 1.9229999999999994,
+    "source_mean_occupation": 0.03,
+    "receiver_mean_occupation": 0.01,
+    "scope": "Same complete local marginals and leading Hartree energy; finite-N variance corrections can differ"
+  },
+  "limitations": [
+    "Finite-time phase scans do not optimize over all separable states",
+    "The g=0 canonical exact-zero result need not hold at every finite oscillator cutoff",
+    "Fixed-cutoff Taylor evaluations use floating point, not interval certificates",
+    "No finite-N approximation error or cutoff-removal estimate is included",
+    "The separable quantum-state bound is not a bound over arbitrary classical phase-space models"
+  ]
+}

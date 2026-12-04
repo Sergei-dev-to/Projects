@@ -1,0 +1,83 @@
+{
+  "scope": "Frozen transverse fast sector, not a reproduction of the six-mode numerical paper",
+  "thermal_check": [
+    {
+      "r": 4,
+      "temperature": 0.1,
+      "internal_energy": 8.015519933532886,
+      "free_energy": 8.015519933532886,
+      "entropy": 4.07331198271132e-33,
+      "mechanical_force": -1.9923175556178414,
+      "temperature_times_entropy_gradient": -8.08208606649048e-33,
+      "internal_energy_gradient": 1.9923175556178414,
+      "cutoff_difference": {
+        "internal_energy": 9.876544027065393e-13,
+        "free_energy": 9.876544027065393e-13,
+        "entropy": 3.4965480636290126e-40,
+        "mechanical_force": 4.066080805387173e-12,
+        "temperature_times_entropy_gradient": 7.845454926030929e-40,
+        "internal_energy_gradient": 4.066080805387173e-12
+      }
+    },
+    {
+      "r": 4,
+      "temperature": 0.5,
+      "internal_energy": 8.015523288231783,
+      "free_energy": 8.015519724832615,
+      "entropy": 7.126798323590797e-06,
+      "mechanical_force": -1.9923183828656315,
+      "temperature_times_entropy_gradient": -1.3297126601286747e-05,
+      "internal_energy_gradient": 1.99230508573903,
+      "cutoff_difference": {
+        "internal_energy": 9.29034627006331e-13,
+        "free_energy": 9.912071163853398e-13,
+        "entropy": 1.2161262750006114e-13,
+        "mechanical_force": 4.091615934953552e-12,
+        "temperature_times_entropy_gradient": 3.8386061195709153e-13,
+        "internal_energy_gradient": 3.707922857643098e-12
+      }
+    },
+    {
+      "r": 4,
+      "temperature": 1.0,
+      "internal_energy": 8.025903801138716,
+      "free_energy": 8.014228132356415,
+      "entropy": 0.011675668782295678,
+      "mechanical_force": -1.994877537918072,
+      "temperature_times_entropy_gradient": -0.020578753092999415,
+      "internal_energy_gradient": 1.9742987848250726,
+      "cutoff_difference": {
+        "internal_energy": 1.0600231803437055e-10,
+        "free_energy": 1.4132695014268393e-11,
+        "entropy": 1.2014526699910544e-10,
+        "mechanical_force": 6.674483188362501e-11,
+        "temperature_times_entropy_gradient": 5.723671155088983e-10,
+        "internal_energy_gradient": 5.056222107668873e-10
+      }
+    },
+    {
+      "r": 4,
+      "temperature": 2.0,
+      "internal_energy": 8.598124617737101,
+      "free_energy": 7.871179414817726,
+      "entropy": 0.36347260145968774,
+      "mechanical_force": -2.1358849389234407,
+      "temperature_times_entropy_gradient": -0.5819087990402588,
+      "internal_energy_gradient": 1.553976139883182,
+      "cutoff_difference": {
+        "internal_energy": 3.460585960013418e-06,
+        "free_energy": 2.1757794943511044e-07,
+        "entropy": 1.8390819540026193e-06,
+        "mechanical_force": 9.890361774012035e-07,
+        "temperature_times_entropy_gradient": 1.612991311683576e-05,
+        "internal_energy_gradient": 1.5140876939545578e-05
+      }
+    }
+  ],
+  "published_fit_coefficient_algebra": {
+    "zero_after_constant_subtraction": 1.3446969696969695,
+    "minimum": 2.017045454545454,
+    "minimum_to_zero_ratio": 1.5,
+    "minimum_slope_vs_temperature": 2.017045454545454
+  }
+}

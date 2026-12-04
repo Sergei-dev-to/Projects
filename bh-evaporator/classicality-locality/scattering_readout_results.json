@@ -1,0 +1,96 @@
+{
+  "classification": "NR contact-readout benchmark and channel bound, not a full dressed apparatus",
+  "normalizable_packet_readouts": [
+    {
+      "population_distance": 0.002527415084883588,
+      "preparation_relative_phase": 3.141592653589793,
+      "contact_eigenphase": 3.141592653589793,
+      "unrestricted_internal_distance": 0.994432307607962,
+      "support_weight": 0.0006366197723675814,
+      "all_phase_contact_upper_bound": 0.005092958178940651,
+      "equal_prior_population_error": 0.4987362924575582
+    },
+    {
+      "population_distance": 0.0025415553095659116,
+      "preparation_relative_phase": 0.0,
+      "contact_eigenphase": 3.141592653589793,
+      "unrestricted_internal_distance": 0.999180791927831,
+      "support_weight": 0.0006366197723675814,
+      "all_phase_contact_upper_bound": 0.005092958178940651,
+      "equal_prior_population_error": 0.49872922234521705
+    },
+    {
+      "population_distance": 0.002543627470930311,
+      "preparation_relative_phase": 3.141592653589793,
+      "contact_eigenphase": 3.141592653589793,
+      "unrestricted_internal_distance": 0.9996042877011999,
+      "support_weight": 0.0006366197723675814,
+      "all_phase_contact_upper_bound": 0.005092958178940651,
+      "equal_prior_population_error": 0.49872818626453486
+    }
+  ],
+  "active_angular_mode_controls": [
+    {
+      "max_angular_mode": 0,
+      "active_modes": 1,
+      "concentration": 0.0006366197723675814,
+      "record_upper_bound": 0.005092958178940651
+    },
+    {
+      "max_angular_mode": 10,
+      "active_modes": 21,
+      "concentration": 0.007002723547552843,
+      "record_upper_bound": 0.056021788380422745
+    },
+    {
+      "max_angular_mode": 50,
+      "active_modes": 101,
+      "concentration": 0.032458228648346216,
+      "record_upper_bound": 0.2596658291867697
+    },
+    {
+      "max_angular_mode": 100,
+      "active_modes": 201,
+      "concentration": 0.06422579583780502,
+      "record_upper_bound": 0.5138063667024402
+    },
+    {
+      "max_angular_mode": 175,
+      "active_modes": 351,
+      "concentration": 0.11166070388769728,
+      "record_upper_bound": 0.8932856311015782
+    },
+    {
+      "max_angular_mode": 250,
+      "active_modes": 501,
+      "concentration": 0.15868017692790676,
+      "record_upper_bound": 1.0
+    }
+  ],
+  "ideal_width_controls": [
+    {
+      "half_width": 0.0001,
+      "contact_distance": 0.0002546316975576666,
+      "closed_formula": 0.0002546316975576498,
+      "all_state_bound": 0.0005092958178940651
+    },
+    {
+      "half_width": 0.001,
+      "contact_distance": 0.002544857950532051,
+      "closed_formula": 0.0025448579505320482,
+      "all_state_bound": 0.005092958178940651
+    },
+    {
+      "half_width": 0.01,
+      "contact_distance": 0.02530267700087551,
+      "closed_formula": 0.025302677000875514,
+      "all_state_bound": 0.050929581789406514
+    },
+    {
+      "half_width": 0.1,
+      "contact_distance": 0.23843651956425846,
+      "closed_formula": 0.2384365195642585,
+      "all_state_bound": 0.5092958178940651
+    }
+  ]
+}
